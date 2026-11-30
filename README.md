@@ -3,6 +3,8 @@
 
 ## 이화여대 학칙 PDF 전처리
 
+PDF 파싱, 조항 분할, 구절 내보내기 코드는 [`preprocessing/`](preprocessing/)에 있습니다.
+
 학칙 PDF에서 본문을 추출하고, 입학정원표와 학위표의 행·열 관계를 복원합니다. 본문은 조항 단위로 묶고, 긴 구절은 600자를 기준으로 줄 경계에서 나눕니다. 앞뒤 조각은 최대 약 100자까지 줄 단위로 겹치며, 긴 표를 나눈 조각에는 표 제목을 반복합니다. 부칙과 개정·신설·삭제 표시는 유지합니다.
 
 ### 실행 방법
@@ -12,7 +14,7 @@
 ```bash
 python -m pip install pymupdf
 mkdir -p data
-python experiments/build_passages.py
+python -m preprocessing.build_passages
 ```
 
 `data/ewha.txt`, `data/ewha.jsonl`, `data/ewha.csv`에 같은 301개 구절을 저장합니다. 각 구절에는 ID, 조항명, 분할 순서, 원본 페이지, 장 제목을 포함한 본문이 들어갑니다. 이 본문은 BM25와 임베딩 검색에서 공통으로 사용할 수 있습니다.
