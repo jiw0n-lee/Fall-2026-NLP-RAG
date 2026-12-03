@@ -18,3 +18,7 @@ python -m preprocessing.build_passages
 ```
 
 `data/ewha.txt`, `data/ewha.jsonl`, `data/ewha.csv`에 같은 301개 구절을 저장합니다. 각 구절에는 ID, 조항명, 분할 순서, 원본 페이지, 장 제목을 포함한 본문이 들어갑니다. 이 본문은 BM25와 임베딩 검색에서 공통으로 사용할 수 있습니다.
+
+## 이화여대 학칙 문제 풀이
+
+학칙 문제를 푸는 RAG 파이프라인은 [`ewha_pipeline/`](ewha_pipeline/)에 있습니다. 위 전처리에서 만든 301개 구절(`ewha_pipeline/retriever/ewha.txt`)을 BM25와 임베딩으로 검색해 Solar에게 넘깁니다. 실행 방법과 결과는 [`ewha_pipeline/README.md`](ewha_pipeline/README.md)에 정리했습니다.
