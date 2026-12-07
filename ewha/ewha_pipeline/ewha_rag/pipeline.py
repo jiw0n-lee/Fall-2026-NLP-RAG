@@ -49,11 +49,12 @@ def table_year(chunk_id):
 
 def select_year_first(question, ranked):
     """same-year quota tables first (RRF order, then the table's other parts by BM25 rank),
-    other years' quota tables dropped, then the top K. Questions without a year: top K unchanged."""
-    years = set(QYEAR.findall(question))
+    other years' quota tables dropped, then the top K. Questions without a year, or whose year has no quota table
+    in the regulation (tables exist for 2014-2019 only): top K unchanged."""
+    r = retriever()
+    years = set(QYEAR.findall(question)) & {table_year(c["chunk_id"]) for c in r.chunks}
     if not years:
         return ranked[:K]
-    r = retriever()
     same = [c for c in ranked if table_year(c) in years]
     order = [h["chunk_id"] for h in r.bm25.search_bm25(question, top_k=len(r.chunks))]
     same += [c for c in order if table_year(c) in years and c not in same]
