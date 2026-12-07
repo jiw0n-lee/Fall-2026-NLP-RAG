@@ -7,7 +7,7 @@ LLM 호출은 문제당 1번입니다.
 ## 실행 방법
 
 ```bash
-cd ewha_pipeline
+cd ewha/ewha_pipeline
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 export UPSTAGE_API_KEY=...        # 또는 이 폴더에 .env 파일로 UPSTAGE_API_KEY=... 한 줄
