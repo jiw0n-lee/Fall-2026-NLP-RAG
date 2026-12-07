@@ -2,8 +2,8 @@
 
 Usage: python run.py <questions.csv> <responses.csv> [--workers 4]
   questions.csv  column "prompts" (the "answers" column, if present, is not read)
-  responses.csv  column "responses": Solar's full response. If Solar left out the [ANSWER] line but wrote
-                 "Selected: (X)", the line "[ANSWER]: (X)" is appended so eval.py reads the same answer.
+  responses.csv  column "responses": Solar's full response. If the answer was read from a fallback (a repeated
+                 [ANSWER] tag or a "선택: (X)" line), the line "[ANSWER]: (X)" is appended so eval.py reads it.
 Also writes <responses>_detail.jsonl (answer, status, retrieved chunk ids, context) and logs/calls.jsonl.
 """
 import argparse
@@ -30,7 +30,7 @@ with open("logs/calls.jsonl", "a", encoding="utf-8") as log, ThreadPoolExecutor(
 responses = []
 for r in res:
     resp = r["response"]
-    if r["status"] == "selected_fallback":
+    if r["status"] in ("tag_fallback", "selected_fallback"):
         resp = resp.rstrip() + f"\n[ANSWER]: ({r['answer']})"
     responses.append(resp)
 pd.DataFrame({"responses": responses}).to_csv(a.out, index=False)

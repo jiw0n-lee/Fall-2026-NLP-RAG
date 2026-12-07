@@ -1,12 +1,14 @@
-"""학칙 RAG pipeline: hybrid retrieval (team retriever) + year-first table selection + one Solar call.
+"""학칙 RAG pipeline: hybrid retrieval (team retriever) + year-first table selection + one Solar call (Korean prompt).
 
 Steps for one question
   1. remove the "QUESTIONn)" prefix
   2. retrieve_ewha(method="hybrid"): BM25 top-10 + solar-embedding FAISS top-10, merged with RRF (k=60)
   3. year-first selection: if the question names "YYYY학년도", admission-quota tables (입학정원(YYYY학년도))
      of that year come first, quota tables of other years are dropped; then the top 5 chunks
-  4. Solar (solar-mini4, T=0, reasoning_effort="none", max_tokens 4096) with SYSTEM_PROMPT
-  5. answer = the [ANSWER] tag; if it is missing, the last "Selected: (X)" line
+  4. one Solar call (solar-mini4, T=0, reasoning_effort="none", max_tokens 4096) with the Korean SYSTEM_PROMPT;
+     user message = "Excerpts:\n<context>\n\nQuestion:\n<question>"; no verification or revision step
+  5. answer = the [ANSWER] tag; if it is missing or repeated, the last valid [ANSWER] tag, then the last
+     "선택: (X)" / "Selected: (X)" line
 """
 import os
 import re
@@ -25,7 +27,8 @@ K = 5
 QPREFIX = re.compile(r"^\s*QUESTION\s*\d+\s*\)\s*", re.IGNORECASE)
 QYEAR = re.compile(r"(\d{4})학년도")
 TYEAR = re.compile(r"입학정원\((\d{4})학년도\)")
-SELECTED = re.compile(r"Selected:\s*\(([A-J])\)")
+ANY_TAG = re.compile(r"\[ANSWER\]\s*:\s*\(?([A-J])\)?")
+SELECTED = re.compile(r"(?:선택|Selected)\**\s*:\**\s*\(([A-J])\)")
 
 _R = None
 
@@ -74,20 +77,25 @@ def retrieve(question):
     return build_context(ids), ids
 
 
+def pick_answer(out, letters):
+    """(choice, status): the [ANSWER] tag, else the last valid [ANSWER] tag, else the last 선택/Selected line"""
+    ans = read_answer(out, letters)
+    if ans.choice:
+        return ans.choice, ans.status
+    for pattern, status in ((ANY_TAG, "tag_fallback"), (SELECTED, "selected_fallback")):
+        found = [c for c in pattern.findall(out or "") if c in letters]
+        if found:
+            return found[-1], status
+    return None, ans.status
+
+
 def solve(prompt, qid="q", log_fh=None):
     """returns dict(response, answer, status, context, chunk_ids) for one question"""
     question = QPREFIX.sub("", prompt.strip()).strip()
     context, ids = retrieve(question)
-    user = (f"Context:\n{context}\n\nQuestion:\n{question}\n\n"
-            "Instruction: Analyze the question and choose the best option.")
     out = CallBudget(qid, log_fh).chat(
-        [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}],
+        [{"role": "system", "content": SYSTEM_PROMPT},
+         {"role": "user", "content": f"Excerpts:\n{context}\n\nQuestion:\n{question}"}],
         temperature=0.0, max_tokens=MAX_TOKENS, reasoning_effort="none", role="ewha")
-    letters = option_letters(prompt)
-    ans = read_answer(out, letters)
-    choice, status = ans.choice, ans.status
-    if choice is None:
-        sel = SELECTED.findall(out or "")
-        if sel and sel[-1] in letters:
-            choice, status = sel[-1], "selected_fallback"
+    choice, status = pick_answer(out, option_letters(prompt))
     return dict(response=out, answer=choice, status=status, context=context, chunk_ids=ids)
