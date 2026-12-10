@@ -24,3 +24,14 @@ python run.py --input data/test_samples.csv --output responses.csv --source ewha
 수집 날짜는 `mmlu/wiki_index/full_build/chunks.jsonl`에 있다. 과제 제출에는 실제 사용한
 위키 수집 원본도 필요하다. 팀의 원본 파일을 공유 폴더에 업로드한 뒤 README에
 열람 및 다운로드 링크를 추가한다.
+
+### 결과 CSV
+
+| 파일 | 내용 |
+|---|---|
+| `responses.csv` | 과제 제출용 `question_id,responses` |
+| `responses.summary.csv` | 채점 문항 수, 정답 수, 오답 수, 정답률 |
+| `responses.review.csv` | 문항별 모델 선택지와 정답 선택지의 번호·본문, 분류 결과 및 첫 출처 |
+| `responses.errors.csv` | 오답만 모은 표 |
+
+입력에 `answers` 열이 없으면 문항을 미채점으로 표시한다.
