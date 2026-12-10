@@ -1,4 +1,5 @@
 """Shared retrieval and answer generation for mixed-domain questions."""
+import argparse
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -154,6 +155,15 @@ def prepare_mmlu(budget, question, search):
     return passages, system, {"mmlu_decision": decision, "wiki_searched": not skip_search}
 
 
+ANSWER_REREAD = """
+Before locking in your answer, reread the original question and all choices once.
+Recheck what the question asks for, especially negatives, exceptions, scope, and time.
+Confirm that the selected choice and any reason it gives satisfy the decisive condition.
+Revise your choice if it does not. Keep the existing answer format and the single final
+[ANSWER]: (X) tag.
+"""
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
@@ -173,6 +183,8 @@ def solve(prompt, qid, args, log):
     else:
         passages = search(source, 4)
         system = EWHA_PROMPT
+    if args.answer_reread:
+        system += ANSWER_REREAD
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     status = "invalid_tag"
@@ -192,13 +204,14 @@ def solve(prompt, qid, args, log):
     return formatted, {
         "question_id": qid, "source": source, "queries": queries,
         "passages": passages, "calls": budget.n, "answer": answer, "status": status,
-        "route": route, "route_recheck": args.route_recheck,
+        "route": route, "route_recheck": args.route_recheck, "answer_reread": args.answer_reread,
         "route_fallback": route not in ("EWHA", "MMLU"), **gate_details,
     }
 
 
 def add_arguments(parser):
     parser.add_argument("--route-recheck", action="store_true")
+    parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-index-dir", type=Path, default=INDEX_DIR)
     parser.add_argument("--wiki-method", choices=RETRIEVAL_METHODS, default="hybrid")

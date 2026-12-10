@@ -8,3 +8,5 @@ ewha.pdf
 /results/
 
 /data/testset.csv
+
+/mmlu/wiki_index/.wiki_embedding_cache/

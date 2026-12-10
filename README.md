@@ -54,3 +54,18 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 문항에 제공된 인용문이나 명시적인 규칙으로 답이 결정되는 경우 위키를 조회하지 않는다. 외부 법리나 이론이 필요한 사례형은 평소대로 검색한다.
 
 상세 로그의 `mmlu_decision`과 `wiki_searched`로 적용 문항을 확인할 수 있다.
+
+### 답변 전 재독과 확장 위키
+
+분류와 지문 우선 판단은 기존 방식과 같다. MMLU가 `PASSAGE`로 분류되면 위키를
+조회하지 않는다. 그 외 MMLU 문항만 `mmlu/wiki_index/expanded_build`에서 검색한다.
+모든 답변은 최종 선택 전에 문항과 보기를 한 번 더 읽고 부정 표현, 예외, 범위를 점검한다.
+
+```sh
+python run.py --output results/reread-expanded.csv
+python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --output results/previous.csv
+```
+
+확장 인덱스는 기존 1,590개 구절과 신규 위키 문서 30편의 구절 277개를 포함한다.
+추가 문서의 원본 API 응답과 판본 URL·수집 시각은 `mmlu/wiki_index/coverage_sources/`에 있다.
+Wikipedia 기사 텍스트는 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)에 따른다.
