@@ -4,7 +4,7 @@ import csv
 import json
 from pathlib import Path
 
-import rag
+from pipeline import rag
 
 
 def main():

@@ -8,10 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol, cast
 
-from mmlu.data_loader import PROJECT_DIR
-
-
-INDEX_DIR = PROJECT_DIR / "wiki_index" / "full_build"
+INDEX_DIR = Path(__file__).resolve().parent / "wiki_index" / "full_build"
 RETRIEVAL_METHODS = ("bm25", "faiss", "hybrid")
 TOP_K = 3
 FUSION_CANDIDATES = 10
