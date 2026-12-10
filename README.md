@@ -22,3 +22,10 @@ python run.py --input data/test_samples.csv --output responses.csv --source ewha
 수집 날짜는 `wiki_index/full_build/chunks.jsonl`에 있다. 과제 제출에는 실제 사용한
 위키 수집 원본도 필요하다. 팀의 원본 파일을 공유 폴더에 업로드한 뒤 README에
 열람 및 다운로드 링크를 추가한다.
+
+## EWHA·MMLU 자동 분류
+
+`python run.py --input data/test_samples.csv --output routing.csv`
+
+Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고른다. 분류 출력이 유효하지
+않으면 `--source`를 사용한다. 상세 로그에 분류 결과와 대체 경로 사용 여부를 남긴다.

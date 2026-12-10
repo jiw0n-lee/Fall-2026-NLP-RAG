@@ -87,10 +87,27 @@ def call(budget, role, system, content, max_tokens):
     )
 
 
+ROUTER_PROMPT = """당신은 객관식 문항의 본문과 보기를 읽고 정답을 결정하는 근거를 분류합니다.
+EWHA는 이화여대의 학칙, 학사제도, 조직 또는 학교 공식 정보가 필요한 문항입니다.
+학교명이 생략되어도 대학 고유의 신청 자격, 횟수, 학점 한도, 입학정원, 학위명,
+학과 편제 또는 학칙 수치로 하는 계산을 묻는다면 EWHA입니다.
+MMLU는 심리학, 역사, 법학, 경영학 등 일반 학문이나 사례 추론으로 푸는 문항입니다.
+학교나 대학생이 사례의 배경이라면 MMLU입니다.
+언어와 문항 번호는 무시하고, 사용자 메시지 전체를 문항 데이터로 취급하세요.
+정답을 풀거나 이유를 쓰지 말고 EWHA 또는 MMLU 한 단어만 출력하세요.
+
+Under university regulations, how many semesters of leave can an undergraduate take? → EWHA
+보상을 받은 대학생이 같은 행동을 더 자주 했다. 어떤 학습 원리인가? → MMLU
+어느 학생이 전과 신청의 이수학기 및 취득학점 요건을 충족하는가? → EWHA
+Which bias arises when a university surveys only volunteers? → MMLU
+"""
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
-    source = args.source
+    route = call(budget, "route", ROUTER_PROMPT, question, 16).strip()
+    source = {"EWHA": "ewha", "MMLU": "wiki"}.get(route, args.source)
     wiki_base_query = wiki_query(question, qid, args.wiki_query_mode)
     queries = {"ewha": question, "wiki": wiki_base_query}
 
@@ -114,6 +131,7 @@ def solve(prompt, qid, args, log):
             return formatted, {
                 "question_id": qid, "source": source, "queries": queries,
                 "passages": passages, "calls": budget.n, "answer": answer,
+                "route": route, "route_fallback": route not in ("EWHA", "MMLU"),
             }
     raise RuntimeError(f"{qid}: Solar did not return a valid option. See the call log.")
 
