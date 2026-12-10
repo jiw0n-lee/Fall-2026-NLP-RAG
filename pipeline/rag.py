@@ -1,4 +1,6 @@
 """Shared retrieval and answer generation for mixed-domain questions."""
+import argparse
+import json
 import re
 from collections import Counter
 from functools import lru_cache
@@ -9,7 +11,7 @@ from ewha.ewha_pipeline.ewha_rag.answers import option_letters
 from ewha.ewha_pipeline.ewha_rag.llm import CallBudget, MAX_CALLS_PER_Q, embed
 from mmlu.data_loader import parse_question
 from mmlu.query_builder import build_query
-from mmlu.retriever import INDEX_DIR, RETRIEVAL_METHODS, WikiRetriever
+from mmlu.retriever import INDEX_DIR, RETRIEVAL_METHODS, RRF_CONSTANT, WikiRetriever
 
 OPTION_START = re.compile(r"(?:^|\s|\|)\(A\)")
 ANSWER_TAG = re.compile(r"\[ANSWER\][ \t]*:?[ \t]*\(?[A-Z]\)?")
@@ -163,6 +165,56 @@ Revise your choice if it does not. Keep the existing answer format and the singl
 """
 
 
+QUERY_EXPANSION_PROMPT = """Propose two or three short English search phrases for
+retrieving evidence from Wikipedia. Given the question and all choices, identify the
+concept, doctrine, or distinction that would separate plausible choices. Add synonyms
+or technical names that may not be in the original question. Prefer general topic terms
+over details unique to the scenario. Do not answer or select a choice. Return only a
+JSON array of two or three short phrases, such as ["search phrase", "related concept"].
+"""
+
+
+def expand_query(budget, question, original_query):
+    raw = call(budget, "query_expansion", QUERY_EXPANSION_PROMPT, question, 96).strip()
+    if raw.startswith("```") and raw.endswith("```"):
+        raw = "\n".join(raw.splitlines()[1:-1])
+    try:
+        terms = json.loads(raw)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(terms, list) or len(terms) not in (2, 3):
+        return None
+    if any(not isinstance(term, str) or not 2 <= len(term.strip()) <= 75 or "\n" in term for term in terms):
+        return None
+    query = "; ".join(dict.fromkeys(" ".join(term.split()) for term in terms))
+    return query if query.casefold() != original_query.casefold() else None
+
+
+def fuse_queries(original, expanded, limit, cap=None):
+    scores, passages = Counter(), {}
+    for ranking in (original, expanded):
+        seen = set()
+        for rank, passage in enumerate(ranking, 1):
+            cid = passage["id"]
+            if cid in seen:
+                continue
+            seen.add(cid)
+            passages.setdefault(cid, passage)
+            scores[cid] += 1 / (RRF_CONSTANT + rank)
+    ranked = sorted(passages, key=scores.__getitem__, reverse=True)
+    if cap:
+        counts, preferred, deferred = Counter(), [], []
+        for cid in ranked:
+            title = passages[cid]["title"]
+            if counts[title] < cap:
+                preferred.append(cid)
+                counts[title] += 1
+            else:
+                deferred.append(cid)
+        ranked = preferred + deferred
+    return [passages[cid] for cid in ranked[:limit]]
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
@@ -177,16 +229,27 @@ def solve(prompt, qid, args, log):
         return search_wiki(queries[corpus], args, limit)
 
     passages = search(source, 4)
+    expansion = None
+    original_ids = [p["id"] for p in passages]
+    expanded_ids = []
+    if source == "wiki" and args.query_expansion:
+        expansion = expand_query(budget, question, queries["wiki"])
+        if expansion:
+            expanded = search_wiki(expansion, args, 4)
+            expanded_ids = [p["id"] for p in expanded]
+            passages = fuse_queries(passages, expanded, 4, args.wiki_max_per_title)
     system = EWHA_PROMPT if source == "ewha" else GENERAL_PROMPT
     if args.answer_reread:
         system += ANSWER_REREAD
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
-    for _ in range(2):
+    status = "invalid_tag"
+    for attempt in range(2):
         if budget.n >= MAX_CALLS_PER_Q:
             break
-        response = call(budget, "answer", system, content, 4096)
-        answer, _ = ewha.pick_answer(response, letters)
+        retry = "\n\nFinal line: use [ANSWER]: (X), where X is a listed option letter." if attempt else ""
+        response = call(budget, "answer", system, content + retry, 4096)
+        answer, status = ewha.pick_answer(response, letters)
         if answer:
             explanation = ANSWER_TAG.sub("", response).replace("[ANSWER]", "").strip()
             formatted = "\n".join(filter(None, (explanation, f"[ANSWER]: ({answer})")))
@@ -195,13 +258,25 @@ def solve(prompt, qid, args, log):
                 "passages": passages, "calls": budget.n, "answer": answer,
                 "route": route, "route_recheck": args.route_recheck,
                 "route_fallback": route not in ("EWHA", "MMLU"),
+                "wiki_searched": source == "wiki",
+                "expanded_query": expansion, "original_passage_ids": original_ids,
+                "expanded_passage_ids": expanded_ids, "status": status,
             }
-    raise RuntimeError(f"{qid}: Solar did not return a valid option. See the call log.")
+    return "Invalid answer", {
+        "question_id": qid, "source": source, "queries": queries,
+        "passages": passages, "calls": budget.n, "answer": None, "status": status,
+        "route": route, "route_recheck": args.route_recheck,
+        "route_fallback": route not in ("EWHA", "MMLU"),
+        "wiki_searched": source == "wiki",
+        "expanded_query": expansion, "original_passage_ids": original_ids,
+        "expanded_passage_ids": expanded_ids,
+    }
 
 
 def add_arguments(parser):
+    parser.add_argument("--query-expansion", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--route-recheck", action="store_true")
-    parser.add_argument("--answer-reread", action="store_true")
+    parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-max-per-title", type=int, choices=(1, 2, 3),
                         help="Prefer at most this many passages per Wikipedia article")
