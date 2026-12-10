@@ -17,7 +17,7 @@ python run.py --input data/testset.csv --output responses.csv --source ewha
 ```
 
 `UPSTAGE_API_KEY`를 환경변수 또는 로컬 `.env`에 설정한다. `--source wiki`는
-팀 MMLU 코드와 `mmlu/wiki_index/full_build`의 인덱스를 사용한다. `--wiki-method`로
+팀 MMLU 검색기와 확장 인덱스 `mmlu/wiki_index/expanded_build`를 사용한다. `--wiki-method`로
 `bm25`, `faiss`, `hybrid`(기본값)를 선택하고 `--wiki-query-mode full`로 검색어에
 선택지를 포함할 수 있다. 답변 생성에는 항상 전체 선택지를 전달한다. 출력 CSV 옆에
 호출 내역과 사용한 지문을 각각 `.calls.jsonl`, `.details.jsonl`로 기록한다.
@@ -48,3 +48,24 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 | `responses.errors.csv` | 오답만 모은 표 |
 
 입력에 `answers` 열이 없으면 문항을 미채점으로 표시한다.
+
+## 위키 수집 보강과 답변 전 재확인
+
+법학·심리학·경영학·철학·역사 분야의 기초 위키 문서 30편을 추가했다.
+기존 39편의 지문과 임베딩은 유지했고, 신규 277개 지문만 임베딩한 뒤 BM25를
+합친 코퍼스에서 다시 만들었다. 수집 원본과 API URL·수집 시각·문서 판본은
+`mmlu/wiki_index/coverage_sources/manifest.json`과 같은 폴더에 있다.
+
+```sh
+python run.py --output results/expanded.csv
+python run.py --answer-reread --output results/expanded-reread.csv
+python run.py --wiki-index-dir mmlu/wiki_index/full_build --output results/original.csv
+```
+
+`--answer-reread`는 답변 생성 프롬프트에서 문항과 전체 보기를 다시 읽고
+부정 표현·예외·범위를 점검하도록 한다. 이 옵션은 모델 호출을 추가하지 않는다.
+
+원본을 재사용해 인덱스를 다시 만들려면 `UPSTAGE_API_KEY`를 설정한 뒤
+`python mmlu/wiki_index/expand_corpus.py --use-archive --output-dir <새 폴더>`를 실행한다.
+수집된 Wikipedia 기사 텍스트는 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)에
+따르며, 저자 이력과 판본은 매니페스트의 개별 판본 링크에서 확인할 수 있다.

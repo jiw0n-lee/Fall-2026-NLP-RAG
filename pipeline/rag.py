@@ -142,6 +142,15 @@ def routing_prompt(recheck):
     return ROUTER_PROMPT.replace("분류 예시\n", RECHECK_INSTRUCTION + "\n분류 예시\n", 1)
 
 
+ANSWER_REREAD = """
+Before locking in your answer, reread the original question and all choices once.
+Recheck what the question asks for, especially negatives, exceptions, scope, and time.
+Confirm that the selected choice and any reason it gives satisfy the decisive condition.
+Revise your choice if it does not. Keep the existing answer format and the single final
+[ANSWER]: (X) tag.
+"""
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
@@ -157,6 +166,8 @@ def solve(prompt, qid, args, log):
 
     passages = search(source, 4)
     system = EWHA_PROMPT if source == "ewha" else GENERAL_PROMPT
+    if args.answer_reread:
+        system += ANSWER_REREAD
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     for _ in range(2):
@@ -178,6 +189,7 @@ def solve(prompt, qid, args, log):
 
 def add_arguments(parser):
     parser.add_argument("--route-recheck", action="store_true")
+    parser.add_argument("--answer-reread", action="store_true")
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-index-dir", type=Path, default=INDEX_DIR)
     parser.add_argument("--wiki-method", choices=RETRIEVAL_METHODS, default="hybrid")
