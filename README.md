@@ -75,18 +75,22 @@ python run.py --wiki-index-dir mmlu/wiki_index/full_build --output results/origi
 
 ## MMLU 쿼리 확장
 
-이 브랜치는 위키를 검색하는 MMLU 경로에서 원래 문항 검색을 먼저 실행한다.
+이 브랜치는 `mmlu-passage-first`의 지문 판단을 `mmlu-query-expansion`에 연결한다.
+MMLU를 먼저 `PASSAGE`와 `SEARCH`로 분류한다. 문항 내 인용문이나 명시된 규칙으로
+풀 수 있다고 판단하면 전체 문항과 보기로 바로 답한다. 외부 정의나 법리가 필요하다고
+판단한 위키 검색 경로에서만 원래 문항 검색과 쿼리 확장을 실행한다.
 Solar가 보기를 가르는 개념, 동의어, 전문 용어를 영어 검색 구문 2~3개로 제안하면
 그 구문으로 같은 위키 인덱스를 다시 검색한다. 두 검색 각각의 상위 4개를 RRF로
 합치고 구절 ID 중복을 제거해 최종 근거 4개만 전달한다. 확장 문구 형식이 유효하지
 않으면 원래 검색 결과를 사용한다. EWHA 검색은 기존 방식과 같다. 이 브랜치의 기본값은 쿼리 확장과 답변 전 재독을 모두 켠 조건이다.
 
 ```sh
-python run.py --answer-reread --output results/expanded-query.csv
-python run.py --answer-reread --no-query-expansion --output results/original-query.csv
+python run.py --output results/responses.csv
+python run.py --no-query-expansion --output results/passage-only.csv
+python run.py --no-passage-first --output results/query-expansion-only.csv
 ```
 
-상세 로그에서 `expanded_query`, `original_passage_ids`, `expanded_passage_ids`와
+상세 로그에서 `mmlu_decision`, `wiki_searched`, `expanded_query`, `original_passage_ids`, `expanded_passage_ids`와
 최종 근거를 확인할 수 있다. 문항당 답변 프롬프트와 위키 코퍼스를 고정하고
 검색을 한 번 더 실행해 후보를 통합하는 효과를 비교한다.
 
@@ -100,3 +104,14 @@ python run.py --answer-reread --no-query-expansion --output results/original-que
 같은 확장 인덱스와 답변 프롬프트를 사용했다. 34·40·41·45·46번을 새로 맞혔고,
 38·39번은 정답에서 오답으로 바뀌었다. 한 문항이 EWHA로 분류되어 일반 문항
 25개 중 24개에서 쿼리 확장이 실행됐다.
+
+### 지문 우선과 쿼리 확장을 연결한 결과
+
+| 방식 | 전체 | EWHA | MMLU | 쿼리 확장 |
+|---|---:|---:|---:|---:|
+| 지문 우선 | 44/50 (88%) | 24/25 | 20/25 | 0문항 |
+| 쿼리 확장 | 45/50 (90%) | 24/25 | 21/25 | 24문항 |
+| **지문 우선 + 조건부 쿼리 확장** | **44/50 (88%)** | **24/25** | **20/25** | **1문항** |
+
+통합 방식에서 42번만 위키 검색과 쿼리 확장을 실행했다. 이 문항은 기존과 동일하게
+정답을 선택했고, 50문항의 선택지는 지문 우선 실행과 모두 같았다.

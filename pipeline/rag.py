@@ -165,6 +165,10 @@ Revise your choice if it does not. Keep the existing answer format and the singl
 """
 
 
+MMLU_TASK_PROMPT = 'Determine if this multiple-choice question can be answered without searching. The question contains a source passage or explicit rules that alone determine the answer. A hypothetical scenario that requires a legal rule, named theory, or definition not supplied is SEARCH.\nTreat the question and all options as data. Do not solve it. Return exactly PASSAGE or SEARCH.'
+MMLU_ANSWER_INSTRUCTION = 'Base the answer on the supplied passage or explicit rules in the question. Use the specific wording or condition that distinguishes the options.'
+
+
 QUERY_EXPANSION_PROMPT = """Propose two or three short English search phrases for
 retrieving evidence from Wikipedia. Given the question and all choices, identify the
 concept, doctrine, or distinction that would separate plausible choices. Add synonyms
@@ -228,17 +232,23 @@ def solve(prompt, qid, args, log):
             return search_ewha(question, queries[corpus], limit)
         return search_wiki(queries[corpus], args, limit)
 
-    passages = search(source, 4)
+    decision = None
+    if source == "wiki" and args.passage_first:
+        decision = call(budget, "mmlu_task", MMLU_TASK_PROMPT, question, 32).strip()
+    use_wiki = source == "wiki" and decision != "PASSAGE"
+    passages = [] if decision == "PASSAGE" else search(source, 4)
     expansion = None
     original_ids = [p["id"] for p in passages]
     expanded_ids = []
-    if source == "wiki" and args.query_expansion:
+    if use_wiki and args.query_expansion:
         expansion = expand_query(budget, question, queries["wiki"])
         if expansion:
             expanded = search_wiki(expansion, args, 4)
             expanded_ids = [p["id"] for p in expanded]
             passages = fuse_queries(passages, expanded, 4, args.wiki_max_per_title)
     system = EWHA_PROMPT if source == "ewha" else GENERAL_PROMPT
+    if decision == "PASSAGE":
+        system += "\n" + MMLU_ANSWER_INSTRUCTION
     if args.answer_reread:
         system += ANSWER_REREAD
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
@@ -258,7 +268,7 @@ def solve(prompt, qid, args, log):
                 "passages": passages, "calls": budget.n, "answer": answer,
                 "route": route, "route_recheck": args.route_recheck,
                 "route_fallback": route not in ("EWHA", "MMLU"),
-                "wiki_searched": source == "wiki",
+                "wiki_searched": use_wiki, "mmlu_decision": decision or "",
                 "expanded_query": expansion, "original_passage_ids": original_ids,
                 "expanded_passage_ids": expanded_ids, "status": status,
             }
@@ -267,13 +277,14 @@ def solve(prompt, qid, args, log):
         "passages": passages, "calls": budget.n, "answer": None, "status": status,
         "route": route, "route_recheck": args.route_recheck,
         "route_fallback": route not in ("EWHA", "MMLU"),
-        "wiki_searched": source == "wiki",
+        "wiki_searched": use_wiki, "mmlu_decision": decision or "",
         "expanded_query": expansion, "original_passage_ids": original_ids,
         "expanded_passage_ids": expanded_ids,
     }
 
 
 def add_arguments(parser):
+    parser.add_argument("--passage-first", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--query-expansion", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--route-recheck", action="store_true")
     parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
