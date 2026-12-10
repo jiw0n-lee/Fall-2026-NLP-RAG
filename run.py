@@ -10,7 +10,7 @@ from pipeline.review import write_review
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--input", type=Path, default=Path(__file__).parent / "data" / "testset.csv")
     parser.add_argument("--output", type=Path, default=Path(__file__).parent / "results" / "responses.csv")
     rag.add_arguments(parser)
     args = parser.parse_args()

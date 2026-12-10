@@ -9,9 +9,11 @@
 
 ## 혼합 문항 공통 실행
 
+기본 입력은 로컬 `data/testset.csv`다. 별도 평가 파일은 `--input`으로 지정한다.
+
 ```sh
 python -m pip install -r ewha/ewha_pipeline/requirements.txt
-python run.py --input data/test_samples.csv --output responses.csv --source ewha
+python run.py --input data/testset.csv --output responses.csv --source ewha
 ```
 
 `UPSTAGE_API_KEY`를 환경변수 또는 로컬 `.env`에 설정한다. `--source wiki`는
