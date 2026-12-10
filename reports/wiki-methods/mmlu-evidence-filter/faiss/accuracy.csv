@@ -1,0 +1,2 @@
+﻿branch,wiki_method,correct,total,accuracy_pct,ewha_correct,ewha_total,mmlu_correct,mmlu_total,mmlu_wiki_questions,all_wiki_queries,invalid_answers
+(보류)mmlu-evidence-filter,faiss,41,50,82.0,24,25,17,25,24,24,1

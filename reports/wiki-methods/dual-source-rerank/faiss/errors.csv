@@ -1,0 +1,10 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches
+23,row-0023,EWHA,B,기업가정신 - 벤처학사,D,문학사 - 소비자학,EWHA,1
+25,row-0025,EWHA,C,수학교육과와 국어 교육과의 입학 정원은 각각 37명과 27명이다.,B,건반악기과의 입학정원은 164명이다.,EWHA,0
+28,row-0028,MMLU,J,"""all the above""",E,"""a mode of locomotion""",MMLU,1
+32,row-0032,MMLU,G,that Germany's excessive candour led to its downfall in the war,C,that the lyrics from the popular song Deutschland über alles (which eventually became the German national anthem) were evidence of Germany's aggressive attitude,EWHA,0
+38,row-0038,MMLU,E,"Robbery, because he used force to take possession of the purse.",D,"Robbery, because he used force in leaving with the purse.",MMLU,1
+39,row-0039,MMLU,D,receiving stolen property.,G,neither receiving stolen property nor larceny.,MMLU,1
+40,row-0040,MMLU,D,Sustainable Development,I,Green Marketing,MMLU,1
+44,row-0044,MMLU,C,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $15,028",F,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $14,028",MMLU,1
+48,row-0048,MMLU,E,encephalization,H,neoteny,MMLU,1

@@ -1,0 +1,11 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches
+20,row-0020,EWHA,A,학사 편입,D,휴학 중,EWHA,0
+23,row-0023,EWHA,B,기업가정신 - 벤처학사,D,문학사 - 소비자학,EWHA,0
+25,row-0025,EWHA,,,B,건반악기과의 입학정원은 164명이다.,,0
+28,row-0028,MMLU,J,"""all the above""",E,"""a mode of locomotion""",MMLU,1
+34,row-0034,MMLU,G,doing so helps them avoid punishment.,E,doing so helps them satisfy their personal needs.,MMLU,1
+38,row-0038,MMLU,E,"Robbery, because he used force to take possession of the purse.",D,"Robbery, because he used force in leaving with the purse.",MMLU,1
+39,row-0039,MMLU,D,receiving stolen property.,G,neither receiving stolen property nor larceny.,MMLU,1
+40,row-0040,MMLU,G,Eco-strategy,I,Green Marketing,MMLU,1
+42,row-0042,MMLU,B,Foreign judgments are enforced on the basis of the doctrine of dualism,D,The recognition of foreign judgments is dependent on the existence of appropriate bilateral or multilateral treaties,MMLU,1
+48,row-0048,MMLU,E,encephalization,H,neoteny,MMLU,1

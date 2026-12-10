@@ -1,0 +1,2 @@
+﻿branch,wiki_method,correct,total,accuracy_pct,ewha_correct,ewha_total,mmlu_correct,mmlu_total,mmlu_wiki_questions,all_wiki_queries,invalid_answers
+(보류)feat/rag-choice-prompt,hybrid,40,50,80.0,22,25,18,25,24,24,1

@@ -1,0 +1,2 @@
+﻿branch,wiki_method,correct,total,accuracy_pct,ewha_correct,ewha_total,mmlu_correct,mmlu_total,mmlu_wiki_questions,all_wiki_queries,invalid_answers
+feat/rag-baseline,faiss,28,50,56.0,11,25,17,25,25,50,0

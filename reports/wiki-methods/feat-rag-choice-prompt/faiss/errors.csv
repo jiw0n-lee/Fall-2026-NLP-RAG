@@ -1,0 +1,10 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches
+20,row-0020,EWHA,A,학사 편입,D,휴학 중,EWHA,0
+23,row-0023,EWHA,B,기업가정신 - 벤처학사,D,문학사 - 소비자학,EWHA,0
+25,row-0025,EWHA,,,B,건반악기과의 입학정원은 164명이다.,,0
+34,row-0034,MMLU,G,doing so helps them avoid punishment.,E,doing so helps them satisfy their personal needs.,MMLU,1
+38,row-0038,MMLU,B,"Larceny, because he took the purse without the woman's permission.",D,"Robbery, because he used force in leaving with the purse.",MMLU,1
+39,row-0039,MMLU,B,possession of stolen property.,G,neither receiving stolen property nor larceny.,MMLU,1
+40,row-0040,MMLU,G,Eco-strategy,I,Green Marketing,MMLU,1
+44,row-0044,MMLU,B,"Mr. Gafney's income is $14,000 and Ms. Medina's income is $14,600",F,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $14,028",MMLU,1
+48,row-0048,MMLU,E,encephalization,H,neoteny,MMLU,1
