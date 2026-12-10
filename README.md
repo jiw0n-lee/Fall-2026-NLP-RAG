@@ -57,13 +57,13 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 
 ### 답변 전 재독과 확장 위키
 
-분류와 지문 우선 판단은 기존 방식과 같다. MMLU가 `PASSAGE`로 분류되면 위키를
+문항을 기존 퓨샷 프롬프트로 분류한다. MMLU가 `PASSAGE`로 분류되면 위키를
 조회하지 않는다. 그 외 MMLU 문항만 `mmlu/wiki_index/expanded_build`에서 검색한다.
 모든 답변은 최종 선택 전에 문항과 보기를 한 번 더 읽고 부정 표현, 예외, 범위를 점검한다.
 
 ```sh
 python run.py --output results/reread-expanded.csv
-python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --output results/previous.csv
+python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --output results/original-wiki-no-reread.csv
 ```
 
 확장 인덱스는 기존 1,590개 구절과 신규 위키 문서 30편의 구절 277개를 포함한다.
