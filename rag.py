@@ -128,10 +128,24 @@ MMLU
 """
 
 
+RECHECK_INSTRUCTION = """최종 분류를 출력하기 전에 첫 판단을 한 번 재검토하십시오.
+학교 이름이나 등장인물의 소속에만 끌린 것은 아닌지 확인하십시오.
+대학을 다른 학교로 바꿔도 같은 일반 원리로 답이 결정되면 MMLU입니다.
+정답을 가르려면 특정 대학이 정한 기준이나 공식 정보가 필요할 때 EWHA입니다.
+재검토는 출력하지 말고 최종 분류 한 단어만 출력하십시오.
+"""
+
+
+def routing_prompt(recheck):
+    if not recheck:
+        return ROUTER_PROMPT
+    return ROUTER_PROMPT.replace("분류 예시\n", RECHECK_INSTRUCTION + "\n분류 예시\n", 1)
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
-    route = call(budget, "route", ROUTER_PROMPT, question, 16).strip()
+    route = call(budget, "route", routing_prompt(args.route_recheck), question, 16).strip()
     source = {"EWHA": "ewha", "MMLU": "wiki"}.get(route, args.source)
     wiki_base_query = wiki_query(question, qid, args.wiki_query_mode)
     queries = {"ewha": question, "wiki": wiki_base_query}
@@ -156,12 +170,14 @@ def solve(prompt, qid, args, log):
             return formatted, {
                 "question_id": qid, "source": source, "queries": queries,
                 "passages": passages, "calls": budget.n, "answer": answer,
-                "route": route, "route_fallback": route not in ("EWHA", "MMLU"),
+                "route": route, "route_recheck": args.route_recheck,
+                "route_fallback": route not in ("EWHA", "MMLU"),
             }
     raise RuntimeError(f"{qid}: Solar did not return a valid option. See the call log.")
 
 
 def add_arguments(parser):
+    parser.add_argument("--route-recheck", action="store_true")
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-index-dir", type=Path, default=INDEX_DIR)
     parser.add_argument("--wiki-method", choices=RETRIEVAL_METHODS, default="hybrid")

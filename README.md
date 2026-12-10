@@ -29,3 +29,5 @@ python run.py --input data/test_samples.csv --output responses.csv --source ewha
 
 Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고른다. 분류 출력이 유효하지
 않으면 `--source`를 사용한다. 상세 로그에 분류 결과와 대체 경로 사용 여부를 남긴다.
+
+`--route-recheck`를 켜면 분류를 출력하기 전에 대학 고유 규정이 필요한지 한 번 재검토한다. 모든 조건의 분류 출력은 EWHA 또는 MMLU 한 단어다. 같은 문항에서 옵션 사용 전후를 비교할 수 있다.
