@@ -57,22 +57,21 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 
 ### 답변 전 재독과 확장 위키
 
-문항을 기존 퓨샷 프롬프트로 분류한다. MMLU가 `PASSAGE`로 분류되면 위키를
+분류와 지문 우선 판단은 기존 방식과 같다. MMLU가 `PASSAGE`로 분류되면 위키를
 조회하지 않는다. 그 외 MMLU 문항만 `mmlu/wiki_index/expanded_build`에서 검색한다.
 모든 답변은 최종 선택 전에 문항과 보기를 한 번 더 읽고 부정 표현, 예외, 범위를 점검한다.
 
 ```sh
 python run.py --output results/reread-expanded.csv
-python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --output results/original-wiki-no-reread.csv
+python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --output results/previous.csv
 ```
 
 확장 인덱스는 기존 1,590개 구절과 신규 위키 문서 30편의 구절 277개를 포함한다.
 추가 문서의 원본 API 응답과 판본 URL·수집 시각은 `mmlu/wiki_index/coverage_sources/`에 있다.
 Wikipedia 기사 텍스트는 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)에 따른다.
 
-### 엄격한 MMLU 지문 충분성 기준
+### 저장된 최고 점수
 
-자료나 계산 규칙이 명시된 문항만 검색 생략 후보로 삼는다. 문항 본문만으로 보기를 구분할 수 있고, 모델이 결정적 근거를 본문에서 그대로 인용한
-경우에만 위키 검색을 건너뛴다. 인용문은 보기에서 나온 내용이 아닌지 코드로 확인한다.
-사례가 길어도 적용 법리·외부 개념이 본문에 없으면 확장 위키에서 검색한다. 분류 출력이
-유효하지 않거나 인용을 확인하지 못해도 검색한다. 상세 로그에 판단과 인용 확인 결과를 남긴다.
+현재 기본 설정은 50문항에서 44문항(88%)을 맞힌 재독·조건부 확장 위키
+실행이다. EWHA 24/25, MMLU 20/25였고 답안 형식 오류는 0건이었다.
+`results/responses.csv`와 같은 이름의 요약·전체 문항·오답표가 이 실행의 결과다.
