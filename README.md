@@ -9,9 +9,11 @@
 
 ## 혼합 문항 공통 실행
 
+기본 입력은 로컬 `data/testset.csv`다. 별도 평가 파일은 `--input`으로 지정한다.
+
 ```sh
 python -m pip install -r ewha/ewha_pipeline/requirements.txt
-python run.py --input data/test_samples.csv --output responses.csv --source ewha
+python run.py --input data/testset.csv --output responses.csv --source ewha
 ```
 
 `UPSTAGE_API_KEY`를 환경변수 또는 로컬 `.env`에 설정한다. `--source wiki`는
@@ -27,7 +29,7 @@ python run.py --input data/test_samples.csv --output responses.csv --source ewha
 
 ## EWHA·MMLU 자동 분류
 
-`python run.py --input data/test_samples.csv --output routing.csv`
+`python run.py --input data/testset.csv --output routing.csv`
 
 Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고른다. 분류 출력이 유효하지
 않으면 `--source`를 사용한다. 상세 로그에 분류 결과와 대체 경로 사용 여부를 남긴다.
