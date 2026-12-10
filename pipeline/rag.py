@@ -144,6 +144,22 @@ def routing_prompt(recheck):
     return ROUTER_PROMPT.replace("분류 예시\n", RECHECK_INSTRUCTION + "\n분류 예시\n", 1)
 
 
+SUPPLIED_SOURCE = re.compile(
+    r"\b(?:according to|based (?:only )?on|from|read) (?:the |this )?"
+    r"(?:following |provided |given )?(?:passage|excerpt|table|chart|source|text)\b"
+    r"|\b(?:this question refers to the following|(?:under|use) the following rule|given the following rule)\b"
+    r"|(?:다음|위의|제시된)\s*(?:지문|발췌문|자료|표|글|규칙)",
+    re.IGNORECASE,
+)
+NUMERICAL_RULE = re.compile(
+    r"%|\b(?:percent|per cent|divid(?:e|ed|ing)|multipl(?:y|ied)|subtract(?:ed)?|"
+    r"sum of|each receives|allocated equally|remaining .+ equally)\b"
+    r"|퍼센트|배분|나누|곱하|차감",
+    re.IGNORECASE,
+)
+NUMBER = re.compile(r"\d[\d,.]*")
+
+
 MMLU_TASK_PROMPT = """Be conservative about skipping Wikipedia. Inspect the original
 question and ALL options. Use only information explicitly present in the question stem,
 including any passage, table, dates, quantities, or rules supplied by the question.
@@ -168,6 +184,15 @@ MMLU_ANSWER_INSTRUCTION = 'Base the answer on the supplied passage or explicit r
 
 
 def prepare_mmlu(budget, question, search):
+    stem = wiki_query(question, budget.qid, "question")
+    has_source = bool(SUPPLIED_SOURCE.search(stem))
+    has_numeric_rule = len(NUMBER.findall(stem)) >= 2 and bool(NUMERICAL_RULE.search(stem))
+    if not (has_source or has_numeric_rule):
+        return search("wiki", 4), GENERAL_PROMPT, {
+            "mmlu_decision": "SEARCH", "mmlu_decision_status": "no_supplied_source_or_rule",
+            "mmlu_evidence_quote": "", "wiki_searched": True,
+        }
+
     raw = call(budget, "mmlu_task", MMLU_TASK_PROMPT, question, 192).strip()
     try:
         result = json.loads(raw)
@@ -183,8 +208,7 @@ def prepare_mmlu(budget, question, search):
         elif result.get("decision") == "PASSAGE":
             candidate = result.get("quote")
             quote = " ".join(candidate.split()) if isinstance(candidate, str) else ""
-            stem = wiki_query(question, budget.qid, "question")
-            if len(quote.split()) >= 5 and quote in stem:
+            if len(quote.split()) >= 5 and not quote.endswith("?") and quote in stem:
                 decision = "PASSAGE"
                 status = "verified_quote"
             else:
