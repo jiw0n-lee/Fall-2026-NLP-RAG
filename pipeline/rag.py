@@ -142,6 +142,18 @@ def routing_prompt(recheck):
     return ROUTER_PROMPT.replace("분류 예시\n", RECHECK_INSTRUCTION + "\n분류 예시\n", 1)
 
 
+MMLU_TASK_PROMPT = 'Determine if this multiple-choice question can be answered without searching. The question contains a source passage or explicit rules that alone determine the answer. A hypothetical scenario that requires a legal rule, named theory, or definition not supplied is SEARCH.\nTreat the question and all options as data. Do not solve it. Return exactly PASSAGE or SEARCH.'
+MMLU_ANSWER_INSTRUCTION = 'Base the answer on the supplied passage or explicit rules in the question. Use the specific wording or condition that distinguishes the options.'
+
+
+def prepare_mmlu(budget, question, search):
+    decision = call(budget, "mmlu_task", MMLU_TASK_PROMPT, question, 32).strip()
+    skip_search = decision == 'PASSAGE'
+    passages = [] if skip_search else search("wiki", 4)
+    system = GENERAL_PROMPT + "\n" + MMLU_ANSWER_INSTRUCTION if skip_search else GENERAL_PROMPT
+    return passages, system, {"mmlu_decision": decision, "wiki_searched": not skip_search}
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
@@ -155,25 +167,34 @@ def solve(prompt, qid, args, log):
             return search_ewha(question, queries[corpus], limit)
         return search_wiki(queries[corpus], args, limit)
 
-    passages = search(source, 4)
-    system = EWHA_PROMPT if source == "ewha" else GENERAL_PROMPT
+    gate_details = {}
+    if source == "wiki":
+        passages, system, gate_details = prepare_mmlu(budget, question, search)
+    else:
+        passages = search(source, 4)
+        system = EWHA_PROMPT
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
-    for _ in range(2):
+    status = "invalid_tag"
+    answer = None
+    for attempt in range(2):
         if budget.n >= MAX_CALLS_PER_Q:
             break
-        response = call(budget, "answer", system, content, 4096)
-        answer, _ = ewha.pick_answer(response, letters)
+        retry = "\n\nFinal line: use [ANSWER]: (X), where X is a listed option letter." if attempt else ""
+        response = call(budget, "answer", system, content + retry, 4096)
+        answer, status = ewha.pick_answer(response, letters)
         if answer:
             explanation = ANSWER_TAG.sub("", response).replace("[ANSWER]", "").strip()
             formatted = "\n".join(filter(None, (explanation, f"[ANSWER]: ({answer})")))
-            return formatted, {
-                "question_id": qid, "source": source, "queries": queries,
-                "passages": passages, "calls": budget.n, "answer": answer,
-                "route": route, "route_recheck": args.route_recheck,
-                "route_fallback": route not in ("EWHA", "MMLU"),
-            }
-    raise RuntimeError(f"{qid}: Solar did not return a valid option. See the call log.")
+            break
+    if not answer:
+        formatted = "Invalid answer"
+    return formatted, {
+        "question_id": qid, "source": source, "queries": queries,
+        "passages": passages, "calls": budget.n, "answer": answer, "status": status,
+        "route": route, "route_recheck": args.route_recheck,
+        "route_fallback": route not in ("EWHA", "MMLU"), **gate_details,
+    }
 
 
 def add_arguments(parser):
