@@ -33,3 +33,14 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 않으면 `--source`를 사용한다. 상세 로그에 분류 결과와 대체 경로 사용 여부를 남긴다.
 
 `--route-recheck`를 켜면 분류를 출력하기 전에 대학 고유 규정이 필요한지 한 번 재검토한다. 모든 조건의 분류 출력은 EWHA 또는 MMLU 한 단어다. 같은 문항에서 옵션 사용 전후를 비교할 수 있다.
+
+### 결과 CSV
+
+| 파일 | 내용 |
+|---|---|
+| `responses.csv` | 과제 제출용 `question_id,responses` |
+| `responses.summary.csv` | 채점 문항 수, 정답 수, 오답 수, 정답률 |
+| `responses.review.csv` | 문항별 모델 선택지와 정답 선택지의 번호·본문, 분류 결과 및 첫 출처 |
+| `responses.errors.csv` | 오답만 모은 표 |
+
+입력에 `answers` 열이 없으면 문항을 미채점으로 표시한다.
