@@ -1,0 +1,4 @@
+﻿branch,wiki_method,correct,total,accuracy_pct,ewha_correct,ewha_total,mmlu_correct,mmlu_total,mmlu_wiki_questions,all_wiki_queries,invalid_answers
+(보류)concept-query-planner,bm25,41,50,82.0,22,25,19,25,24,24,2
+(보류)concept-query-planner,faiss,38,50,76.0,22,25,16,25,24,24,2
+(보류)concept-query-planner,hybrid,39,50,78.0,22,25,17,25,24,24,2

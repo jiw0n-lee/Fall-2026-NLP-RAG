@@ -1,0 +1,51 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches,correct
+1,row-0001,EWHA,D,90일,D,90일,EWHA,0,True
+2,row-0002,EWHA,A,2,A,2,EWHA,0,True
+3,row-0003,EWHA,C,21학점,C,21학점,EWHA,0,True
+4,row-0004,EWHA,D,로라 : 휴학기간 경과 후 3주가 지났으나 갑자기 큰 사고가 났다는 정당한 이유 때문에 복학하지 못하였음,D,로라 : 휴학기간 경과 후 3주가 지났으나 갑자기 큰 사고가 났다는 정당한 이유 때문에 복학하지 못하였음,EWHA,0,True
+5,row-0005,EWHA,C,110명,C,110명,EWHA,0,True
+6,row-0006,EWHA,B,등급: A-: 성적점: 3.5,B,등급: A-: 성적점: 3.5,EWHA,0,True
+7,row-0007,EWHA,D,이학사,D,이학사,EWHA,0,True
+8,row-0008,EWHA,C,졸업 직전 학기에 있는 학생,C,졸업 직전 학기에 있는 학생,EWHA,0,True
+9,row-0009,EWHA,C,기독교 정신,C,기독교 정신,EWHA,0,True
+10,row-0010,EWHA,B,서대문구,B,서대문구,EWHA,0,True
+11,row-0011,EWHA,B,15시간,B,15시간,EWHA,0,True
+12,row-0012,EWHA,B,학생이 소속한 제1전공과정에 기반하여 타학문과의 융복합 교육과정을 제공하는 전공을 융합전공이라 한다.,B,학생이 소속한 제1전공과정에 기반하여 타학문과의 융복합 교육과정을 제공하는 전공을 융합전공이라 한다.,EWHA,0,True
+13,row-0013,EWHA,C,등록금이 과오납된 경우에는 금액을 반환할 수 없다.,C,등록금이 과오납된 경우에는 금액을 반환할 수 없다.,EWHA,0,True
+14,row-0014,EWHA,C,필수과목과 선택과목,C,필수과목과 선택과목,EWHA,0,True
+15,row-0015,EWHA,A,학칙 개정과 대학평의원회는 무관하다.,A,학칙 개정과 대학평의원회는 무관하다.,EWHA,0,True
+16,row-0016,EWHA,B,6학점,B,6학점,EWHA,0,True
+17,row-0017,EWHA,B,1.70,B,1.70,EWHA,0,True
+18,row-0018,EWHA,D,개인 사정,D,개인 사정,EWHA,0,True
+19,row-0019,EWHA,D,3.75,D,3.75,EWHA,0,True
+20,row-0020,EWHA,D,휴학 중,D,휴학 중,EWHA,0,True
+21,row-0021,EWHA,B,부정한 방법으로 졸업 인정,B,부정한 방법으로 졸업 인정,EWHA,0,True
+22,row-0022,EWHA,A,필수/선택,A,필수/선택,EWHA,0,True
+23,row-0023,EWHA,D,문학사 - 소비자학,D,문학사 - 소비자학,EWHA,0,True
+24,row-0024,EWHA,D,제35조는 1999년 2월에 개정되었다.,D,제35조는 1999년 2월에 개정되었다.,EWHA,0,True
+25,row-0025,EWHA,,,B,건반악기과의 입학정원은 164명이다.,EWHA,0,False
+26,row-0026,MMLU,D,"""The parent(s) provide(s) written consent and the child assents verbally to participate in therapy""",D,"""The parent(s) provide(s) written consent and the child assents verbally to participate in therapy""",MMLU,1,True
+27,row-0027,MMLU,A,"""Robbery and burglary.""",A,"""Robbery and burglary.""",MMLU,1,True
+28,row-0028,MMLU,E,"""a mode of locomotion""",E,"""a mode of locomotion""",MMLU,1,True
+29,row-0029,MMLU,I,The ability of the Tang emperor to project military power on the frontier in order to impose his will,I,The ability of the Tang emperor to project military power on the frontier in order to impose his will,MMLU,1,True
+30,row-0030,MMLU,E,Erectus possessed a larger brain.,E,Erectus possessed a larger brain.,MMLU,1,True
+31,row-0031,MMLU,B,high self-esteem,B,high self-esteem,MMLU,1,True
+32,row-0032,MMLU,G,that Germany's excessive candour led to its downfall in the war,C,that the lyrics from the popular song Deutschland über alles (which eventually became the German national anthem) were evidence of Germany's aggressive attitude,EWHA,0,False
+33,row-0033,MMLU,I,provide Hermann with appropriate referrals.,I,provide Hermann with appropriate referrals.,MMLU,1,True
+34,row-0034,MMLU,E,doing so helps them satisfy their personal needs.,E,doing so helps them satisfy their personal needs.,MMLU,1,True
+35,row-0035,MMLU,B,self-perfection.,B,self-perfection.,MMLU,1,True
+36,row-0036,MMLU,J,would likewise be destroyed.,J,would likewise be destroyed.,MMLU,1,True
+37,row-0037,MMLU,C,Historical,C,Historical,MMLU,1,True
+38,row-0038,MMLU,E,"Robbery, because he used force to take possession of the purse.",D,"Robbery, because he used force in leaving with the purse.",MMLU,1,False
+39,row-0039,MMLU,A,larceny.,G,neither receiving stolen property nor larceny.,MMLU,1,False
+40,row-0040,MMLU,E,Environmental Stewardship,I,Green Marketing,MMLU,1,False
+41,row-0041,MMLU,E,"""The use of religion to ponder conceptions of the afterlife""",E,"""The use of religion to ponder conceptions of the afterlife""",MMLU,1,True
+42,row-0042,MMLU,D,The recognition of foreign judgments is dependent on the existence of appropriate bilateral or multilateral treaties,D,The recognition of foreign judgments is dependent on the existence of appropriate bilateral or multilateral treaties,MMLU,1,True
+43,row-0043,MMLU,C,traditional subjects and methods.,C,traditional subjects and methods.,MMLU,1,True
+44,row-0044,MMLU,C,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $15,028",F,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $14,028",MMLU,1,False
+45,row-0045,MMLU,A,inappropriately makes proximity morally important.,J,requires too drastic a revision to our moral scheme.,MMLU,1,False
+46,row-0046,MMLU,I,primitive stone tools excavated at great depth.,I,primitive stone tools excavated at great depth.,MMLU,1,True
+47,row-0047,MMLU,G,A theory which states that an action is morally right if it promotes the greatest good for the greatest number,G,A theory which states that an action is morally right if it promotes the greatest good for the greatest number,MMLU,1,True
+48,row-0048,MMLU,E,encephalization,H,neoteny,MMLU,1,False
+49,row-0049,MMLU,G,approach-approach,G,approach-approach,MMLU,1,True
+50,row-0050,MMLU,B,It regards morals and law as inseparable.,B,It regards morals and law as inseparable.,MMLU,1,True

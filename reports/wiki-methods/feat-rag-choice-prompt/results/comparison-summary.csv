@@ -1,0 +1,4 @@
+﻿branch,wiki_method,correct,total,accuracy_pct,ewha_correct,ewha_total,mmlu_correct,mmlu_total,mmlu_wiki_questions,all_wiki_queries,invalid_answers
+(보류)feat/rag-choice-prompt,bm25,38,50,76.0,22,25,16,25,24,24,1
+(보류)feat/rag-choice-prompt,faiss,41,50,82.0,22,25,19,25,24,24,1
+(보류)feat/rag-choice-prompt,hybrid,40,50,80.0,22,25,18,25,24,24,1

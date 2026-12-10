@@ -1,0 +1,51 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches,correct
+1,row-0001,EWHA,C,60일,D,90일,,1,False
+2,row-0002,EWHA,D,"A,B,C 중 답 없음",A,2,,1,False
+3,row-0003,EWHA,A,15학점,C,21학점,,1,False
+4,row-0004,EWHA,D,로라 : 휴학기간 경과 후 3주가 지났으나 갑자기 큰 사고가 났다는 정당한 이유 때문에 복학하지 못하였음,D,로라 : 휴학기간 경과 후 3주가 지났으나 갑자기 큰 사고가 났다는 정당한 이유 때문에 복학하지 못하였음,,1,True
+5,row-0005,EWHA,B,100명,C,110명,,1,False
+6,row-0006,EWHA,C,"등급: B+, 성적점: 3",B,등급: A-: 성적점: 3.5,,1,False
+7,row-0007,EWHA,B,문학사,D,이학사,,1,False
+8,row-0008,EWHA,C,졸업 직전 학기에 있는 학생,C,졸업 직전 학기에 있는 학생,,1,True
+9,row-0009,EWHA,C,기독교 정신,C,기독교 정신,,1,True
+10,row-0010,EWHA,B,서대문구,B,서대문구,,1,True
+11,row-0011,EWHA,B,15시간,B,15시간,,1,True
+12,row-0012,EWHA,B,학생이 소속한 제1전공과정에 기반하여 타학문과의 융복합 교육과정을 제공하는 전공을 융합전공이라 한다.,B,학생이 소속한 제1전공과정에 기반하여 타학문과의 융복합 교육과정을 제공하는 전공을 융합전공이라 한다.,,1,True
+13,row-0013,EWHA,C,등록금이 과오납된 경우에는 금액을 반환할 수 없다.,C,등록금이 과오납된 경우에는 금액을 반환할 수 없다.,,1,True
+14,row-0014,EWHA,A,전공기초과목과 전공과목,C,필수과목과 선택과목,,1,False
+15,row-0015,EWHA,A,학칙 개정과 대학평의원회는 무관하다.,A,학칙 개정과 대학평의원회는 무관하다.,,1,True
+16,row-0016,EWHA,B,6학점,B,6학점,,1,True
+17,row-0017,EWHA,C,2.00,B,1.70,,1,False
+18,row-0018,EWHA,D,개인 사정,D,개인 사정,,1,True
+19,row-0019,EWHA,B,3.00,D,3.75,,1,False
+20,row-0020,EWHA,C,재입학 후 1년 이내,D,휴학 중,,1,False
+21,row-0021,EWHA,B,부정한 방법으로 졸업 인정,B,부정한 방법으로 졸업 인정,,1,True
+22,row-0022,EWHA,A,필수/선택,A,필수/선택,,1,True
+23,row-0023,EWHA,B,기업가정신 - 벤처학사,D,문학사 - 소비자학,,1,False
+24,row-0024,EWHA,C,학점취득특별시험의 방법은 총장과 위원회가 함께 정한다.,D,제35조는 1999년 2월에 개정되었다.,,1,False
+25,row-0025,EWHA,A,휴먼기계바이오공학부 입학 정원과 무용과의 입학 정원의 합은 149명이다.,B,건반악기과의 입학정원은 164명이다.,,1,False
+26,row-0026,MMLU,D,"""The parent(s) provide(s) written consent and the child assents verbally to participate in therapy""",D,"""The parent(s) provide(s) written consent and the child assents verbally to participate in therapy""",,1,True
+27,row-0027,MMLU,A,"""Robbery and burglary.""",A,"""Robbery and burglary.""",,1,True
+28,row-0028,MMLU,J,"""all the above""",E,"""a mode of locomotion""",,1,False
+29,row-0029,MMLU,I,The ability of the Tang emperor to project military power on the frontier in order to impose his will,I,The ability of the Tang emperor to project military power on the frontier in order to impose his will,,1,True
+30,row-0030,MMLU,E,Erectus possessed a larger brain.,E,Erectus possessed a larger brain.,,1,True
+31,row-0031,MMLU,B,high self-esteem,B,high self-esteem,,1,True
+32,row-0032,MMLU,G,that Germany's excessive candour led to its downfall in the war,C,that the lyrics from the popular song Deutschland über alles (which eventually became the German national anthem) were evidence of Germany's aggressive attitude,,1,False
+33,row-0033,MMLU,I,provide Hermann with appropriate referrals.,I,provide Hermann with appropriate referrals.,,1,True
+34,row-0034,MMLU,G,doing so helps them avoid punishment.,E,doing so helps them satisfy their personal needs.,,1,False
+35,row-0035,MMLU,B,self-perfection.,B,self-perfection.,,1,True
+36,row-0036,MMLU,J,would likewise be destroyed.,J,would likewise be destroyed.,,1,True
+37,row-0037,MMLU,C,Historical,C,Historical,,1,True
+38,row-0038,MMLU,E,"Robbery, because he used force to take possession of the purse.",D,"Robbery, because he used force in leaving with the purse.",,1,False
+39,row-0039,MMLU,A,larceny.,G,neither receiving stolen property nor larceny.,,1,False
+40,row-0040,MMLU,E,Environmental Stewardship,I,Green Marketing,,1,False
+41,row-0041,MMLU,E,"""The use of religion to ponder conceptions of the afterlife""",E,"""The use of religion to ponder conceptions of the afterlife""",,1,True
+42,row-0042,MMLU,D,The recognition of foreign judgments is dependent on the existence of appropriate bilateral or multilateral treaties,D,The recognition of foreign judgments is dependent on the existence of appropriate bilateral or multilateral treaties,,1,True
+43,row-0043,MMLU,C,traditional subjects and methods.,C,traditional subjects and methods.,,1,True
+44,row-0044,MMLU,C,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $15,028",F,"Mr.Gafney's income is $14,572 and Ms. Medina's income is $14,028",,1,False
+45,row-0045,MMLU,A,inappropriately makes proximity morally important.,J,requires too drastic a revision to our moral scheme.,,1,False
+46,row-0046,MMLU,I,primitive stone tools excavated at great depth.,I,primitive stone tools excavated at great depth.,,1,True
+47,row-0047,MMLU,G,A theory which states that an action is morally right if it promotes the greatest good for the greatest number,G,A theory which states that an action is morally right if it promotes the greatest good for the greatest number,,1,True
+48,row-0048,MMLU,E,encephalization,H,neoteny,,1,False
+49,row-0049,MMLU,G,approach-approach,G,approach-approach,,1,True
+50,row-0050,MMLU,B,It regards morals and law as inseparable.,B,It regards morals and law as inseparable.,,1,True

@@ -1,0 +1,6 @@
+﻿question_number,question_id,domain,chosen,chosen_text,gold,gold_text,route,wiki_searches,correct
+25,row-0025,EWHA,A,휴먼기계바이오공학부 입학 정원과 무용과의 입학 정원의 합은 149명이다.,B,건반악기과의 입학정원은 164명이다.,EWHA,0,False
+32,row-0032,MMLU,G,that Germany's excessive candour led to its downfall in the war,C,that the lyrics from the popular song Deutschland über alles (which eventually became the German national anthem) were evidence of Germany's aggressive attitude,EWHA,0,False
+38,row-0038,MMLU,J,"Robbery, because he physically took the purse from the woman's presence.",D,"Robbery, because he used force in leaving with the purse.",MMLU,2,False
+39,row-0039,MMLU,E,theft.,G,neither receiving stolen property nor larceny.,MMLU,2,False
+48,row-0048,MMLU,E,encephalization,H,neoteny,MMLU,2,False

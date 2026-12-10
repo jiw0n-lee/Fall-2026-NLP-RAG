@@ -11,9 +11,11 @@ from pipeline.review import write_review
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=Path(__file__).parent / "data" / "testset.csv")
-    parser.add_argument("--output", type=Path, default=Path(__file__).parent / "results" / "responses.csv")
+    parser.add_argument("--output", type=Path, help="CSV path, default: results/<wiki-method>/responses.csv")
     rag.add_arguments(parser)
     args = parser.parse_args()
+    if args.output is None:
+        args.output = Path(__file__).parent / "results" / args.wiki_method / "responses.csv"
     with args.input.open(encoding="utf-8-sig", newline="") as file:
         reader = csv.DictReader(file)
         if "prompts" not in (reader.fieldnames or []):
