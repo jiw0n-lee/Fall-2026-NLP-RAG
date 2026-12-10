@@ -27,6 +27,8 @@ python run.py --input data/test_samples.csv --output responses.csv --source ewha
 
 ### 결과 CSV
 
+기본 출력 폴더는 저장소 루트의 `results/`다. `--output`을 지정하면 지정한 경로 옆에 결과표와 로그를 저장한다.
+
 | 파일 | 내용 |
 |---|---|
 | `responses.csv` | 과제 제출용 `question_id,responses` |
