@@ -34,9 +34,10 @@ def client():
 
 class CallBudget:
     """Counts LLM calls for one question and refuses the 6th."""
-    def __init__(self, qid, log_fh=None):
+    def __init__(self, qid, log_fh=None, *, request_attempts=RETRIES):
         self.qid, self.n, self.log_fh = qid, 0, log_fh
         self.api_errors = []
+        self.request_attempts = request_attempts
 
     def chat(self, messages, temperature=0.0, max_tokens=1024, role="", **kw):
         if self.n >= MAX_CALLS_PER_Q:
@@ -44,15 +45,18 @@ class CallBudget:
         assert max_tokens <= MAX_TOKENS
         self.n += 1
         api_error = None
-        for attempt in range(RETRIES):
+        for attempt in range(self.request_attempts):
             try:
-                r = client().chat.completions.create(
+                api = client()
+                if self.request_attempts == 1:
+                    api = api.with_options(max_retries=0)
+                r = api.chat.completions.create(
                     model=MODEL, messages=messages, temperature=temperature,
                     max_tokens=max_tokens, **kw)
                 out = r.choices[0].message.content or ""
                 break
             except Exception as e:
-                if attempt == RETRIES - 1:
+                if attempt == self.request_attempts - 1:
                     api_error = {"call": self.n, "role": role, "type": type(e).__name__,
                                  "status_code": getattr(e, "status_code", None),
                                  "attempts": attempt + 1}

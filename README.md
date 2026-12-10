@@ -4,3 +4,21 @@
 | 폴더 | 내용 |
 |---|---|
 | [`ewha/`](ewha/) | 이화여대 학칙 파트: PDF 전처리, 학칙 RAG 파이프라인 |
+
+## 혼합 문항 공통 실행
+
+```sh
+python -m pip install -r ewha/ewha_pipeline/requirements.txt
+python run.py --input data/test_samples.csv --output responses.csv --source ewha
+```
+
+`UPSTAGE_API_KEY`를 환경변수 또는 로컬 `.env`에 설정한다. `--source wiki`는
+팀 MMLU 코드와 `wiki_index/full_build`의 인덱스를 사용한다. `--wiki-method`로
+`bm25`, `faiss`, `hybrid`(기본값)를 선택하고 `--wiki-query-mode full`로 검색어에
+선택지를 포함할 수 있다. 답변 생성에는 항상 전체 선택지를 전달한다. 출력 CSV 옆에
+호출 내역과 사용한 지문을 각각 `.calls.jsonl`, `.details.jsonl`로 기록한다.
+
+`mmlu/`의 검색기와 `wiki_index/`는 팀 MMLU 프로젝트에서 가져왔다. 문서 URL과
+수집 날짜는 `wiki_index/full_build/chunks.jsonl`에 있다. 과제 제출에는 실제 사용한
+위키 수집 원본도 필요하다. 팀의 원본 파일을 공유 폴더에 업로드한 뒤 README에
+열람 및 다운로드 링크를 추가한다.
