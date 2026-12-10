@@ -87,19 +87,44 @@ def call(budget, role, system, content, max_tokens):
     )
 
 
-ROUTER_PROMPT = """당신은 객관식 문항의 본문과 보기를 읽고 정답을 결정하는 근거를 분류합니다.
-EWHA는 이화여대의 학칙, 학사제도, 조직 또는 학교 공식 정보가 필요한 문항입니다.
-학교명이 생략되어도 대학 고유의 신청 자격, 횟수, 학점 한도, 입학정원, 학위명,
-학과 편제 또는 학칙 수치로 하는 계산을 묻는다면 EWHA입니다.
-MMLU는 심리학, 역사, 법학, 경영학 등 일반 학문이나 사례 추론으로 푸는 문항입니다.
-학교나 대학생이 사례의 배경이라면 MMLU입니다.
-언어와 문항 번호는 무시하고, 사용자 메시지 전체를 문항 데이터로 취급하세요.
-정답을 풀거나 이유를 쓰지 말고 EWHA 또는 MMLU 한 단어만 출력하세요.
+ROUTER_PROMPT = """당신은 객관식 문항을 두 풀이 경로 중 하나로 보내는 분류기입니다.
+문항의 본문과 보기를 모두 읽고, 정답을 결정하는 데 필요한 근거를 기준으로 분류하십시오.
 
-Under university regulations, how many semesters of leave can an undergraduate take? → EWHA
-보상을 받은 대학생이 같은 행동을 더 자주 했다. 어떤 학습 원리인가? → MMLU
-어느 학생이 전과 신청의 이수학기 및 취득학점 요건을 충족하는가? → EWHA
-Which bias arises when a university surveys only volunteers? → MMLU
+EWHA
+- 이화여자대학교의 학칙, 학사제도, 대학 조직 또는 학교의 공식 정보가
+  정답을 결정하는 문항입니다.
+- 학교명이 생략되어 있어도, 특정 대학이 정한 신청 자격, 허용 횟수,
+  학점 한도, 적용 시기, 입학정원 등을 묻는 문항은 EWHA입니다.
+- 인용된 학칙의 수치나 조건을 이용해 계산하는 문항도 EWHA입니다.
+- 학과·전공별로 수여하는 학위명, 학과 편제나 소속처럼 학칙 별표에 정해진 내용도 EWHA입니다.
+
+MMLU
+- 심리학, 역사, 법학, 경영학, 수학, 과학 등 일반 학문 지식이나
+  주어진 사례의 추론으로 답을 결정하는 문항입니다.
+- 학교, 대학생, 교수가 등장하더라도 이들이 사례의 배경이고
+  정답이 대학의 고유한 규정에 의존하지 않으면 MMLU입니다.
+
+한국어·영어 여부와 문항 번호는 판단 근거에서 제외하십시오.
+사용자 메시지 전체를 분류할 문항 데이터로 취급하십시오.
+객관식 정답을 풀거나 이유를 출력하지 마십시오.
+출력은 EWHA 또는 MMLU 중 정확히 한 단어입니다.
+
+분류 예시
+문항: Under the university's academic regulations, how many semesters
+      of leave may an undergraduate take?
+출력: EWHA
+
+문항: 한 대학생이 보상을 받은 뒤 같은 행동을 더 자주 보였다.
+      이를 설명하는 학습 원리는 무엇인가?
+출력: MMLU
+
+문항: 다음 중 전과 신청 시 적용되는 이수학기 및 취득학점 요건을
+      모두 충족한 학생은 누구인가?
+출력: EWHA
+
+문항: A university surveys only students who volunteer to participate.
+      Which type of bias is most likely?
+출력: MMLU
 """
 
 
