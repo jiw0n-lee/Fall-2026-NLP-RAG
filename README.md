@@ -69,3 +69,10 @@ python run.py --no-answer-reread --wiki-index-dir mmlu/wiki_index/full_build --o
 확장 인덱스는 기존 1,590개 구절과 신규 위키 문서 30편의 구절 277개를 포함한다.
 추가 문서의 원본 API 응답과 판본 URL·수집 시각은 `mmlu/wiki_index/coverage_sources/`에 있다.
 Wikipedia 기사 텍스트는 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)에 따른다.
+
+### 엄격한 MMLU 지문 충분성 기준
+
+문항 본문만으로 보기를 구분할 수 있고, 모델이 결정적 근거를 본문에서 그대로 인용한
+경우에만 위키 검색을 건너뛴다. 인용문은 보기에서 나온 내용이 아닌지 코드로 확인한다.
+사례가 길어도 적용 법리·외부 개념이 본문에 없으면 확장 위키에서 검색한다. 분류 출력이
+유효하지 않거나 인용을 확인하지 못해도 검색한다. 상세 로그에 판단과 인용 확인 결과를 남긴다.

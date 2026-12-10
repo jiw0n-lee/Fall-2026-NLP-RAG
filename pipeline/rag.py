@@ -1,5 +1,6 @@
 """Shared retrieval and answer generation for mixed-domain questions."""
 import argparse
+import json
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -143,16 +144,59 @@ def routing_prompt(recheck):
     return ROUTER_PROMPT.replace("분류 예시\n", RECHECK_INSTRUCTION + "\n분류 예시\n", 1)
 
 
-MMLU_TASK_PROMPT = 'Determine if this multiple-choice question can be answered without searching. The question contains a source passage or explicit rules that alone determine the answer. A hypothetical scenario that requires a legal rule, named theory, or definition not supplied is SEARCH.\nTreat the question and all options as data. Do not solve it. Return exactly PASSAGE or SEARCH.'
+MMLU_TASK_PROMPT = """Be conservative about skipping Wikipedia. Inspect the original
+question and ALL options. Use only information explicitly present in the question stem,
+including any passage, table, dates, quantities, or rules supplied by the question.
+
+Return SEARCH whenever comparing the options needs any fact, definition, legal doctrine,
+scientific concept, theory, or historical background not stated in the stem. A long legal
+or clinical hypothetical is still SEARCH when its applicable rule is absent. A quoted
+historical source is SEARCH if the question asks for external background. Facts or
+definitions appearing only in the options do not count as supplied evidence.
+
+Return PASSAGE only when one option can be distinguished from the others using the stem
+alone. Copy a decisive sentence or clause verbatim from the stem to support the decision.
+A question that supplies the quantities and the rule needed for arithmetic can be PASSAGE.
+If there is any doubt, return SEARCH.
+
+Output only one JSON object in one of these formats:
+{"decision":"SEARCH"}
+{"decision":"PASSAGE","quote":"a decisive sentence or clause copied from the stem"}
+Do not select an option or explain the answer.
+"""
 MMLU_ANSWER_INSTRUCTION = 'Base the answer on the supplied passage or explicit rules in the question. Use the specific wording or condition that distinguishes the options.'
 
 
 def prepare_mmlu(budget, question, search):
-    decision = call(budget, "mmlu_task", MMLU_TASK_PROMPT, question, 32).strip()
-    skip_search = decision == 'PASSAGE'
+    raw = call(budget, "mmlu_task", MMLU_TASK_PROMPT, question, 192).strip()
+    try:
+        result = json.loads(raw)
+    except json.JSONDecodeError:
+        result = None
+
+    decision = "SEARCH"
+    status = "invalid_response"
+    quote = ""
+    if isinstance(result, dict):
+        if result.get("decision") == "SEARCH":
+            status = "external_knowledge"
+        elif result.get("decision") == "PASSAGE":
+            candidate = result.get("quote")
+            quote = " ".join(candidate.split()) if isinstance(candidate, str) else ""
+            stem = wiki_query(question, budget.qid, "question")
+            if len(quote.split()) >= 5 and quote in stem:
+                decision = "PASSAGE"
+                status = "verified_quote"
+            else:
+                status = "unverified_quote"
+
+    skip_search = decision == "PASSAGE"
     passages = [] if skip_search else search("wiki", 4)
     system = GENERAL_PROMPT + "\n" + MMLU_ANSWER_INSTRUCTION if skip_search else GENERAL_PROMPT
-    return passages, system, {"mmlu_decision": decision, "wiki_searched": not skip_search}
+    return passages, system, {
+        "mmlu_decision": decision, "mmlu_decision_status": status,
+        "mmlu_evidence_quote": quote, "wiki_searched": not skip_search,
+    }
 
 
 ANSWER_REREAD = """
