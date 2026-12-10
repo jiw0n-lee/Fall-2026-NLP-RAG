@@ -59,6 +59,7 @@ Solar가 문제와 선택지를 바탕으로 학칙 또는 위키 경로를 고�
 ```sh
 python run.py --output results/expanded.csv
 python run.py --answer-reread --output results/expanded-reread.csv
+python run.py --wiki-max-per-title 2 --output results/expanded-diverse.csv
 python run.py --wiki-index-dir mmlu/wiki_index/full_build --output results/original.csv
 ```
 
@@ -69,3 +70,5 @@ python run.py --wiki-index-dir mmlu/wiki_index/full_build --output results/origi
 `python mmlu/wiki_index/expand_corpus.py --use-archive --output-dir <새 폴더>`를 실행한다.
 수집된 Wikipedia 기사 텍스트는 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)에
 따르며, 저자 이력과 판본은 매니페스트의 개별 판본 링크에서 확인할 수 있다.
+
+`--wiki-max-per-title 2`는 같은 문서에서 두 구절까지만 우선 선택한다. 후보가 부족할 때만 보류한 구절로 채운다.

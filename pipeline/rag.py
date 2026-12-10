@@ -1,5 +1,6 @@
 """Shared retrieval and answer generation for mixed-domain questions."""
 import re
+from collections import Counter
 from functools import lru_cache
 from pathlib import Path
 
@@ -37,9 +38,20 @@ def wiki_retriever(index_dir, method):
 
 def search_wiki(query, args, limit):
     method = args.wiki_method
+    cap = args.wiki_max_per_title
     passages = wiki_retriever(args.wiki_index_dir, method).search(
-        query, (method,), k=limit, embed_query=lambda q: embed([q], query=True)[0],
+        query, (method,), k=max(limit, 10) if cap else limit, embed_query=lambda q: embed([q], query=True)[0],
     )[method]
+    if cap:
+        preferred, deferred = [], []
+        counts = Counter()
+        for passage in passages:
+            if counts[passage.title] < cap:
+                preferred.append(passage)
+                counts[passage.title] += 1
+            else:
+                deferred.append(passage)
+        passages = (preferred + deferred)[:limit]
     return [
         {"source": "wiki", "id": p.chunk_id, "title": p.title,
          "url": p.url, "text": p.text, "score": p.score}
@@ -191,6 +203,8 @@ def add_arguments(parser):
     parser.add_argument("--route-recheck", action="store_true")
     parser.add_argument("--answer-reread", action="store_true")
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
+    parser.add_argument("--wiki-max-per-title", type=int, choices=(1, 2, 3),
+                        help="Prefer at most this many passages per Wikipedia article")
     parser.add_argument("--wiki-index-dir", type=Path, default=INDEX_DIR)
     parser.add_argument("--wiki-method", choices=RETRIEVAL_METHODS, default="hybrid")
     parser.add_argument("--wiki-query-mode", choices=("question", "full"), default="question")
