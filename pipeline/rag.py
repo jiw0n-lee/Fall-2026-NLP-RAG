@@ -150,6 +150,29 @@ RECHECK_INSTRUCTION = """최종 분류를 출력하기 전에 첫 판단을 한 
 """
 
 
+ROUTE_GROUNDING = """학칙 검색 결과 활용
+- 사용자 메시지에는 분류할 문항과, 그 문항으로 이화여자대학교 학칙 문서를 검색한
+  상위 3개 조항이 함께 주어집니다.
+- 검색은 문항과 무관해도 항상 결과를 돌려주므로, 조항이 주어졌다는 사실만으로
+  EWHA로 판단하지 마십시오.
+- 정답을 고르려면 이 조항들이나 같은 학칙 문서의 다른 조항이 실제로 필요하면 EWHA입니다.
+- 조항이 단어만 겹치거나 문항과 무관하고, 일반 학문 지식이나 사례 추론으로
+  정답이 결정되면 MMLU입니다.
+
+"""
+
+
+def route_question(budget, question, args):
+    system = routing_prompt(args.route_recheck)
+    content = question
+    if args.route_grounded:
+        system = system.replace("분류 예시\n", ROUTE_GROUNDING + "분류 예시\n", 1)
+        hits = search_ewha(question, question, 3)
+        excerpts = "\n\n".join(f"[{i}] {p['title']}\n{p['text'][:700]}" for i, p in enumerate(hits, 1))
+        content = f"학칙 검색 결과:\n{excerpts}\n\n문항:\n{question}"
+    return call(budget, "route", system, content, 16).strip()
+
+
 def routing_prompt(recheck):
     if not recheck:
         return ROUTER_PROMPT
@@ -294,7 +317,7 @@ def fuse_queries(original, expanded, limit, cap=None):
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
-    route = call(budget, "route", routing_prompt(args.route_recheck), question, 16).strip()
+    route = route_question(budget, question, args)
     source = {"EWHA": "ewha", "MMLU": "wiki"}.get(route, args.source)
     wiki_base_query = wiki_query(question, qid, args.wiki_query_mode)
     queries = {"ewha": question, "wiki": wiki_base_query}
@@ -358,6 +381,7 @@ def add_arguments(parser):
     parser.add_argument("--passage-first", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--query-expansion", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--route-recheck", action="store_true")
+    parser.add_argument("--route-grounded", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-max-per-title", type=int, choices=(1, 2, 3),
