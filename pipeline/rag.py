@@ -1,5 +1,4 @@
 """Shared retrieval and answer generation for mixed-domain questions."""
-import argparse
 import json
 import re
 from collections import Counter
@@ -314,6 +313,21 @@ def fuse_queries(original, expanded, limit, cap=None):
     return [passages[cid] for cid in ranked[:limit]]
 
 
+MMLU_MISSING_EVIDENCE = """
+Use a retrieved passage only if it helps distinguish between the answer choices
+on the exact issue asked, such as a definition, exception, timing, or causal claim.
+A passage that merely discusses the same topic is not sufficient evidence.
+
+If no retrieved passage resolves the distinction, ignore the retrieved passages.
+For a passage-based question, choose the option directly supported by the original
+text. For a calculation, use the quantities and rules in the question. If outside
+knowledge is still needed, use your best knowledge and compare the plausible options.
+
+Do not attribute a claim to a passage that does not support it.
+Give one short reason and end with exactly one [ANSWER]: (X) tag.
+"""
+
+
 def solve(prompt, qid, args, log):
     question = ewha.QPREFIX.sub("", prompt).strip()
     budget = CallBudget(qid, log, request_attempts=1)
@@ -345,6 +359,8 @@ def solve(prompt, qid, args, log):
         system += "\n" + MMLU_ANSWER_INSTRUCTION
     if args.answer_reread:
         system += ANSWER_REREAD
+    if source == "wiki":
+        system += MMLU_MISSING_EVIDENCE
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     status = "invalid_tag"
@@ -381,14 +397,9 @@ def solve(prompt, qid, args, log):
 
 
 def add_arguments(parser):
-    parser.add_argument("--passage-first", action=argparse.BooleanOptionalAction, default=True)
-    parser.add_argument("--query-expansion", action=argparse.BooleanOptionalAction, default=True)
-    parser.add_argument("--route-recheck", action="store_true")
-    parser.add_argument("--route-grounded", action=argparse.BooleanOptionalAction, default=True)
-    parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
-    parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
-    parser.add_argument("--wiki-max-per-title", type=int, choices=(1, 2, 3),
-                        help="Prefer at most this many passages per Wikipedia article")
-    parser.add_argument("--wiki-index-dir", type=Path, default=INDEX_DIR)
-    parser.add_argument("--wiki-method", choices=RETRIEVAL_METHODS, default="hybrid")
-    parser.add_argument("--wiki-query-mode", choices=("question", "full"), default="question")
+    parser.set_defaults(
+        passage_first=True, query_expansion=True, route_recheck=False,
+        route_grounded=True, answer_reread=True, source="ewha",
+        wiki_max_per_title=None, wiki_index_dir=INDEX_DIR,
+        wiki_method="hybrid", wiki_query_mode="question",
+    )

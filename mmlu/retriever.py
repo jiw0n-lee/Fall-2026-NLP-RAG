@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol, cast
 
-INDEX_DIR = Path(__file__).resolve().parent / "wiki_index" / "expanded_build"
+INDEX_DIR = Path(__file__).resolve().parent / "wiki_index" / "supplemental_build"
 RETRIEVAL_METHODS = ("bm25", "faiss", "hybrid")
 TOP_K = 3
 FUSION_CANDIDATES = 10
