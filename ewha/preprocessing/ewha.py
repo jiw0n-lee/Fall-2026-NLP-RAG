@@ -19,9 +19,7 @@ DELETED_ITEM = re.compile(r"^\d+\.\s*삭제")                          # "2. 삭
 FORM = re.compile(r"^\(서식\s*제\d+호\)\s*$")                            # (서식 제1호) starts its own unit
 ART_NAME = re.compile(r"^(제\d+조(?:의\d+)?\s*[\(（][^)）]*[\)）])")
 
-# Final setting, chosen by experiments/final_preprocess_grid.py (last year's 25 Ewha questions, 2-6 runs each):
-# article chunks windowed at 600 chars (the 2019 admission-quota question was answered right in 10/10 runs vs
-# 1/10 with 1200), deleted provisions kept (no measurable difference, so the original text is left untouched).
+# Preserve amendment notes and split long articles at line boundaries.
 FINAL = dict(max_chars=600, overlap=100, drop_deleted=False)
 
 def _windows(lines, max_chars, overlap):

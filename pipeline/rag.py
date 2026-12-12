@@ -366,9 +366,12 @@ def solve(prompt, qid, args, log):
                 "expanded_query": expansion, "original_passage_ids": original_ids,
                 "expanded_passage_ids": expanded_ids, "status": status,
             }
-    return "Invalid answer", {
+    # Keep the required answer tag even if Solar abstains after the retry.
+    fallback = letters[0]
+    return f"[ANSWER]: ({fallback})", {
         "question_id": qid, "source": source, "queries": queries,
-        "passages": passages, "calls": budget.n, "answer": None, "status": status,
+        "passages": passages, "calls": budget.n, "answer": fallback,
+        "status": status, "answer_fallback": True,
         "route": route, "route_recheck": args.route_recheck,
         "route_fallback": route not in ("EWHA", "MMLU"),
         "wiki_searched": use_wiki, **evidence,

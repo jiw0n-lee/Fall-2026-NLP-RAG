@@ -1,10 +1,4 @@
-"""System prompt for the 학칙 questions (final, 2026-12-05).
-
-A Korean 4-step prompt: restate what is asked -> quote the deciding rule -> check every option -> choose.
-It follows the same steps as the earlier English prompt, rewritten in Korean because the questions and excerpts
-are Korean. On last year's 24 questions with the final retrieval it scored 72/72 (3 runs) and 216/216 (9 runs),
-against 70/72 for the earlier English prompt (v5 + consistency rule).
-"""
+"""Korean answer prompt for multiple-choice questions about Ewha regulations."""
 
 SYSTEM_PROMPT = """당신은 이화여자대학교 학칙에 대한 객관식 문제를 푸는 사람입니다.
 문제와 함께 주어진 학칙 발췌문 [1], [2], ...를 근거로 답하세요.

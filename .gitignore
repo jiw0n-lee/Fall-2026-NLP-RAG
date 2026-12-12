@@ -10,3 +10,6 @@ ewha.pdf
 /data/testset.csv
 
 /mmlu/wiki_index/.wiki_embedding_cache/
+
+/data/test_samples.csv
+/ewha/ewha_pipeline/data/*.csv
