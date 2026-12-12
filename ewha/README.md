@@ -9,7 +9,9 @@
 PDF 전처리부터 다시 실행하려면 수업 PDF를 이 폴더에 `ewha.pdf`로 둔다.
 
 ```sh
+cd ewha
 python -m pip install pymupdf
+mkdir -p data
 python -m preprocessing.build_passages
 ```
 
