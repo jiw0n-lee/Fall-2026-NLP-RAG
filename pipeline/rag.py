@@ -8,6 +8,7 @@ from pathlib import Path
 from ewha.ewha_pipeline.ewha_rag import pipeline as ewha
 from ewha.ewha_pipeline.ewha_rag.answers import option_letters
 from ewha.ewha_pipeline.ewha_rag.llm import CallBudget, MAX_CALLS_PER_Q, embed
+from pipeline import d11
 from mmlu.data_loader import parse_question
 from mmlu.query_builder import build_query
 from mmlu.retriever import INDEX_DIR, RETRIEVAL_METHODS, RRF_CONSTANT, WikiRetriever
@@ -361,6 +362,7 @@ def solve(prompt, qid, args, log):
         system += ANSWER_REREAD
     if source == "wiki":
         system += MMLU_MISSING_EVIDENCE
+    system, audit = d11.adapt(system, question, source, getattr(args, "experiment", "E00"))
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     status = "invalid_tag"
@@ -374,7 +376,7 @@ def solve(prompt, qid, args, log):
             explanation = ANSWER_TAG.sub("", response).replace("[ANSWER]", "").strip()
             formatted = "\n".join(filter(None, (explanation, f"[ANSWER]: ({answer})")))
             return formatted, {
-                "question_id": qid, "source": source, "queries": queries,
+                **audit, "question_id": qid, "source": source, "queries": queries,
                 "passages": passages, "calls": budget.n, "answer": answer,
                 "route": route, "route_recheck": args.route_recheck,
                 "route_fallback": route not in ("EWHA", "MMLU"),
@@ -385,7 +387,7 @@ def solve(prompt, qid, args, log):
     # Keep the required answer tag even if Solar abstains after the retry.
     fallback = letters[0]
     return f"[ANSWER]: ({fallback})", {
-        "question_id": qid, "source": source, "queries": queries,
+        **audit, "question_id": qid, "source": source, "queries": queries,
         "passages": passages, "calls": budget.n, "answer": fallback,
         "status": status, "answer_fallback": True,
         "route": route, "route_recheck": args.route_recheck,
@@ -397,6 +399,8 @@ def solve(prompt, qid, args, log):
 
 
 def add_arguments(parser):
+    parser.add_argument("--experiment", choices=d11.MODES, default="E00",
+                        help="E00 = jisu/new-work, E01 = D11, D09 = bias only, D10 = domain only")
     parser.set_defaults(
         passage_first=True, query_expansion=True, route_recheck=False,
         route_grounded=True, answer_reread=True, source="ewha",

@@ -23,7 +23,7 @@ def client():
     if _client is None:
         key = os.environ.get("UPSTAGE_API_KEY")
         if not key and os.path.exists(".env"):          # optional local .env (never submitted)
-            for ln in open(".env", encoding="utf-8"):
+            for ln in open(".env", encoding="utf-8-sig"):
                 if ln.strip().startswith("UPSTAGE_API_KEY="):
                     key = ln.split("=", 1)[1].strip().strip('"\'')
         if not key:
