@@ -10,21 +10,21 @@ Across five evaluation runs on 25 questions (12 Ewha and 13 MMLU-Pro), the syste
 
 ```mermaid
 flowchart TD
-    I(["Input CSV: question and all answer choices"]) --> P["Retrieve up to 3 regulation passages for routing"]
-    P --> R{"Grounded Router<br/>Can university regulations determine the answer?"}
-    R -->|EWHA| E["Hybrid retrieval<br/>Ewha university regulations"]
-    R -->|MMLU| S{"Rule-based screening<br/>Provided passage or calculation rules?"}
-    S -->|Yes| V{"Passage sufficiency assessment<br/>and quotation verification passed?"}
-    S -->|No| W["English Wikipedia retrieval<br/>Original and expanded queries"]
+    I(["Input CSV<br/>Question + choices"]) --> P["Routing retrieval<br/>Top 3 passages"]
+    P --> R{"Grounded Router<br/>Regulation-based?"}
+    R -->|EWHA| E["Ewha regulations<br/>Hybrid retrieval"]
+    R -->|MMLU| S{"Rule-based check<br/>Passage or calculation?"}
+    S -->|Yes| V{"Sufficient passage?<br/>Valid quotation?"}
+    S -->|No| W["Wikipedia retrieval<br/>Query expansion"]
     V -->|No| W
-    V -->|Yes| D["Skip Wikipedia retrieval<br/>Use the passage and question conditions"]
-    W --> F["Two-stage RRF<br/>Up to 4 Wikipedia passages"]
-    E --> A["Prioritize relevant academic year<br/>Up to 4 regulation passages"]
-    A --> G["Solar Mini 4: answer generation<br/>Re-read the question and choices"]
+    V -->|Yes| D["Skip retrieval<br/>Use given information"]
+    W --> F["Two-stage RRF<br/>Top 4 passages"]
+    E --> A["Academic year priority<br/>Up to 4 passages"]
+    A --> G["Solar Mini 4<br/>Answer generation"]
     D --> G
     F --> G
-    G --> C["Validate answer choice<br/>Retry once if necessary"]
-    C --> O(["Output CSV in input order"])
+    G --> C["Validate answer<br/>Retry if needed"]
+    C --> O(["Output CSV<br/>Input order"])
     classDef io fill:#172D47,stroke:#172D47,color:#FFFFFF
     classDef common fill:#F1F5F9,stroke:#94A3B8,color:#172D47
     classDef route fill:#EDE9FE,stroke:#8B5CF6,color:#432681
