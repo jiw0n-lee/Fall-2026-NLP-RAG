@@ -1,39 +1,132 @@
-# Fall-2026-NLP-RAG
+# Fall 2026 NLP — Retrieval-Augmented Question Answering
 
-이화여대 학칙과 MMLU-Pro 객관식 문제를 푸는 RAG 시스템이다. 분류 전에 학칙 발췌문 3개를 검색해 Solar에 질문과 함께 보낸다. 학칙에 의존하는 문항은 학칙을 검색하고, 일반 문항은 지문만으로 풀거나 위키백과를 검색한다. 통합 검색과 답변 생성에는 Solar Mini 4를 사용한다.
+This project answers multiple-choice questions about Ewha Womans University regulations and MMLU-Pro topics. A grounded router checks whether Ewha regulations can resolve the question. For general questions, the system decides whether the supplied passage is sufficient or Wikipedia retrieval is needed.
 
-## 실행
+**Mean accuracy across five runs on the 25-question evaluation set was 88.80% (22.2 correct answers per run).** See [Evaluation](#evaluation) for the domain results and runtimes.
 
-Python 3.10 이상에서 실행한다. Upstage 키는 환경 변수 `UPSTAGE_API_KEY` 또는 로컬 `.env`에 설정한다.
+## Environment
+
+Use Python 3.10 or later and an Upstage API key with access to chat and embedding models. Run all commands from the repository root, where [run.py](run.py) is located.
+
+| Component | Model or dependency |
+| --- | --- |
+| Routing, evidence assessment, query expansion and answer generation | `solar-mini4-260922` |
+| Query embeddings at inference time | `solar-embedding-2-query` |
+| Document embeddings in the prebuilt indexes | `solar-embedding-2-passage` |
+| Python packages | `faiss-cpu`, `numpy`, `openai`, `pandas`, `rank-bm25` |
+
+The [requirements file](ewha/ewha_pipeline/requirements.txt) specifies package names without exact versions. The original evaluation environment's package versions are unavailable. To record a new environment, run `python --version` and `python -m pip freeze`.
+
+## Quick start
+
+### 1. Install dependencies
 
 ```sh
 python -m pip install -r ewha/ewha_pipeline/requirements.txt
+```
+
+### 2. Configure Upstage access
+
+Create a local file named `.env` next to `run.py` and replace the placeholder with your key.
+
+```dotenv
+UPSTAGE_API_KEY=your_api_key_here
+```
+
+Alternatively, set the environment variable in the same PowerShell session used to run the script.
+
+```powershell
+$env:UPSTAGE_API_KEY = "your_api_key_here"
+```
+
+The environment variable takes precedence. If you see `Set UPSTAGE_API_KEY environment variable`, check the current directory and make sure the file is named `.env` rather than `.env.txt`. Keep credentials out of Git and exclude `.env` from the submission ZIP.
+
+### 3. Prepare the input
+
+Create a `data` directory next to `run.py` and save the course-provided CSV as `data/test_samples.csv`. The repository includes the processed documents and indexes. You can run inference without downloading raw sources or rebuilding embeddings.
+
+### 4. Run the integrated pipeline
+
+```sh
 python run.py --input data/test_samples.csv --output results/responses.csv
 ```
 
-올해 수업에서 제공한 CSV를 `data/test_samples.csv`에 둔다. `prompts` 열이 필요하고 `question_id`가 있으면 그대로 쓴다. 문항마다 Grounded Router로 풀이 경로를 정한다.
+With these default paths, `python run.py` is equivalent. The script creates the output directory automatically and writes the predictions after processing all questions.
 
-출력은 `question_id,responses` 두 열이다. 답변 재요청 후에도 유효한 선택지가 없으면 첫 보기를 내보내고 `.details.jsonl`에 `answer_fallback`을 남긴다.
+## Input and output
 
-## 검색 자료
+Use a UTF-8 CSV with a header row. Enclose multiline prompts and fields containing commas in double quotes.
 
-- 학칙은 수업에서 제공한 PDF를 사용한다. 전처리 방법은 [학칙 문서](ewha/README.md)에 있다.
-- 일반 문항은 MediaWiki Action API로 수집한 영어 위키백과 문서를 사용한다. 보강 전 자료는 69편이다. [위키 원본 ZIP](https://drive.google.com/file/d/1JiDWu5nz8xUmMNnmDphSVVre56GreDXj/view?usp=drivesdk)의 `base/sources.json`과 `additional/manifest.json`에 출처, 판본 및 수집일이 있다. 이 ZIP에는 보강 전 69편이 들어 있다. 추가 16편의 API 응답과 수집 정보는 [보강 원본 자료](mmlu/wiki_index/supplemental_sources/)에 있다.
-- 평가 문항과 정답은 검색 자료에서 제외했다. 이전 학기 평가 자료는 개발 중 설정 비교에 사용했다.
+| Input column | Required | Purpose |
+| --- | --- | --- |
+| `prompts` | Yes | Question text and labeled answer choices |
+| `question_id` | No | Preserved when present. Missing or empty IDs become `row-0001`, `row-0002`, etc., by row position. |
+| `answers` | No | Reference labels used only for scoring after inference |
 
-## grounded-router에서 가져온 구조
+The primary output, `results/responses.csv`, preserves input order and contains `question_id` and `responses`. Each response includes a final choice such as `[ANSWER]: (B)`.
 
-이 브랜치는 원본 `grounded-router`의 커밋 `3156ffd`에서 시작했다.
-지원님이 적용한 Grounded Router는 문항과 전체 보기, 학칙 검색 상위 3개 조항을 받아 해당 조항으로 답을 결정할 수 있는지 판단한다.
-EWHA는 학칙 하이브리드 검색으로 풀고, MMLU는 지문에 근거가 충분하면 바로 푼다. 외부 근거가 필요하면 원래 검색어와 확장 검색어로 위키를 검색하고 RRF로 합쳐 최대 4구절을 사용한다. 답변 전 재독도 원본에 포함되어 있다.
+| Additional file in `results/` | Contents |
+| --- | --- |
+| `responses.calls.jsonl` | Chat call log |
+| `responses.details.jsonl` | Routing decisions, retrieval evidence and answer status |
+| `responses.review.csv` | Per-question predictions, labels and grading status |
+| `responses.errors.csv` | Incorrect predictions among graded questions |
+| `responses.summary.csv` | Counts and accuracy over graded questions |
 
-## jisu/new-work 변경 사항
+Missing or unrecognized labels are marked `ungraded`. Accuracy is blank if no questions can be graded.
 
-- MMLU 기본 위키 인덱스를 `expanded_build`에서 [`supplemental_build`](mmlu/wiki_index/supplemental_build/)로 바꿨다. 영어 위키백과 문서 16편과 155구절을 추가해 총 85편, 2,022구절이다. 추가 문서와 판본은 [출처 목록](mmlu/wiki_index/supplemental_sources/manifest.json)에서 확인할 수 있다.
-- MMLU 답변 프롬프트에 근거 사용 지침을 추가했다. 정의, 예외, 시점 등 보기를 가르는 조건을 설명하는 구절만 사용한다. 그런 구절이 없으면 지문의 직접 근거, 문제에 제시된 계산 조건, 관련 배경지식을 문제 유형에 맞게 사용한다. 기존 답변 호출 안에서 적용한다.
-- 실험용 실행 옵션을 정리하고, 보강 인덱스와 근거 사용 지침을 기본 설정에 포함했다.
-| 4 | 41 | 44 | 18 | 21 |
-| 5 | 43 | 46 | 20 | 23 |
+## System architecture
 
-39번은 0/5에서 5/5로 개선됐다. 38번과 48번은 두 버전 모두 0/5였다.
-이 비교는 보강 인덱스와 프롬프트를 함께 적용한 결과다.
+The [integrated pipeline](pipeline/rag.py) first retrieves up to three Ewha excerpts. Solar reads them alongside the question and all choices to decide whether the regulations determine the answer.
+
+- **Ewha.** The system retrieves up to four regulation excerpts for the answer. When the question specifies an academic year, the selection logic prioritizes matching admission quota tables.
+- **MMLU-Pro.** A rule-based check looks for a supplied source or a numerical rule with at least two numbers. Questions that fail this check go directly to Wikipedia search. For candidates that pass, Solar assesses whether the question contains enough evidence. The pipeline skips Wikipedia only if Solar returns `PASSAGE` and a quote of at least five words that occurs in the question stem and does not end in a question mark. Otherwise, it searches Wikipedia.
+
+## Retrieval strategy
+
+Both collections use BM25 for lexical matching and FAISS for vector similarity. The [Wikipedia retriever](mmlu/retriever.py) combines rankings through two stages of reciprocal rank fusion (RRF).
+
+1. **Across retrieval methods.** For each query, combine BM25 and FAISS rankings. Each occurrence contributes `1 / (60 + rank)` to the passage score.
+2. **Across queries.** Search with the original question stem and, when available, a Solar-generated expansion. Fuse the two hybrid rankings by passage ID and retain up to four passages. If expansion is unavailable, use the original ranking.
+
+## Answer generation
+
+The answer prompt asks Solar to reread the question and all options before selecting an answer. For MMLU-Pro, it prioritizes evidence that distinguishes the choices, such as a definition, exception or time constraint. If retrieved passages lack relevant evidence, the model can use the supplied text, calculation rules or background knowledge.
+
+The pipeline allows up to five chat calls per question, excluding embedding requests. It checks the selected letter against the available choices and retries an invalid answer once if the call budget permits. If no valid choice is recovered, it returns the first option and records `answer_fallback: true` in the details log.
+
+## Data sources
+
+- **Ewha regulations.** The course-provided PDF was processed into [regulation passages](ewha/ewha_pipeline/retriever/ewha.txt) and a [FAISS index with metadata](ewha/ewha_pipeline/retriever/ewha_index/). See the [preprocessing notes](ewha/README.md) for the optional PDF extraction procedure.
+- **English Wikipedia.** The [active index](mmlu/wiki_index/supplemental_build/) contains 2,022 passages from 85 articles collected through the MediaWiki Action API. The [original source archive](https://drive.google.com/file/d/1JiDWu5nz8xUmMNnmDphSVVre56GreDXj/view?usp=drivesdk) covers 69 articles. See `base/sources.json` and `additional/manifest.json` inside the archive for provenance. The remaining 16 articles contributed 155 passages. Their [raw responses](mmlu/wiki_index/supplemental_sources/) and [revision manifest](mmlu/wiki_index/supplemental_sources/manifest.json) are included in this repository.
+
+Evaluation questions and answer keys were excluded from the retrieval collections. Previous-semester evaluation material was used during development to compare configurations.
+
+## Evaluation
+
+The evaluation covered 12 Ewha questions and 13 MMLU-Pro questions over five runs. Counts and elapsed times below are means per run for each group. Integrated covers all 25 questions.
+
+| Group | Questions | Mean correct | Mean incorrect | Mean accuracy | Mean elapsed time |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ewha | 12 | 12.0 | 0.0 | 100.00% | 32.43 s |
+| MMLU-Pro | 13 | 10.2 | 2.8 | 78.46% | 24.49 s |
+| **Integrated** | **25** | **22.2** | **2.8** | **88.80%** | **56.31 s** |
+
+### Accuracy by run
+
+| Run | Ewha | MMLU-Pro | Integrated |
+| --- | ---: | ---: | ---: |
+| 1 | 100.00% | 76.92% | 88.00% |
+| 2 | 100.00% | 84.62% | 92.00% |
+| 3 | 100.00% | 84.62% | 92.00% |
+| 4 | 100.00% | 69.23% | 88.00% |
+| 5 | 100.00% | 76.92% | 84.00% |
+| **Mean** | **100.00%** | **78.46%** | **88.80%** |
+
+The integrated column preserves the reported full-set scores. In runs 4 and 5, combining the domain counts would yield 84% and 88%, respectively, in the opposite order. Both series give the same five-run mean of 88.80%. The run-level records are needed to resolve the ordering.
+
+## Reproducibility
+
+One invocation processes one CSV once. To repeat the integrated evaluation, use the same labeled 25-question CSV for five runs and give each output a distinct name, such as `results/run1.csv` through `results/run5.csv`. This preserves the corresponding summaries and logs. Check that each summary has 25 graded rows before averaging `accuracy_pct`. For domain-only measurements, run the corresponding 12- and 13-question CSVs separately.
+
+The script does not generate a five-run report or measure total elapsed time. Measure wall-clock time around each invocation. Model responses and latency can vary across API calls.
