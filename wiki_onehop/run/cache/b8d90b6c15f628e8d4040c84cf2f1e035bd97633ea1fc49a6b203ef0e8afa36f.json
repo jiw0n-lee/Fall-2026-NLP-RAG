@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 586276,
+          "ns": 0,
+          "title": "Social philosophy",
+          "extract": "Social philosophy is the study and interpretation of society and social institutions in terms of ethical values rather than empirical relations. Social philosophers emphasize understanding the social contexts for political, legal, moral and cultural questions, and the development of novel theoretical frameworks, from social ontology to care ethics to cosmopolitan theories of democracy, natural law, human rights, gender equity and global justice.\n\n\n== Subdisciplines ==\nThere is often a considerable overlap between the questions addressed by social philosophy and ethics or value theory. Other forms of social philosophy include political philosophy and jurisprudence, which are largely concerned with the societies of state and government and their functioning.\nSocial philosophy, ethics, and political philosophy all share intimate connections with other disciplines in the social sciences and the humanities. In turn, the social sciences themselves are of focal interest to the philosophy of social science.'\nIn his book, What is Political Philosophy, Leo Strauss made distinctions between social and political philosophy. Both fields of philosophy center around essentially the same subject, but social philosophy takes those questions from the broader view of \"society\".\nSocial philosophy is broadly interdisciplinary, looking at all of phenomenology, epistemology, and philosophy of language from a sociological perspective; phenomenological sociology, social epistemology and sociology of language respectively.\n\n\n== Relevant topics ==\nSome social philosophy is concerned with identity, and defining strata that categorize society, for example race and gender. Other social philosophy examines agency and free will, and whether people socialized in a particular way are accountable for their actions.\n\n\n=== Issues addressed by social philosophy ===\nConflict theory\nCritical theory\nDeviancy\nRacism\nSocial class\nSocial inequality\nSocial justice\nSocial phenomenology\nStructural violence\nStructure and agency\n\n\n== See also ==\n\n\n== References ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T23:22:16Z",
+          "lastrevid": 1387651967,
+          "length": 4722,
+          "fullurl": "https://en.wikipedia.org/wiki/Social_philosophy",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Social_philosophy&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Social_philosophy"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Social+philosophy&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:59:54.253186+00:00"
+}

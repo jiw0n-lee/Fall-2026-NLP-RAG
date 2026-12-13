@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 306320,
+          "ns": 0,
+          "title": "Ideal (ethics)",
+          "extract": "An ideal is a principle or value that one actively pursues as a goal, usually in the context of ethics, and one's prioritization of ideals can serve to indicate the extent of one's dedication to each. The belief in ideals is called ethical idealism, and the history of ethical idealism includes a variety of philosophers.\nIn some theories of applied ethics, such as that of Rushworth Kidder, there is importance given to such orders as a way to resolve disputes. In law, for instance, a judge is sometimes called on to resolve the balance between the ideal of truth, which would advise hearing out all evidence, and the ideal of fairness. Given the complexity of putting ideals into practice, and resolving conflicts between them, it is not uncommon to see them reduced to dogma. One way to avoid this, according to Bernard Crick, is to have ideals that themselves are descriptive of a process, rather than an outcome.  His political virtues try to raise the practical habits useful in resolving disputes into ideals of their own. A virtue, in general, is an ideal that one can make a habit.\nIn his Law of Peoples, philosopher John Rawls describes an \"ideal\" conception of the foreign relations obligations of states as one based on Jean-Jacques Rousseau's conception of a social contract, taking \"men as they are and laws as they might be\" as his starting point. The ideal conception establishes laws which people will follow. The \"nonideal\" concept adapts the ideal to the fact that people do not always follow the laws. \n\n\n== See also ==\nDominant culture\nEuthyphro dilemma\nHistory of ethical idealism\nSelf-sufficiency\nSocial justice\n\n\n== References ==\n\n\n== External links ==\n Quotations related to Ideal at Wikiquote",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T07:13:31Z",
+          "lastrevid": 1352847887,
+          "length": 2782,
+          "fullurl": "https://en.wikipedia.org/wiki/Ideal_(ethics)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Ideal_(ethics)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Ideal_(ethics)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Ideal+%28ethics%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:57:45.974614+00:00"
+}

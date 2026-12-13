@@ -1,0 +1,398 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 2001231,
+          "ns": 0,
+          "title": "Evidence (law)",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Rule of man"
+            },
+            {
+              "ns": 0,
+              "title": "Rulemaking"
+            },
+            {
+              "ns": 0,
+              "title": "Salem witch trials"
+            },
+            {
+              "ns": 0,
+              "title": "Search and seizure"
+            },
+            {
+              "ns": 0,
+              "title": "Search of persons"
+            },
+            {
+              "ns": 0,
+              "title": "Search warrant"
+            },
+            {
+              "ns": 0,
+              "title": "Sedition"
+            },
+            {
+              "ns": 0,
+              "title": "Self-authenticating document"
+            },
+            {
+              "ns": 0,
+              "title": "Self-defence in English law"
+            },
+            {
+              "ns": 0,
+              "title": "Self-incrimination"
+            },
+            {
+              "ns": 0,
+              "title": "Sentence (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Sentencing disparity"
+            },
+            {
+              "ns": 0,
+              "title": "Sentencing guidelines"
+            },
+            {
+              "ns": 0,
+              "title": "Sentencing reform"
+            },
+            {
+              "ns": 0,
+              "title": "Sex offender registry"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual Offences Act 2003"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual assault"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual offences in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Sexually violent predator laws"
+            },
+            {
+              "ns": 0,
+              "title": "Sharia"
+            },
+            {
+              "ns": 0,
+              "title": "Silent witness rule"
+            },
+            {
+              "ns": 0,
+              "title": "Similar fact evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Slavery in international law"
+            },
+            {
+              "ns": 0,
+              "title": "Socialist law"
+            },
+            {
+              "ns": 0,
+              "title": "Sociology of law"
+            },
+            {
+              "ns": 0,
+              "title": "Solicitor"
+            },
+            {
+              "ns": 0,
+              "title": "Sources of law"
+            },
+            {
+              "ns": 0,
+              "title": "Space law"
+            },
+            {
+              "ns": 0,
+              "title": "Spectral evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Speedy trial"
+            },
+            {
+              "ns": 0,
+              "title": "Spoliation of evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Sporting event"
+            },
+            {
+              "ns": 0,
+              "title": "Sports law in the United States"
+            },
+            {
+              "ns": 0,
+              "title": "Spousal privilege"
+            },
+            {
+              "ns": 0,
+              "title": "Squatting"
+            },
+            {
+              "ns": 0,
+              "title": "State of emergency"
+            },
+            {
+              "ns": 0,
+              "title": "State secrets privilege"
+            },
+            {
+              "ns": 0,
+              "title": "Statute"
+            },
+            {
+              "ns": 0,
+              "title": "Statute of Frauds"
+            },
+            {
+              "ns": 0,
+              "title": "Statute of limitations"
+            },
+            {
+              "ns": 0,
+              "title": "Statutory law"
+            },
+            {
+              "ns": 0,
+              "title": "Stone Sour (album)"
+            },
+            {
+              "ns": 0,
+              "title": "Strict liability (criminal)"
+            },
+            {
+              "ns": 0,
+              "title": "Strict rules of evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Summary offence"
+            },
+            {
+              "ns": 0,
+              "title": "Suspect"
+            },
+            {
+              "ns": 0,
+              "title": "Suspended sentence"
+            },
+            {
+              "ns": 0,
+              "title": "Taking without owner's consent"
+            },
+            {
+              "ns": 0,
+              "title": "Tampering with evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Tax law"
+            },
+            {
+              "ns": 0,
+              "title": "Terry stop"
+            },
+            {
+              "ns": 0,
+              "title": "Testimony"
+            },
+            {
+              "ns": 0,
+              "title": "The Crown"
+            },
+            {
+              "ns": 0,
+              "title": "Theft"
+            },
+            {
+              "ns": 0,
+              "title": "Theft Act 1968"
+            },
+            {
+              "ns": 0,
+              "title": "Theft Act 1978"
+            },
+            {
+              "ns": 0,
+              "title": "Three-strikes law"
+            },
+            {
+              "ns": 0,
+              "title": "Tort"
+            },
+            {
+              "ns": 0,
+              "title": "Torture"
+            },
+            {
+              "ns": 0,
+              "title": "Totality principle"
+            },
+            {
+              "ns": 0,
+              "title": "Transport law"
+            },
+            {
+              "ns": 0,
+              "title": "Treason"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty"
+            },
+            {
+              "ns": 0,
+              "title": "Trespass"
+            },
+            {
+              "ns": 0,
+              "title": "Trial"
+            },
+            {
+              "ns": 0,
+              "title": "Trial advocacy"
+            },
+            {
+              "ns": 0,
+              "title": "Trial as an adult"
+            },
+            {
+              "ns": 0,
+              "title": "Tribunal"
+            },
+            {
+              "ns": 0,
+              "title": "Trier of fact"
+            },
+            {
+              "ns": 0,
+              "title": "Trust (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Trust law"
+            },
+            {
+              "ns": 0,
+              "title": "Ultimate issue (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Ultra vires"
+            },
+            {
+              "ns": 0,
+              "title": "Unenforced law"
+            },
+            {
+              "ns": 0,
+              "title": "Unlawful assembly"
+            },
+            {
+              "ns": 0,
+              "title": "Unlawful killing"
+            },
+            {
+              "ns": 0,
+              "title": "Uttering"
+            },
+            {
+              "ns": 0,
+              "title": "Verdict"
+            },
+            {
+              "ns": 0,
+              "title": "Vicarious liability (criminal)"
+            },
+            {
+              "ns": 0,
+              "title": "Victims' rights"
+            },
+            {
+              "ns": 0,
+              "title": "Violent disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Wasting police time"
+            },
+            {
+              "ns": 0,
+              "title": "Wayback Machine"
+            },
+            {
+              "ns": 0,
+              "title": "Webcam blackmail"
+            },
+            {
+              "ns": 0,
+              "title": "Wikisource"
+            },
+            {
+              "ns": 0,
+              "title": "Will and testament"
+            },
+            {
+              "ns": 0,
+              "title": "William Murray, 1st Earl of Mansfield"
+            },
+            {
+              "ns": 0,
+              "title": "Witness"
+            },
+            {
+              "ns": 0,
+              "title": "Witness impeachment"
+            },
+            {
+              "ns": 0,
+              "title": "Witness intimidation"
+            },
+            {
+              "ns": 0,
+              "title": "Witness tampering"
+            },
+            {
+              "ns": 0,
+              "title": "Women in law"
+            },
+            {
+              "ns": 0,
+              "title": "Xeer"
+            },
+            {
+              "ns": 0,
+              "title": "Yassa"
+            },
+            {
+              "ns": 0,
+              "title": "Zero tolerance"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=2001231&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=2001231%7C0%7CRule_of_man&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:04.191514+00:00"
+}

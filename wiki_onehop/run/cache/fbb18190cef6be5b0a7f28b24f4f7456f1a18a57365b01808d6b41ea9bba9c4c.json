@@ -1,0 +1,429 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 465334,
+          "ns": 0,
+          "title": "Financial accounting",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Account (accountancy)"
+            },
+            {
+              "ns": 0,
+              "title": "Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting equation"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting networks and associations"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting period"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting research"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting standard"
+            },
+            {
+              "ns": 0,
+              "title": "Accrual"
+            },
+            {
+              "ns": 0,
+              "title": "Amortization (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Annual report"
+            },
+            {
+              "ns": 0,
+              "title": "Asset"
+            },
+            {
+              "ns": 0,
+              "title": "Audit"
+            },
+            {
+              "ns": 0,
+              "title": "Auditor's report"
+            },
+            {
+              "ns": 0,
+              "title": "Balance sheet"
+            },
+            {
+              "ns": 0,
+              "title": "Bank"
+            },
+            {
+              "ns": 0,
+              "title": "Bank reconciliation"
+            },
+            {
+              "ns": 0,
+              "title": "Bookkeeping"
+            },
+            {
+              "ns": 0,
+              "title": "Budget"
+            },
+            {
+              "ns": 0,
+              "title": "Business owner"
+            },
+            {
+              "ns": 0,
+              "title": "Capital expenditure"
+            },
+            {
+              "ns": 0,
+              "title": "Cash"
+            },
+            {
+              "ns": 0,
+              "title": "Cash flow statement"
+            },
+            {
+              "ns": 0,
+              "title": "Constant item purchasing power accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Constant purchasing power accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Convergence of accounting standards"
+            },
+            {
+              "ns": 0,
+              "title": "Corporation"
+            },
+            {
+              "ns": 0,
+              "title": "Cost accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Cost of goods sold"
+            },
+            {
+              "ns": 0,
+              "title": "Creative accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Current asset"
+            },
+            {
+              "ns": 0,
+              "title": "DIRTI 5"
+            },
+            {
+              "ns": 0,
+              "title": "Debits and credits"
+            },
+            {
+              "ns": 0,
+              "title": "Deloitte"
+            },
+            {
+              "ns": 0,
+              "title": "Depreciation"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Double-entry bookkeeping system"
+            },
+            {
+              "ns": 0,
+              "title": "Earnings before interest, taxes, depreciation, and amortization"
+            },
+            {
+              "ns": 0,
+              "title": "Earnings management"
+            },
+            {
+              "ns": 0,
+              "title": "Economic entity"
+            },
+            {
+              "ns": 0,
+              "title": "Employees"
+            },
+            {
+              "ns": 0,
+              "title": "Equity (finance)"
+            },
+            {
+              "ns": 0,
+              "title": "Error account"
+            },
+            {
+              "ns": 0,
+              "title": "Expense"
+            },
+            {
+              "ns": 0,
+              "title": "FIFO and LIFO accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Fair value"
+            },
+            {
+              "ns": 0,
+              "title": "Financial audit"
+            },
+            {
+              "ns": 0,
+              "title": "Financial statement"
+            },
+            {
+              "ns": 0,
+              "title": "Financial statement analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Financial statement audit"
+            },
+            {
+              "ns": 0,
+              "title": "Fiscal year"
+            },
+            {
+              "ns": 0,
+              "title": "Forensic accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Fund accounting"
+            },
+            {
+              "ns": 0,
+              "title": "General journal"
+            },
+            {
+              "ns": 0,
+              "title": "General ledger"
+            },
+            {
+              "ns": 0,
+              "title": "Generally Accepted Auditing Standards"
+            },
+            {
+              "ns": 0,
+              "title": "Generally accepted accounting principles"
+            },
+            {
+              "ns": 0,
+              "title": "Going concern"
+            },
+            {
+              "ns": 0,
+              "title": "Goodwill (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Government agencies"
+            },
+            {
+              "ns": 0,
+              "title": "Governmental accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Gross income"
+            },
+            {
+              "ns": 0,
+              "title": "Historical cost"
+            },
+            {
+              "ns": 0,
+              "title": "History of accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Hollywood accounting"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Income statement"
+            },
+            {
+              "ns": 0,
+              "title": "Internal audit"
+            },
+            {
+              "ns": 0,
+              "title": "International Accounting Standards Board"
+            },
+            {
+              "ns": 0,
+              "title": "International Financial Reporting Standards"
+            },
+            {
+              "ns": 0,
+              "title": "International Standards on Auditing"
+            },
+            {
+              "ns": 0,
+              "title": "Ledger"
+            },
+            {
+              "ns": 0,
+              "title": "Liability (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Liability (financial accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Luca Pacioli"
+            },
+            {
+              "ns": 0,
+              "title": "Management Accounting Principles"
+            },
+            {
+              "ns": 0,
+              "title": "Management accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Management discussion and analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Matching principle"
+            },
+            {
+              "ns": 0,
+              "title": "Materiality (auditing)"
+            },
+            {
+              "ns": 0,
+              "title": "Net income"
+            },
+            {
+              "ns": 0,
+              "title": "OCLC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Off-balance-sheet"
+            },
+            {
+              "ns": 0,
+              "title": "Operating expense"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Positive accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Profit (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Retained earnings"
+            },
+            {
+              "ns": 0,
+              "title": "Revenue"
+            },
+            {
+              "ns": 0,
+              "title": "Revenue recognition"
+            },
+            {
+              "ns": 0,
+              "title": "Sarbanes–Oxley Act"
+            },
+            {
+              "ns": 0,
+              "title": "Shareholder"
+            },
+            {
+              "ns": 0,
+              "title": "Social accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Stakeholder (corporate)"
+            },
+            {
+              "ns": 0,
+              "title": "Statement of changes in equity"
+            },
+            {
+              "ns": 0,
+              "title": "Tax accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Tax accounting in the United States"
+            },
+            {
+              "ns": 0,
+              "title": "Trial balance"
+            },
+            {
+              "ns": 0,
+              "title": "Two sets of books"
+            },
+            {
+              "ns": 0,
+              "title": "Unit of account"
+            },
+            {
+              "ns": 0,
+              "title": "Vendor (supply chain)"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-08T22:53:30Z",
+          "lastrevid": 1386241467,
+          "length": 8942
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=465334&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:22.196415+00:00"
+}

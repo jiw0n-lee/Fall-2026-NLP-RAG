@@ -1,0 +1,2028 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "14914|0|Drinking_water",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 14914,
+          "ns": 0,
+          "title": "Industrial Revolution",
+          "links": [
+            {
+              "ns": 0,
+              "title": "1760"
+            },
+            {
+              "ns": 0,
+              "title": "1840"
+            },
+            {
+              "ns": 0,
+              "title": "1920s Florida land boom"
+            },
+            {
+              "ns": 0,
+              "title": "1926 United Kingdom general strike"
+            },
+            {
+              "ns": 0,
+              "title": "1970s commodities boom"
+            },
+            {
+              "ns": 0,
+              "title": "1970s energy crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1973 oil crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1973–1974 stock market crash"
+            },
+            {
+              "ns": 0,
+              "title": "1973–1975 recession"
+            },
+            {
+              "ns": 0,
+              "title": "1976 sterling crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1979 oil crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1980s oil glut"
+            },
+            {
+              "ns": 0,
+              "title": "1983 Israel bank stock crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1988–1992 Norwegian banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1990 oil price shock"
+            },
+            {
+              "ns": 0,
+              "title": "1990s Armenian energy crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1990s Finnish banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1990s United States boom"
+            },
+            {
+              "ns": 0,
+              "title": "1990–1994 Swedish financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1991 Indian economic crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1994 Papua New Guinea financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1994 bond market crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1997 Asian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1998 Russian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1998–1999 Ecuador economic crisis"
+            },
+            {
+              "ns": 0,
+              "title": "1998–2002 Argentine great depression"
+            },
+            {
+              "ns": 0,
+              "title": "2000s United States housing bubble"
+            },
+            {
+              "ns": 0,
+              "title": "2000s United States housing market correction"
+            },
+            {
+              "ns": 0,
+              "title": "2000s commodities boom"
+            },
+            {
+              "ns": 0,
+              "title": "2000s energy crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2001 Turkish economic crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2002 Uruguay banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2003 Myanmar banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2004 Argentine energy crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008 Latvian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008 United Kingdom bank rescue package"
+            },
+            {
+              "ns": 0,
+              "title": "2008 financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008–2009 Belgian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008–2009 Ukrainian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008–2011 Icelandic financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2008–2014 Spanish financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2009 United Kingdom bank rescue package"
+            },
+            {
+              "ns": 0,
+              "title": "2010 flash crash"
+            },
+            {
+              "ns": 0,
+              "title": "2010–2014 Portuguese financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2011 Bangladesh share market scam"
+            },
+            {
+              "ns": 0,
+              "title": "2012–2013 Cypriot financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2013–present economic crisis in Venezuela"
+            },
+            {
+              "ns": 0,
+              "title": "2014 Brazilian economic crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2015–16 Nepal blockade"
+            },
+            {
+              "ns": 0,
+              "title": "2015–2016 Chinese stock market turbulence"
+            },
+            {
+              "ns": 0,
+              "title": "2015–2016 stock market selloff"
+            },
+            {
+              "ns": 0,
+              "title": "2017 Sri Lankan fuel crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2020 stock market crash"
+            },
+            {
+              "ns": 0,
+              "title": "2020s commodities boom"
+            },
+            {
+              "ns": 0,
+              "title": "2021 United Kingdom natural gas supplier crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2021–2023 global supply chain crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2021–2023 inflation surge"
+            },
+            {
+              "ns": 0,
+              "title": "2022 Russian invasion of Ukraine"
+            },
+            {
+              "ns": 0,
+              "title": "2022 stock market decline"
+            },
+            {
+              "ns": 0,
+              "title": "2022–2023 global food crises"
+            },
+            {
+              "ns": 0,
+              "title": "2023 United States banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2023–2024 Egyptian financial crisis"
+            },
+            {
+              "ns": 0,
+              "title": "2025 stock market crash"
+            },
+            {
+              "ns": 0,
+              "title": "2026 Paraguayan banking crisis"
+            },
+            {
+              "ns": 0,
+              "title": "20th-century Western painting"
+            },
+            {
+              "ns": 0,
+              "title": "7 Billion Actions"
+            },
+            {
+              "ns": 0,
+              "title": "ABCANZ Armies"
+            },
+            {
+              "ns": 0,
+              "title": "AD–AS model"
+            },
+            {
+              "ns": 0,
+              "title": "AI boom"
+            },
+            {
+              "ns": 0,
+              "title": "AI bubble"
+            },
+            {
+              "ns": 0,
+              "title": "ANZUK"
+            },
+            {
+              "ns": 0,
+              "title": "ANZUS"
+            },
+            {
+              "ns": 0,
+              "title": "AUKUS"
+            },
+            {
+              "ns": 0,
+              "title": "AUSCANNZUKUS"
+            },
+            {
+              "ns": 0,
+              "title": "A Philosopher Lecturing on the Orrery"
+            },
+            {
+              "ns": 0,
+              "title": "Abacus"
+            },
+            {
+              "ns": 0,
+              "title": "Abbeydale Industrial Hamlet"
+            },
+            {
+              "ns": 0,
+              "title": "Abolitionism"
+            },
+            {
+              "ns": 0,
+              "title": "Abraham Darby I"
+            },
+            {
+              "ns": 0,
+              "title": "Abraham Darby II"
+            },
+            {
+              "ns": 0,
+              "title": "Abraham Darby III"
+            },
+            {
+              "ns": 0,
+              "title": "Abraham Rees"
+            },
+            {
+              "ns": 0,
+              "title": "Absolute monarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Accelerationism"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting liquidity"
+            },
+            {
+              "ns": 0,
+              "title": "Adam Smith"
+            },
+            {
+              "ns": 0,
+              "title": "Adit"
+            },
+            {
+              "ns": 0,
+              "title": "Advanced capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Advertising"
+            },
+            {
+              "ns": 0,
+              "title": "Aerospace industry in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Affordability of housing in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Age of Discovery"
+            },
+            {
+              "ns": 0,
+              "title": "Age of Enlightenment"
+            },
+            {
+              "ns": 0,
+              "title": "Age of Oil"
+            },
+            {
+              "ns": 0,
+              "title": "Age of Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Aggregate demand"
+            },
+            {
+              "ns": 0,
+              "title": "Aggregate supply"
+            },
+            {
+              "ns": 0,
+              "title": "Agnosticism"
+            },
+            {
+              "ns": 0,
+              "title": "Agriculture in Scotland"
+            },
+            {
+              "ns": 0,
+              "title": "Agriculture in Wales"
+            },
+            {
+              "ns": 0,
+              "title": "Agriculture in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Air pollution"
+            },
+            {
+              "ns": 0,
+              "title": "Air transport in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Alabama Fever"
+            },
+            {
+              "ns": 0,
+              "title": "Alabama real estate bubble of the 1810s"
+            },
+            {
+              "ns": 0,
+              "title": "Alexander Hamilton"
+            },
+            {
+              "ns": 0,
+              "title": "Alexander Sutulov"
+            },
+            {
+              "ns": 0,
+              "title": "Alfred Marshall"
+            },
+            {
+              "ns": 0,
+              "title": "Alice Clark (historian)"
+            },
+            {
+              "ns": 0,
+              "title": "Alkali"
+            },
+            {
+              "ns": 0,
+              "title": "Alkali Act 1863"
+            },
+            {
+              "ns": 0,
+              "title": "Allentown, Pennsylvania"
+            },
+            {
+              "ns": 0,
+              "title": "Alternative Investment Market"
+            },
+            {
+              "ns": 0,
+              "title": "American Dream"
+            },
+            {
+              "ns": 0,
+              "title": "American School (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "American business history"
+            },
+            {
+              "ns": 0,
+              "title": "American system of manufacturing"
+            },
+            {
+              "ns": 0,
+              "title": "Amish"
+            },
+            {
+              "ns": 0,
+              "title": "Amsterdam banking crisis of 1763"
+            },
+            {
+              "ns": 0,
+              "title": "Analytic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarcho-capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarcho-primitivism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchy of production"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Celtic religion"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Egyptian technology"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greek philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greek technology"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Roman philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Roman technology"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Rome"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient technology"
+            },
+            {
+              "ns": 0,
+              "title": "And did those feet in ancient time"
+            },
+            {
+              "ns": 0,
+              "title": "Anglo-Portuguese Alliance"
+            },
+            {
+              "ns": 0,
+              "title": "Anglo-Saxon capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Anglo-Saxon model"
+            },
+            {
+              "ns": 0,
+              "title": "Anglo-Saxon paganism"
+            },
+            {
+              "ns": 0,
+              "title": "Anglosphere"
+            },
+            {
+              "ns": 0,
+              "title": "Antebellum Puzzle"
+            },
+            {
+              "ns": 0,
+              "title": "Anti-capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Antinatalism"
+            },
+            {
+              "ns": 0,
+              "title": "Arab Agricultural Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Architecture of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Arctic Council"
+            },
+            {
+              "ns": 0,
+              "title": "Arendal crash"
+            },
+            {
+              "ns": 0,
+              "title": "Arnold Toynbee (historian, born 1852)"
+            },
+            {
+              "ns": 0,
+              "title": "Art of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Arthur Laffer"
+            },
+            {
+              "ns": 0,
+              "title": "Ashton Gate, Bristol"
+            },
+            {
+              "ns": 0,
+              "title": "Assembly line"
+            },
+            {
+              "ns": 0,
+              "title": "Assembly of European Regions"
+            },
+            {
+              "ns": 0,
+              "title": "Atacama Desert"
+            },
+            {
+              "ns": 0,
+              "title": "Atheism"
+            },
+            {
+              "ns": 0,
+              "title": "Atlantic Gateway (North West England)"
+            },
+            {
+              "ns": 0,
+              "title": "Atlantic slave trade"
+            },
+            {
+              "ns": 0,
+              "title": "Atlanticism"
+            },
+            {
+              "ns": 0,
+              "title": "Atomic Age"
+            },
+            {
+              "ns": 0,
+              "title": "August 2011 stock markets fall"
+            },
+            {
+              "ns": 0,
+              "title": "Austerity"
+            },
+            {
+              "ns": 0,
+              "title": "Australia in World War I"
+            },
+            {
+              "ns": 0,
+              "title": "Australian banking crisis of 1893"
+            },
+            {
+              "ns": 0,
+              "title": "Australian gold rushes"
+            },
+            {
+              "ns": 0,
+              "title": "Australian home front during World War II"
+            },
+            {
+              "ns": 0,
+              "title": "Austria-Hungary"
+            },
+            {
+              "ns": 0,
+              "title": "Austrian school of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Authoritarian capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Automotive industry in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Autonomy"
+            },
+            {
+              "ns": 0,
+              "title": "Ayn Rand"
+            },
+            {
+              "ns": 0,
+              "title": "Balance sheet recession"
+            },
+            {
+              "ns": 0,
+              "title": "Baltic Assembly"
+            },
+            {
+              "ns": 0,
+              "title": "Baltic Exchange"
+            },
+            {
+              "ns": 0,
+              "title": "Baltic mythology"
+            },
+            {
+              "ns": 0,
+              "title": "Baltic states housing bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Bank failure"
+            },
+            {
+              "ns": 0,
+              "title": "Bank of England"
+            },
+            {
+              "ns": 0,
+              "title": "Bank of Japan"
+            },
+            {
+              "ns": 0,
+              "title": "Bank run"
+            },
+            {
+              "ns": 0,
+              "title": "Banking in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Banknotes of the pound sterling"
+            },
+            {
+              "ns": 0,
+              "title": "Baptists"
+            },
+            {
+              "ns": 0,
+              "title": "Baring crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Baroque"
+            },
+            {
+              "ns": 0,
+              "title": "Beam engine"
+            },
+            {
+              "ns": 0,
+              "title": "Beer in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Bell pit"
+            },
+            {
+              "ns": 0,
+              "title": "Benelux"
+            },
+            {
+              "ns": 0,
+              "title": "Bengal Bubble of 1769"
+            },
+            {
+              "ns": 0,
+              "title": "Benjamin Huntsman"
+            },
+            {
+              "ns": 0,
+              "title": "Bennett's law"
+            },
+            {
+              "ns": 0,
+              "title": "Bergslagen"
+            },
+            {
+              "ns": 0,
+              "title": "Bessemer process"
+            },
+            {
+              "ns": 0,
+              "title": "Bethlehem, Pennsylvania"
+            },
+            {
+              "ns": 0,
+              "title": "Beverly Cotton Manufactory"
+            },
+            {
+              "ns": 0,
+              "title": "Bibcode (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Bibliography of European history"
+            },
+            {
+              "ns": 0,
+              "title": "Big Bang (financial markets)"
+            },
+            {
+              "ns": 0,
+              "title": "Big Bend Gold Rush"
+            },
+            {
+              "ns": 0,
+              "title": "Big City Plan"
+            },
+            {
+              "ns": 0,
+              "title": "Biocapacity"
+            },
+            {
+              "ns": 0,
+              "title": "Biodiesel in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Biodiversity"
+            },
+            {
+              "ns": 0,
+              "title": "Birmingham"
+            },
+            {
+              "ns": 0,
+              "title": "Birmingham pen trade"
+            },
+            {
+              "ns": 0,
+              "title": "Biscuit"
+            },
+            {
+              "ns": 0,
+              "title": "Black Country"
+            },
+            {
+              "ns": 0,
+              "title": "Black Death"
+            },
+            {
+              "ns": 0,
+              "title": "Black Friday (1869)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Friday (shopping)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Hills gold rush"
+            },
+            {
+              "ns": 0,
+              "title": "Black Monday (1894)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Monday (1987)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Monday (2011)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Saturday (1983)"
+            },
+            {
+              "ns": 0,
+              "title": "Black Wednesday"
+            },
+            {
+              "ns": 0,
+              "title": "Blackstone River"
+            },
+            {
+              "ns": 0,
+              "title": "Blackstone Valley"
+            },
+            {
+              "ns": 0,
+              "title": "Blast furnace"
+            },
+            {
+              "ns": 0,
+              "title": "Blowing engine"
+            },
+            {
+              "ns": 0,
+              "title": "Blue Monday Crash 2009"
+            },
+            {
+              "ns": 0,
+              "title": "Bob Allen (economic historian)"
+            },
+            {
+              "ns": 0,
+              "title": "Bobbin"
+            },
+            {
+              "ns": 0,
+              "title": "Bohemia"
+            },
+            {
+              "ns": 0,
+              "title": "Bolton Museum"
+            },
+            {
+              "ns": 0,
+              "title": "Boomtown"
+            },
+            {
+              "ns": 0,
+              "title": "Boonsboro, Maryland"
+            },
+            {
+              "ns": 0,
+              "title": "Boring (manufacturing)"
+            },
+            {
+              "ns": 0,
+              "title": "Boston Manufacturing Company"
+            },
+            {
+              "ns": 0,
+              "title": "Boulton and Watt"
+            },
+            {
+              "ns": 0,
+              "title": "Bourgeoisie"
+            },
+            {
+              "ns": 0,
+              "title": "Brass mill"
+            },
+            {
+              "ns": 0,
+              "title": "Brexit"
+            },
+            {
+              "ns": 0,
+              "title": "Bricklayer"
+            },
+            {
+              "ns": 0,
+              "title": "Bridgewater Canal"
+            },
+            {
+              "ns": 0,
+              "title": "Bristol"
+            },
+            {
+              "ns": 0,
+              "title": "British Agricultural Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "British Bankers' Association"
+            },
+            {
+              "ns": 0,
+              "title": "British Chambers of Commerce"
+            },
+            {
+              "ns": 0,
+              "title": "British Columbia gold rushes"
+            },
+            {
+              "ns": 0,
+              "title": "British Empire"
+            },
+            {
+              "ns": 0,
+              "title": "British Library"
+            },
+            {
+              "ns": 0,
+              "title": "British co-operative movement"
+            },
+            {
+              "ns": 0,
+              "title": "British credit crisis of 1772–1773"
+            },
+            {
+              "ns": 0,
+              "title": "British cuisine"
+            },
+            {
+              "ns": 0,
+              "title": "British home front during World War II"
+            },
+            {
+              "ns": 0,
+              "title": "British industrial architecture"
+            },
+            {
+              "ns": 0,
+              "title": "British–Irish Council"
+            },
+            {
+              "ns": 0,
+              "title": "Brno"
+            },
+            {
+              "ns": 0,
+              "title": "Bronze Age"
+            },
+            {
+              "ns": 0,
+              "title": "Bronze Age Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Broseley"
+            },
+            {
+              "ns": 0,
+              "title": "Bucharest Nine"
+            },
+            {
+              "ns": 0,
+              "title": "Budget of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Bulk cargo"
+            },
+            {
+              "ns": 0,
+              "title": "Bulk material handling"
+            },
+            {
+              "ns": 0,
+              "title": "Business"
+            },
+            {
+              "ns": 0,
+              "title": "Business cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Byelaw terraced house"
+            },
+            {
+              "ns": 0,
+              "title": "Byzantine Empire"
+            },
+            {
+              "ns": 0,
+              "title": "CANZUK"
+            },
+            {
+              "ns": 0,
+              "title": "COVID-19 pandemic in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "COVID-19 recession"
+            },
+            {
+              "ns": 0,
+              "title": "Cabot Brothers"
+            },
+            {
+              "ns": 0,
+              "title": "Cadbury"
+            },
+            {
+              "ns": 0,
+              "title": "Calcium carbonate"
+            },
+            {
+              "ns": 0,
+              "title": "Calcium hypochlorite"
+            },
+            {
+              "ns": 0,
+              "title": "Calcium sulfide"
+            },
+            {
+              "ns": 0,
+              "title": "Calico Acts"
+            },
+            {
+              "ns": 0,
+              "title": "California gold rush"
+            },
+            {
+              "ns": 0,
+              "title": "Cameroonian economic crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Canada in World War I"
+            },
+            {
+              "ns": 0,
+              "title": "Canada in World War II"
+            },
+            {
+              "ns": 0,
+              "title": "Canadian property bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Canal"
+            },
+            {
+              "ns": 0,
+              "title": "Canal Mania"
+            },
+            {
+              "ns": 0,
+              "title": "Canary Wharf"
+            },
+            {
+              "ns": 0,
+              "title": "Capital (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Capital accumulation"
+            },
+            {
+              "ns": 0,
+              "title": "Capital imperialism"
+            },
+            {
+              "ns": 0,
+              "title": "Capital market"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalism and Islam"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalism and Slavery"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalist Realism"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalist mode of production (Marxist theory)"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalist propaganda"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalist state"
+            },
+            {
+              "ns": 0,
+              "title": "Captain Swing"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Cardiff Bay"
+            },
+            {
+              "ns": 0,
+              "title": "Carding"
+            },
+            {
+              "ns": 0,
+              "title": "Cariboo Gold Rush"
+            },
+            {
+              "ns": 0,
+              "title": "Carolina gold rush"
+            },
+            {
+              "ns": 0,
+              "title": "Carrying capacity"
+            },
+            {
+              "ns": 0,
+              "title": "Cassiar Country"
+            },
+            {
+              "ns": 0,
+              "title": "Cast iron"
+            },
+            {
+              "ns": 0,
+              "title": "Catholic Church"
+            },
+            {
+              "ns": 0,
+              "title": "Cayoosh Gold Rush"
+            },
+            {
+              "ns": 0,
+              "title": "Celtic League"
+            },
+            {
+              "ns": 0,
+              "title": "Central European Free Trade Agreement"
+            },
+            {
+              "ns": 0,
+              "title": "Centralisation"
+            },
+            {
+              "ns": 0,
+              "title": "Cesspit"
+            },
+            {
+              "ns": 0,
+              "title": "Chalcolithic"
+            },
+            {
+              "ns": 0,
+              "title": "Chalcolithic Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Chance Brothers"
+            },
+            {
+              "ns": 0,
+              "title": "Chancellor of the Exchequer"
+            },
+            {
+              "ns": 0,
+              "title": "Chant"
+            },
+            {
+              "ns": 0,
+              "title": "Charcoal"
+            },
+            {
+              "ns": 0,
+              "title": "Charcoal iron"
+            },
+            {
+              "ns": 0,
+              "title": "Charleroi"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Dickens"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Saint Lambert"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Tennant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartalism"
+            },
+            {
+              "ns": 0,
+              "title": "Chartism"
+            },
+            {
+              "ns": 0,
+              "title": "Chemical industry"
+            },
+            {
+              "ns": 0,
+              "title": "Chicago real estate bubble of the 1830s"
+            },
+            {
+              "ns": 0,
+              "title": "Chicago school of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Child labour"
+            },
+            {
+              "ns": 0,
+              "title": "Chilean silver rush"
+            },
+            {
+              "ns": 0,
+              "title": "China"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese Banking Liquidity Crisis of 2013"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese hyperinflation"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese property bubble (2005–2011)"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese real estate crisis (2020–present)"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese stock bubble of 2007"
+            },
+            {
+              "ns": 0,
+              "title": "Chocolate"
+            },
+            {
+              "ns": 0,
+              "title": "Cholera"
+            },
+            {
+              "ns": 0,
+              "title": "Christendom"
+            },
+            {
+              "ns": 0,
+              "title": "Christian ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Christian existentialism"
+            },
+            {
+              "ns": 0,
+              "title": "Christian humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Christian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Christianity in late antiquity"
+            },
+            {
+              "ns": 0,
+              "title": "Christianity in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Christianity in the modern era"
+            },
+            {
+              "ns": 0,
+              "title": "Christianization"
+            },
+            {
+              "ns": 0,
+              "title": "Chronic inflation"
+            },
+            {
+              "ns": 0,
+              "title": "Church of England"
+            },
+            {
+              "ns": 0,
+              "title": "Church of Euthanasia"
+            },
+            {
+              "ns": 0,
+              "title": "Cider"
+            },
+            {
+              "ns": 0,
+              "title": "Cinema of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "City of London"
+            },
+            {
+              "ns": 0,
+              "title": "Classical Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Classical antiquity"
+            },
+            {
+              "ns": 0,
+              "title": "Classical dichotomy"
+            },
+            {
+              "ns": 0,
+              "title": "Classical economics"
+            },
+            {
+              "ns": 0,
+              "title": "Classical liberalism"
+            },
+            {
+              "ns": 0,
+              "title": "Classical music"
+            },
+            {
+              "ns": 0,
+              "title": "Classical tradition"
+            },
+            {
+              "ns": 0,
+              "title": "Classics"
+            },
+            {
+              "ns": 0,
+              "title": "Claude Louis Berthollet"
+            },
+            {
+              "ns": 0,
+              "title": "Clay"
+            },
+            {
+              "ns": 0,
+              "title": "Clement Clerke"
+            },
+            {
+              "ns": 0,
+              "title": "Clementinum"
+            },
+            {
+              "ns": 0,
+              "title": "Co-operatives UK"
+            },
+            {
+              "ns": 0,
+              "title": "Coal"
+            },
+            {
+              "ns": 0,
+              "title": "Coal Exchange (London)"
+            },
+            {
+              "ns": 0,
+              "title": "Coal dust"
+            },
+            {
+              "ns": 0,
+              "title": "Coal mining"
+            },
+            {
+              "ns": 0,
+              "title": "Coal mining in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Coalbrookdale"
+            },
+            {
+              "ns": 0,
+              "title": "Cobalt silver rush"
+            },
+            {
+              "ns": 0,
+              "title": "Coins of the pound sterling"
+            },
+            {
+              "ns": 0,
+              "title": "Coke (fuel)"
+            },
+            {
+              "ns": 0,
+              "title": "Cold War"
+            },
+            {
+              "ns": 0,
+              "title": "Colonialism"
+            },
+            {
+              "ns": 0,
+              "title": "Colonisation of Africa"
+            },
+            {
+              "ns": 0,
+              "title": "Colorado Silver Boom"
+            },
+            {
+              "ns": 0,
+              "title": "Combination Act 1799"
+            },
+            {
+              "ns": 0,
+              "title": "Commercial Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Commercial revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Commodity price shocks"
+            },
+            {
+              "ns": 0,
+              "title": "Communalism (Bookchin)"
+            },
+            {
+              "ns": 0,
+              "title": "Communism"
+            },
+            {
+              "ns": 0,
+              "title": "Community capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Company"
+            },
+            {
+              "ns": 0,
+              "title": "Competition (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Competition and Markets Authority"
+            },
+            {
+              "ns": 0,
+              "title": "Competition law"
+            },
+            {
+              "ns": 0,
+              "title": "Compulsory sterilization"
+            },
+            {
+              "ns": 0,
+              "title": "Concrete"
+            },
+            {
+              "ns": 0,
+              "title": "Confederation of British Industry"
+            },
+            {
+              "ns": 0,
+              "title": "Confucius"
+            },
+            {
+              "ns": 0,
+              "title": "Conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Conservative"
+            },
+            {
+              "ns": 0,
+              "title": "Constantin Meunier"
+            },
+            {
+              "ns": 0,
+              "title": "Constitutionalism"
+            },
+            {
+              "ns": 0,
+              "title": "Construction industry of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Consumer Price Index"
+            },
+            {
+              "ns": 0,
+              "title": "Consumer capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Consumer revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Consumerism"
+            },
+            {
+              "ns": 0,
+              "title": "Continental Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Continental philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Continuous production"
+            },
+            {
+              "ns": 0,
+              "title": "Convicts in Australia"
+            },
+            {
+              "ns": 0,
+              "title": "Cooperative"
+            },
+            {
+              "ns": 0,
+              "title": "Copper Panic of 1789"
+            },
+            {
+              "ns": 0,
+              "title": "Copper mining in Chile"
+            },
+            {
+              "ns": 0,
+              "title": "Corn Laws"
+            },
+            {
+              "ns": 0,
+              "title": "Corner shop"
+            },
+            {
+              "ns": 0,
+              "title": "Cornish engine"
+            },
+            {
+              "ns": 0,
+              "title": "Coromandel Gold Rushes"
+            },
+            {
+              "ns": 0,
+              "title": "Corporate capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Corporate debt bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Corporation"
+            },
+            {
+              "ns": 0,
+              "title": "Corporatism"
+            },
+            {
+              "ns": 0,
+              "title": "Cossack Hetmanate"
+            },
+            {
+              "ns": 0,
+              "title": "Cost-push inflation"
+            },
+            {
+              "ns": 0,
+              "title": "Cottage industry"
+            },
+            {
+              "ns": 0,
+              "title": "Cotton"
+            },
+            {
+              "ns": 0,
+              "title": "Cotton-spinning machinery"
+            },
+            {
+              "ns": 0,
+              "title": "Cotton gin"
+            },
+            {
+              "ns": 0,
+              "title": "Cotton mill"
+            },
+            {
+              "ns": 0,
+              "title": "Cottonopolis"
+            },
+            {
+              "ns": 0,
+              "title": "Council of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Council of the Baltic Sea States"
+            },
+            {
+              "ns": 0,
+              "title": "Cradle of civilization"
+            },
+            {
+              "ns": 0,
+              "title": "Craft production"
+            },
+            {
+              "ns": 0,
+              "title": "Craiova Group"
+            },
+            {
+              "ns": 0,
+              "title": "Cranege brothers"
+            },
+            {
+              "ns": 0,
+              "title": "Crank (mechanism)"
+            },
+            {
+              "ns": 0,
+              "title": "Credit crunch"
+            },
+            {
+              "ns": 0,
+              "title": "Credit cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Credit in the Thirteen Colonies"
+            },
+            {
+              "ns": 0,
+              "title": "Cripple Creek Gold Rush"
+            },
+            {
+              "ns": 0,
+              "title": "Crisis of 1982"
+            },
+            {
+              "ns": 0,
+              "title": "Crisis of the Third Century"
+            },
+            {
+              "ns": 0,
+              "title": "Crisis theory"
+            },
+            {
+              "ns": 0,
+              "title": "Criticism of capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Criticism of welfare"
+            },
+            {
+              "ns": 0,
+              "title": "Critique of political economy"
+            },
+            {
+              "ns": 0,
+              "title": "Critique of work"
+            },
+            {
+              "ns": 0,
+              "title": "Cromford"
+            },
+            {
+              "ns": 0,
+              "title": "Crony capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Cronyism"
+            },
+            {
+              "ns": 0,
+              "title": "Crown of Aragon"
+            },
+            {
+              "ns": 0,
+              "title": "Crucible steel"
+            },
+            {
+              "ns": 0,
+              "title": "Crusades"
+            },
+            {
+              "ns": 0,
+              "title": "Crusading movement"
+            },
+            {
+              "ns": 0,
+              "title": "Cryptocurrency bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Culture of capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Currency crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Cylinder blown sheet glass"
+            },
+            {
+              "ns": 0,
+              "title": "Cyrillic script"
+            },
+            {
+              "ns": 0,
+              "title": "Czech Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Czech lands"
+            },
+            {
+              "ns": 0,
+              "title": "Dairy industry in the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Daniel Bourn"
+            },
+            {
+              "ns": 0,
+              "title": "Daniel Day (manufacturer)"
+            },
+            {
+              "ns": 0,
+              "title": "Danish property bubble of 2000s"
+            },
+            {
+              "ns": 0,
+              "title": "Danish state bankruptcy of 1813"
+            },
+            {
+              "ns": 0,
+              "title": "David A. Hounshell"
+            },
+            {
+              "ns": 0,
+              "title": "David Landes"
+            },
+            {
+              "ns": 0,
+              "title": "David Ricardo"
+            },
+            {
+              "ns": 0,
+              "title": "David Wootton (historian)"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Eight Billion"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Seven Billion"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Six Billion"
+            },
+            {
+              "ns": 0,
+              "title": "De-industrialisation of India"
+            },
+            {
+              "ns": 0,
+              "title": "Debasement"
+            },
+            {
+              "ns": 0,
+              "title": "Debt Management Office (United Kingdom)"
+            },
+            {
+              "ns": 0,
+              "title": "Debt crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Debt monetization"
+            },
+            {
+              "ns": 0,
+              "title": "Decentralization"
+            },
+            {
+              "ns": 0,
+              "title": "Decline of Christianity in the Western world"
+            },
+            {
+              "ns": 0,
+              "title": "Definitions of capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Deflation"
+            },
+            {
+              "ns": 0,
+              "title": "Demand-pull inflation"
+            },
+            {
+              "ns": 0,
+              "title": "Demand for money"
+            },
+            {
+              "ns": 0,
+              "title": "Demand shock"
+            },
+            {
+              "ns": 0,
+              "title": "Democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Democracy and economic growth"
+            },
+            {
+              "ns": 0,
+              "title": "Democratic capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Demographic transition"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics of England"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics of the world"
+            },
+            {
+              "ns": 0,
+              "title": "Department for Business and Trade"
+            },
+            {
+              "ns": 0,
+              "title": "Department store"
+            },
+            {
+              "ns": 0,
+              "title": "Dependency ratio"
+            },
+            {
+              "ns": 0,
+              "title": "Depression of 1882–1885"
+            },
+            {
+              "ns": 0,
+              "title": "Derby"
+            },
+            {
+              "ns": 0,
+              "title": "Derby Silk Mill"
+            },
+            {
+              "ns": 0,
+              "title": "Derbyshire"
+            },
+            {
+              "ns": 0,
+              "title": "Deregulation"
+            },
+            {
+              "ns": 0,
+              "title": "Derwent Valley Mills"
+            },
+            {
+              "ns": 0,
+              "title": "Diamond rush"
+            },
+            {
+              "ns": 0,
+              "title": "Dictionary of National Biography"
+            },
+            {
+              "ns": 0,
+              "title": "Digital Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Digital transformation"
+            },
+            {
+              "ns": 0,
+              "title": "Dirigisme"
+            },
+            {
+              "ns": 0,
+              "title": "Disinflation"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Dot-com bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Double-entry bookkeeping system"
+            },
+            {
+              "ns": 0,
+              "title": "Drift mining"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-12T01:37:18Z",
+          "lastrevid": 1391044059,
+          "length": 218502
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=14914&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:55.290664+00:00"
+}

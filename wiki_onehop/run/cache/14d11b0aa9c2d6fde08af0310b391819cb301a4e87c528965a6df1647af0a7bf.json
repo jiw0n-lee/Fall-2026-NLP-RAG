@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 624150,
+          "ns": 0,
+          "title": "Trier of fact",
+          "extract": "In law, a trier of fact or finder of fact is a person or group who determines disputed issues of fact in a legal proceeding (usually a trial) and how relevant they are to deciding its outcome. To determine a fact is to decide, from the evidence presented, whether something existed or some event occurred.\nThe factfinder differs by the type of proceeding. In a jury trial, it is the jury; in a non-jury trial, the judge is both the factfinder and the trier of law. In administrative proceedings, the factfinder may be a hearing officer or a hearing body.\n\n\n== Juries ==\n\nIn a jury trial, a jury is the trier of fact. The jury finds the facts and applies them to the relevant statute or law it is instructed by the judge to use to reach its verdict. Thus, in a jury trial, the jury makes the findings of fact while the judge makes legal rulings as to what evidence will be heard by the jury and what legal framework governs the case. Jurors are instructed to follow the law as given by the judge strictly but are in no way obligated to do so. This sometimes leads to jury nullification, where the jury's verdict differs from the law.\nIn Anglo-American–based legal systems, a finding of fact made by the jury is not appealable unless clearly wrong to any reasonable person. This principle is enshrined in the Seventh Amendment to the United States Constitution, which provides that \"no fact tried by a jury, shall be otherwise re-examined in any Court of the United States, than according to the rules of the common law\".\n\n\n== Judges ==\n\nIn a bench trial, judges are professional triers of fact. In a bench trial, the judge makes findings of fact and rulings of law. The findings of a judge of first instance are not normally disturbed by an appellate court.\n\n\n== Administrative law judges ==\nIn the U.S., an administrative law judge (ALJ) both presides over trials (and makes rulings of law) and adjudicates the claims or disputes (in other words, ALJ-controlled proceedings are bench trials) involving administrative law, but ALJs are not part of an independent judiciary.\n\n\n== Mixed systems ==\n\nIn mixed systems, such as the judiciary of Germany, a mixture of both judges and lay judges are triers of fact.\n\n\n== See also ==\nConclusions of law\nFrye standard\n\n\n== Notes and references ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-08T22:53:39Z",
+          "lastrevid": 1385912964,
+          "length": 3957,
+          "fullurl": "https://en.wikipedia.org/wiki/Trier_of_fact",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Trier_of_fact&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Trier_of_fact"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Trier+of+fact&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:56:58.661328+00:00"
+}

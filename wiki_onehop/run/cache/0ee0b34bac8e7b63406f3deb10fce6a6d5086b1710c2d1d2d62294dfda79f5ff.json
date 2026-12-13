@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 179824,
+          "ns": 0,
+          "title": "Plan",
+          "extract": "A plan is typically any list of steps, with details of timing and resources, used to achieve an objective. It is commonly understood as a temporal set of intended actions through which one expects to achieve a goal, and is sometimes represented by a diagram. \nFor spatial or planar topologic or topographic sets see map.\nPlans can be formal or informal:\n\nStructured and formal plans, used by multiple people, are more likely to occur in projects, diplomacy, careers, economic development, military campaigns, combat, sports, games, or in the conduct of other business. In most cases, the absence of a well-laid plan can have adverse effects: for example, a non-robust project plan can cost the organization time and money.\nInformal or ad hoc plans are created by individuals in all of their pursuits.\nThe most popular ways to describe plans are by their breadth, time frame, and specificity; however, these planning classifications are not independent of one another. For instance, there is a close relationship between the short- and long-term categories and the strategic and operational categories.\nIt is common for less formal plans to be created as abstract ideas, and remain in that form as they are maintained and put to use. More formal plans as used for business and military purposes, while initially created with and as an abstract thought, are likely to be written down, drawn up or otherwise stored in a form that is accessible to multiple people across time and space. This allows more reliable collaboration in the execution of the plan.\n\n\n== Topics ==\n\n\n=== Planning ===\nThe term planning implies the working out of sub-components in some degree of elaborate detail. Broader-brush enunciations of objectives may qualify as metaphorical roadmaps. Planning literally just means the creation of a plan; it can be as simple as making a list. It has not acquired a technical meaning, however, to cover the area of government  legislation and regulations related to the use of resources.\nPlanning can refer to the planned use of any and all resources, as in the succession of Five-Year Plans through which the government of the Soviet Union sought to develop the country. However, the term is most frequently used in relation to planning for the use of land and related resources, for example in urban planning, transportation planning, etc.\nIn a governmental context, \"planning\" without any qualification is most likely to mean the regulation of land use. See also zoning.\n\n\n=== Planners ===\nPlanners are the professionals that have the requisite training to take or make decisions that will help or balance the society in order to have a functional, aesthetic, and convenient environment.\n\n\n=== Methodology ===\nConcepts such as top-down planning (as opposed to bottom-up planning) reveal similarities with the systems thinking behind the top-down model.\nThe subject touches such broad fields as psychology, game theory, communications and information theory, which inform the planning methods that people seek to use and refine; as well as logic and science (i.e. methodological naturalism) which serve as a means of testing different parts of a plan for reliability or consistency.\nThe specific methods used to create and refine plans depend on who is to make it, who is to put it to use, and what resources are available for the task. The methods used by an individual in his or her mind or personal organizer, may be very different from the collection of planning techniques found in a corporate board-room, and the planning done by a project manager has different priorities and uses different tools to the planning done by an engineer or industrial designer.\n\n\n== Examples of plans ==\nArchitectural plan\nBusiness plan\nFragplan\nFlight plan\nHealth plan\nMarketing plan\nMilitary plan\nProject plan\nSite plan\nThe Schlieffen Plan\nThe Five-Year Plan system in the former Soviet Union\nThe Marshall Plan\n\n\n== See also ==\nAutomated planning\nCritical path method\nPDCA (plan–do–check–act)\nProgram evaluation and review technique (PERT)\nRoadmap\nStrategy\n\n\n== References ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-12T11:12:00Z",
+          "lastrevid": 1391110205,
+          "length": 5488,
+          "fullurl": "https://en.wikipedia.org/wiki/Plan",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Plan&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Plan"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Plan&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:58:41.493573+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "redirects": [
+        {
+          "from": "Account (accountancy)",
+          "to": "Account (bookkeeping)"
+        }
+      ],
+      "pages": [
+        {
+          "pageid": 1044947,
+          "ns": 0,
+          "title": "Account (bookkeeping)",
+          "extract": "In bookkeeping, an account refers to assets, liabilities, income, expenses, and equity, as represented by individual ledger pages, to which changes in value are chronologically recorded with debit and credit entries. These entries, referred to as postings, become part of a book of final entry or ledger. Examples of common financial accounts are sales, accountsreceivable, mortgages, loans, PP&E, common stock, sales, services, wages and payroll.\nA chart of accounts provides a listing of all financial accounts used by particular business, organization, or government agency.\nThe system of recording, verifying, and reporting such information is called accounting. Practitioners of accounting are called accountants.\n\n\n== Classification of accounts ==\n\n\n=== Based on nature ===\nAn account may be classified as real, personal or as a nominal account.\n\nExample: A sales account is opened for recording the sales of goods or services and at the end of the financial period the total sales are transferred to the revenue statement account (Profit and Loss Account or Income and Expenditure Account).\nSimilarly expenses during the financial period are recorded using the respective Expense accounts, which are also transferred to the revenue statement account. The net positive or negative balance (profit or loss) of the revenue statement account is transferred to reserves or capital account as the case may be.\n\n\n=== Based on periodicity of flow ===\nThe classification of accounts into real, personal and nominal is based on their nature i.e. physical asset, liability, juristic entity or financial transaction.\nThe further classification of accounts is based on the periodicity of their inflows or outflows in the context of the fiscal year:\n\nIncome is a short term inflow during the fiscal year.\nExpense is short term outflow during the fiscal year.\nAn asset is a long term inflow with implications extending beyond the financial period and by the traditional view could represent unclaimed income. Alternatively, an asset could be valued at the present value of its future inflows.\nLiability is a long term outflow with implications extending beyond the financial period and by the traditional view could represent unamortised expense. Alternatively, a liability could be valued at the present value of future outflows.\n\nItems in accounts are classified into five broad groups, also known as the elements of the accounts:\n\nAsset, Liability, Equity, Revenue, Expense\nThe classification of equity as a distinctive element for classification of accounts is disputable on account of the \"entity concept\", since for the objective analysis of the financial results of any entity the external liabilities of the entity should not be distinguished from any contribution by the shareholders.\n\n\n== See also ==\nBookkeeping\nChart of accounts\nDouble-entry bookkeeping\n\n\n== References ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T14:00:09Z",
+          "lastrevid": 1360904270,
+          "length": 4955,
+          "fullurl": "https://en.wikipedia.org/wiki/Account_(bookkeeping)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Account_(bookkeeping)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Account_(bookkeeping)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Account+%28accountancy%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:56:07.471192+00:00"
+}

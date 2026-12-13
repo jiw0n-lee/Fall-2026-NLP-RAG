@@ -1,0 +1,145 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 7584141,
+          "ns": 0,
+          "title": "Developmental psychopathology",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Autism"
+            },
+            {
+              "ns": 0,
+              "title": "Behavior analysis of child development"
+            },
+            {
+              "ns": 0,
+              "title": "Borderline personality disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Child development"
+            },
+            {
+              "ns": 0,
+              "title": "Child maltreatment"
+            },
+            {
+              "ns": 0,
+              "title": "Child psychiatry"
+            },
+            {
+              "ns": 0,
+              "title": "Child psychopathology"
+            },
+            {
+              "ns": 0,
+              "title": "Dante Cicchetti"
+            },
+            {
+              "ns": 0,
+              "title": "Depression (mood)"
+            },
+            {
+              "ns": 0,
+              "title": "Development and Psychopathology"
+            },
+            {
+              "ns": 0,
+              "title": "Developmental psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Developmental science"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Harvard University"
+            },
+            {
+              "ns": 0,
+              "title": "Hdl (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Life course approach"
+            },
+            {
+              "ns": 0,
+              "title": "Major depressive disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Management of domestic violence"
+            },
+            {
+              "ns": 0,
+              "title": "Mental retardation"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Stoolmiller"
+            },
+            {
+              "ns": 0,
+              "title": "PMID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Psychopathology"
+            },
+            {
+              "ns": 0,
+              "title": "Psychopathy"
+            },
+            {
+              "ns": 0,
+              "title": "S2CID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Schizophrenia"
+            },
+            {
+              "ns": 0,
+              "title": "Social neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas M. Achenbach"
+            },
+            {
+              "ns": 0,
+              "title": "Victimology"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-17T19:33:03Z",
+          "lastrevid": 1381683789,
+          "length": 7775
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=7584141&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:15.187082+00:00"
+}

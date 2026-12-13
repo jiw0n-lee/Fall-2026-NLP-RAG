@@ -1,0 +1,566 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 435268,
+          "ns": 0,
+          "title": "Human history",
+          "links": [
+            {
+              "ns": 0,
+              "title": "State (polity)"
+            },
+            {
+              "ns": 0,
+              "title": "Steam engine"
+            },
+            {
+              "ns": 0,
+              "title": "Steamship"
+            },
+            {
+              "ns": 0,
+              "title": "Stirrup"
+            },
+            {
+              "ns": 0,
+              "title": "Stone Age"
+            },
+            {
+              "ns": 0,
+              "title": "Stylus"
+            },
+            {
+              "ns": 0,
+              "title": "Sukhothai Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Sultanate of Mogadishu"
+            },
+            {
+              "ns": 0,
+              "title": "Sumatra"
+            },
+            {
+              "ns": 0,
+              "title": "Sundiata Keita"
+            },
+            {
+              "ns": 0,
+              "title": "Sunni"
+            },
+            {
+              "ns": 0,
+              "title": "Susan Kingsley Kent"
+            },
+            {
+              "ns": 0,
+              "title": "Susan Whitfield"
+            },
+            {
+              "ns": 0,
+              "title": "Swahili city-states"
+            },
+            {
+              "ns": 0,
+              "title": "Swahili coast"
+            },
+            {
+              "ns": 0,
+              "title": "Swahili culture"
+            },
+            {
+              "ns": 0,
+              "title": "Symbol"
+            },
+            {
+              "ns": 0,
+              "title": "Syrian civil war"
+            },
+            {
+              "ns": 0,
+              "title": "Taebong"
+            },
+            {
+              "ns": 0,
+              "title": "Taiping Rebellion"
+            },
+            {
+              "ns": 0,
+              "title": "Taj Mahal"
+            },
+            {
+              "ns": 0,
+              "title": "Tang dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Tanzimat"
+            },
+            {
+              "ns": 0,
+              "title": "Taoism"
+            },
+            {
+              "ns": 0,
+              "title": "Taxa"
+            },
+            {
+              "ns": 0,
+              "title": "Teotihuacan"
+            },
+            {
+              "ns": 0,
+              "title": "Thai people"
+            },
+            {
+              "ns": 0,
+              "title": "The Cambridge World History"
+            },
+            {
+              "ns": 0,
+              "title": "The Diplomat (magazine)"
+            },
+            {
+              "ns": 0,
+              "title": "The Holocaust"
+            },
+            {
+              "ns": 0,
+              "title": "The New York Review of Books"
+            },
+            {
+              "ns": 0,
+              "title": "The New York Times"
+            },
+            {
+              "ns": 0,
+              "title": "The Rise of the West"
+            },
+            {
+              "ns": 0,
+              "title": "The Tale of Genji"
+            },
+            {
+              "ns": 0,
+              "title": "Theater of ancient Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Theodosius I"
+            },
+            {
+              "ns": 0,
+              "title": "They Can Live in the Desert but Nowhere Else"
+            },
+            {
+              "ns": 0,
+              "title": "Third Dynasty of Ur"
+            },
+            {
+              "ns": 0,
+              "title": "Third World"
+            },
+            {
+              "ns": 0,
+              "title": "Third world war"
+            },
+            {
+              "ns": 0,
+              "title": "Thirteen Colonies"
+            },
+            {
+              "ns": 0,
+              "title": "Thirty Years' War"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas E. Woods"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Friedman"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Jefferson"
+            },
+            {
+              "ns": 0,
+              "title": "Three-age system"
+            },
+            {
+              "ns": 0,
+              "title": "Three Kingdoms"
+            },
+            {
+              "ns": 0,
+              "title": "Three Kingdoms of Korea"
+            },
+            {
+              "ns": 0,
+              "title": "Tibetan Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Tichitt Tradition"
+            },
+            {
+              "ns": 0,
+              "title": "Tigris–Euphrates river system"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of ancient history"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of post-classical history"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of prehistory"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Timelines of Big History"
+            },
+            {
+              "ns": 0,
+              "title": "Timelines of modern history"
+            },
+            {
+              "ns": 0,
+              "title": "Timur"
+            },
+            {
+              "ns": 0,
+              "title": "Timurid Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Timurid Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "Tin"
+            },
+            {
+              "ns": 0,
+              "title": "Tokugawa shogunate"
+            },
+            {
+              "ns": 0,
+              "title": "Tondo (historical polity)"
+            },
+            {
+              "ns": 0,
+              "title": "Toungoo Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Trade"
+            },
+            {
+              "ns": 0,
+              "title": "Trajan"
+            },
+            {
+              "ns": 0,
+              "title": "Trans-Saharan trade"
+            },
+            {
+              "ns": 0,
+              "title": "Transition from Ming to Qing"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Paris (1783)"
+            },
+            {
+              "ns": 0,
+              "title": "Tripartite Struggle"
+            },
+            {
+              "ns": 0,
+              "title": "Tsar"
+            },
+            {
+              "ns": 0,
+              "title": "Tsardom of Russia"
+            },
+            {
+              "ns": 0,
+              "title": "Tukulor Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Tuʻi Tonga Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Twenty-fifth Dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Ukiyo-e"
+            },
+            {
+              "ns": 0,
+              "title": "Umayyad Mosque"
+            },
+            {
+              "ns": 0,
+              "title": "Umayyad campaigns in India"
+            },
+            {
+              "ns": 0,
+              "title": "Unified Silla"
+            },
+            {
+              "ns": 0,
+              "title": "Union of Krewo"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations"
+            },
+            {
+              "ns": 0,
+              "title": "United States National Library of Medicine"
+            },
+            {
+              "ns": 0,
+              "title": "Universal Declaration of Human Rights"
+            },
+            {
+              "ns": 0,
+              "title": "Universal access to education"
+            },
+            {
+              "ns": 0,
+              "title": "Upemba Depression"
+            },
+            {
+              "ns": 0,
+              "title": "Upinder Singh"
+            },
+            {
+              "ns": 0,
+              "title": "Upper and Lower Egypt"
+            },
+            {
+              "ns": 0,
+              "title": "Uzbek Khanate"
+            },
+            {
+              "ns": 0,
+              "title": "Vanuatu"
+            },
+            {
+              "ns": 0,
+              "title": "Vassal"
+            },
+            {
+              "ns": 0,
+              "title": "Vedas"
+            },
+            {
+              "ns": 0,
+              "title": "Vedic period"
+            },
+            {
+              "ns": 0,
+              "title": "Victor Lieberman"
+            },
+            {
+              "ns": 0,
+              "title": "Vijayanagara Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Vikings"
+            },
+            {
+              "ns": 0,
+              "title": "Vincent Duclert"
+            },
+            {
+              "ns": 0,
+              "title": "Vladimir the Great"
+            },
+            {
+              "ns": 0,
+              "title": "Vungu"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Spanish Succession"
+            },
+            {
+              "ns": 0,
+              "title": "Warring States period"
+            },
+            {
+              "ns": 0,
+              "title": "Warsaw Pact"
+            },
+            {
+              "ns": 0,
+              "title": "Watson Brake"
+            },
+            {
+              "ns": 0,
+              "title": "Waves of democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Weaving"
+            },
+            {
+              "ns": 0,
+              "title": "West Asia"
+            },
+            {
+              "ns": 0,
+              "title": "Western Hemisphere"
+            },
+            {
+              "ns": 0,
+              "title": "Western Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Western Sahara"
+            },
+            {
+              "ns": 0,
+              "title": "Western civilization"
+            },
+            {
+              "ns": 0,
+              "title": "Wheel"
+            },
+            {
+              "ns": 0,
+              "title": "William H. McNeill (historian)"
+            },
+            {
+              "ns": 0,
+              "title": "Wittenberg"
+            },
+            {
+              "ns": 0,
+              "title": "Women's suffrage"
+            },
+            {
+              "ns": 0,
+              "title": "Woodblock printing in Japan"
+            },
+            {
+              "ns": 0,
+              "title": "World War I"
+            },
+            {
+              "ns": 0,
+              "title": "World War II"
+            },
+            {
+              "ns": 0,
+              "title": "World history (disambiguation)"
+            },
+            {
+              "ns": 0,
+              "title": "World history (field)"
+            },
+            {
+              "ns": 0,
+              "title": "World war"
+            },
+            {
+              "ns": 0,
+              "title": "Wright Flyer"
+            },
+            {
+              "ns": 0,
+              "title": "Writing"
+            },
+            {
+              "ns": 0,
+              "title": "Xia dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Yamato period"
+            },
+            {
+              "ns": 0,
+              "title": "Yangshao"
+            },
+            {
+              "ns": 0,
+              "title": "Yangtze"
+            },
+            {
+              "ns": 0,
+              "title": "Yangtze River Valley"
+            },
+            {
+              "ns": 0,
+              "title": "Yellow River"
+            },
+            {
+              "ns": 0,
+              "title": "Yellow River Valley"
+            },
+            {
+              "ns": 0,
+              "title": "Yoruba people"
+            },
+            {
+              "ns": 0,
+              "title": "Yuan Dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Yuan dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Yucatán Peninsula"
+            },
+            {
+              "ns": 0,
+              "title": "Zagwe dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Zands"
+            },
+            {
+              "ns": 0,
+              "title": "Zapotec civilization"
+            },
+            {
+              "ns": 0,
+              "title": "Zoroastrianism"
+            },
+            {
+              "ns": 0,
+              "title": "Đại Việt"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=435268&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=435268%7C0%7CState_%28polity%29&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:44.213675+00:00"
+}

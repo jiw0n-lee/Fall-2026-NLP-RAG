@@ -1,0 +1,2028 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "5961|0|Legal_psychology",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 5961,
+          "ns": 0,
+          "title": "Cognitive psychology",
+          "links": [
+            {
+              "ns": 0,
+              "title": "2021 Facebook leak"
+            },
+            {
+              "ns": 0,
+              "title": "4E cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Aaron T. Beck"
+            },
+            {
+              "ns": 0,
+              "title": "Abnormal psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Abraham Maslow"
+            },
+            {
+              "ns": 0,
+              "title": "Accident-proneness"
+            },
+            {
+              "ns": 0,
+              "title": "Acquired characteristic"
+            },
+            {
+              "ns": 0,
+              "title": "Adaptationism"
+            },
+            {
+              "ns": 0,
+              "title": "Adaptive unconscious"
+            },
+            {
+              "ns": 0,
+              "title": "Affect (psychology)"
+            },
+            {
+              "ns": 0,
+              "title": "Affect display"
+            },
+            {
+              "ns": 0,
+              "title": "Affectional bond"
+            },
+            {
+              "ns": 0,
+              "title": "Affective neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Affective science"
+            },
+            {
+              "ns": 0,
+              "title": "Age disparity in sexual relationships"
+            },
+            {
+              "ns": 0,
+              "title": "Aggression"
+            },
+            {
+              "ns": 0,
+              "title": "Aging and memory"
+            },
+            {
+              "ns": 0,
+              "title": "Alan Baddeley"
+            },
+            {
+              "ns": 0,
+              "title": "Alan Leslie"
+            },
+            {
+              "ns": 0,
+              "title": "Albert Bandura"
+            },
+            {
+              "ns": 0,
+              "title": "Albert Ellis"
+            },
+            {
+              "ns": 0,
+              "title": "Alexander Luria"
+            },
+            {
+              "ns": 0,
+              "title": "Algorithmic radicalization"
+            },
+            {
+              "ns": 0,
+              "title": "Allan Paivio"
+            },
+            {
+              "ns": 0,
+              "title": "Allen Newell"
+            },
+            {
+              "ns": 0,
+              "title": "Altruism (biology)"
+            },
+            {
+              "ns": 0,
+              "title": "Amos Tversky"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Animal-made art"
+            },
+            {
+              "ns": 0,
+              "title": "Animal cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Animal communication"
+            },
+            {
+              "ns": 0,
+              "title": "Animal consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Animal culture"
+            },
+            {
+              "ns": 0,
+              "title": "Animal language"
+            },
+            {
+              "ns": 0,
+              "title": "Animal navigation"
+            },
+            {
+              "ns": 0,
+              "title": "Animal testing"
+            },
+            {
+              "ns": 0,
+              "title": "Animal training"
+            },
+            {
+              "ns": 0,
+              "title": "Anne Treisman"
+            },
+            {
+              "ns": 0,
+              "title": "Anomalistic psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Anorexia nervosa"
+            },
+            {
+              "ns": 0,
+              "title": "Anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Anthrozoology"
+            },
+            {
+              "ns": 0,
+              "title": "Antonio Damasio"
+            },
+            {
+              "ns": 0,
+              "title": "Anxiety disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Applied behavior analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Applied psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Approximate number system"
+            },
+            {
+              "ns": 0,
+              "title": "Arachnophobia"
+            },
+            {
+              "ns": 0,
+              "title": "Archaeology"
+            },
+            {
+              "ns": 0,
+              "title": "Archival research"
+            },
+            {
+              "ns": 0,
+              "title": "Area studies"
+            },
+            {
+              "ns": 0,
+              "title": "Artificial intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Attachment in adults"
+            },
+            {
+              "ns": 0,
+              "title": "Attachment in children"
+            },
+            {
+              "ns": 0,
+              "title": "Attachment theory"
+            },
+            {
+              "ns": 0,
+              "title": "Attention"
+            },
+            {
+              "ns": 0,
+              "title": "Attention deficit hyperactivity disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Attention economy"
+            },
+            {
+              "ns": 0,
+              "title": "Attention inequality"
+            },
+            {
+              "ns": 0,
+              "title": "Attention management"
+            },
+            {
+              "ns": 0,
+              "title": "Attention span"
+            },
+            {
+              "ns": 0,
+              "title": "Auditory system"
+            },
+            {
+              "ns": 0,
+              "title": "Autism"
+            },
+            {
+              "ns": 0,
+              "title": "Autobiographical memory"
+            },
+            {
+              "ns": 0,
+              "title": "Automatic and controlled processes"
+            },
+            {
+              "ns": 0,
+              "title": "Auxiliary sciences of history"
+            },
+            {
+              "ns": 0,
+              "title": "Availability cascade"
+            },
+            {
+              "ns": 0,
+              "title": "Availability heuristic"
+            },
+            {
+              "ns": 0,
+              "title": "Aviation psychology"
+            },
+            {
+              "ns": 0,
+              "title": "B. F. Skinner"
+            },
+            {
+              "ns": 0,
+              "title": "Baddeley's model of working memory"
+            },
+            {
+              "ns": 0,
+              "title": "Baldwin effect"
+            },
+            {
+              "ns": 0,
+              "title": "Bandwagon effect"
+            },
+            {
+              "ns": 0,
+              "title": "Basic science (psychology)"
+            },
+            {
+              "ns": 0,
+              "title": "Behavior"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral Sciences"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral addiction"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral contagion"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral economics"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral epigenetics"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral modernity"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Behaviorism"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioural genetics"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioural sciences"
+            },
+            {
+              "ns": 0,
+              "title": "Betteridge's law of headlines"
+            },
+            {
+              "ns": 0,
+              "title": "Bibcode (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Binge-watching"
+            },
+            {
+              "ns": 0,
+              "title": "Biocultural anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Biolinguistics"
+            },
+            {
+              "ns": 0,
+              "title": "Biological anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Biological determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Biological psychiatry"
+            },
+            {
+              "ns": 0,
+              "title": "Biology and sexual orientation"
+            },
+            {
+              "ns": 0,
+              "title": "Biology of human bonding"
+            },
+            {
+              "ns": 0,
+              "title": "Biology of romantic love"
+            },
+            {
+              "ns": 0,
+              "title": "Biosocial criminology"
+            },
+            {
+              "ns": 0,
+              "title": "Bipolar disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Body image"
+            },
+            {
+              "ns": 0,
+              "title": "Body image disturbance"
+            },
+            {
+              "ns": 0,
+              "title": "Brain fitness"
+            },
+            {
+              "ns": 0,
+              "title": "Brain imaging"
+            },
+            {
+              "ns": 0,
+              "title": "Brain lesion"
+            },
+            {
+              "ns": 0,
+              "title": "Brain science"
+            },
+            {
+              "ns": 0,
+              "title": "Brian MacWhinney"
+            },
+            {
+              "ns": 0,
+              "title": "Bruce McEwen"
+            },
+            {
+              "ns": 0,
+              "title": "Business administration"
+            },
+            {
+              "ns": 0,
+              "title": "Business game"
+            },
+            {
+              "ns": 0,
+              "title": "Business simulation game"
+            },
+            {
+              "ns": 0,
+              "title": "Business studies"
+            },
+            {
+              "ns": 0,
+              "title": "Carl Jung"
+            },
+            {
+              "ns": 0,
+              "title": "Carl Rogers"
+            },
+            {
+              "ns": 0,
+              "title": "Carl Wernicke"
+            },
+            {
+              "ns": 0,
+              "title": "Case study"
+            },
+            {
+              "ns": 0,
+              "title": "Categorization"
+            },
+            {
+              "ns": 0,
+              "title": "Cheating (biology)"
+            },
+            {
+              "ns": 0,
+              "title": "Childhood memory"
+            },
+            {
+              "ns": 0,
+              "title": "Choice"
+            },
+            {
+              "ns": 0,
+              "title": "Chumbox"
+            },
+            {
+              "ns": 0,
+              "title": "Cinderella effect"
+            },
+            {
+              "ns": 0,
+              "title": "Clark L. Hull"
+            },
+            {
+              "ns": 0,
+              "title": "Clickbait"
+            },
+            {
+              "ns": 0,
+              "title": "Clinical psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Coaching psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Cocktail party effect"
+            },
+            {
+              "ns": 0,
+              "title": "Coevolution"
+            },
+            {
+              "ns": 0,
+              "title": "Cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive Psychology (journal)"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive behavior therapy"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive bias"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive bias in animals"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive biology"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive capacities"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive control"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive description"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive development"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive ergonomics"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive ethology"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive interventions"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive linguistics"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive miser"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive module"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive neuropsychology"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive poetics"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive robotics"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive science"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive specialization"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive style"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive therapy"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive tradeoff hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitivism (psychology)"
+            },
+            {
+              "ns": 0,
+              "title": "Communication"
+            },
+            {
+              "ns": 0,
+              "title": "Communication studies"
+            },
+            {
+              "ns": 0,
+              "title": "Community psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Community studies"
+            },
+            {
+              "ns": 0,
+              "title": "Comparative cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Comparative politics"
+            },
+            {
+              "ns": 0,
+              "title": "Comparative psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Competence (polyseme)"
+            },
+            {
+              "ns": 0,
+              "title": "Computational theory of mind"
+            },
+            {
+              "ns": 0,
+              "title": "Computationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Computer-mediated communication"
+            },
+            {
+              "ns": 0,
+              "title": "Computer addiction"
+            },
+            {
+              "ns": 0,
+              "title": "Computer rage"
+            },
+            {
+              "ns": 0,
+              "title": "Concealed ovulation"
+            },
+            {
+              "ns": 0,
+              "title": "Concept"
+            },
+            {
+              "ns": 0,
+              "title": "Concept formation"
+            },
+            {
+              "ns": 0,
+              "title": "Concept learning"
+            },
+            {
+              "ns": 0,
+              "title": "Confirmation bias"
+            },
+            {
+              "ns": 0,
+              "title": "Conformity"
+            },
+            {
+              "ns": 0,
+              "title": "Connectionism"
+            },
+            {
+              "ns": 0,
+              "title": "Conscious"
+            },
+            {
+              "ns": 0,
+              "title": "Consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Constructive memory"
+            },
+            {
+              "ns": 0,
+              "title": "Consumer behaviour"
+            },
+            {
+              "ns": 0,
+              "title": "Content analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Coolidge effect"
+            },
+            {
+              "ns": 0,
+              "title": "Coping (psychology)"
+            },
+            {
+              "ns": 0,
+              "title": "Costly signaling theory in evolutionary psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Counseling psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Creativity"
+            },
+            {
+              "ns": 0,
+              "title": "Criminology"
+            },
+            {
+              "ns": 0,
+              "title": "Critical animal studies"
+            },
+            {
+              "ns": 0,
+              "title": "Critical psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Criticism of Facebook"
+            },
+            {
+              "ns": 0,
+              "title": "Criticism of Netflix"
+            },
+            {
+              "ns": 0,
+              "title": "Criticism of evolutionary psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Cross-cultural psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Crowd psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Cryptomnesia"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural group selection"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural history"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural impact of TikTok"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural selection theory"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural studies"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural universal"
+            },
+            {
+              "ns": 0,
+              "title": "Cyberbullying"
+            },
+            {
+              "ns": 0,
+              "title": "Cybernetics"
+            },
+            {
+              "ns": 0,
+              "title": "Cyberpathology"
+            },
+            {
+              "ns": 0,
+              "title": "Cyberpsychology"
+            },
+            {
+              "ns": 0,
+              "title": "Daniel Kahneman"
+            },
+            {
+              "ns": 0,
+              "title": "Daniel Schacter"
+            },
+            {
+              "ns": 0,
+              "title": "Darwinian literary studies"
+            },
+            {
+              "ns": 0,
+              "title": "David Ausubel"
+            },
+            {
+              "ns": 0,
+              "title": "David McClelland"
+            },
+            {
+              "ns": 0,
+              "title": "David Rumelhart"
+            },
+            {
+              "ns": 0,
+              "title": "Decay theory"
+            },
+            {
+              "ns": 0,
+              "title": "Decision-making"
+            },
+            {
+              "ns": 0,
+              "title": "Declarative knowledge"
+            },
+            {
+              "ns": 0,
+              "title": "Dedre Gentner"
+            },
+            {
+              "ns": 0,
+              "title": "Deductive reasoning"
+            },
+            {
+              "ns": 0,
+              "title": "Demography"
+            },
+            {
+              "ns": 0,
+              "title": "Determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Development studies"
+            },
+            {
+              "ns": 0,
+              "title": "Developmental psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Dialectic"
+            },
+            {
+              "ns": 0,
+              "title": "Differential psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Digital anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Digital detox"
+            },
+            {
+              "ns": 0,
+              "title": "Digital divide"
+            },
+            {
+              "ns": 0,
+              "title": "Digital media use and mental health"
+            },
+            {
+              "ns": 0,
+              "title": "Digital sociology"
+            },
+            {
+              "ns": 0,
+              "title": "Digital zombie"
+            },
+            {
+              "ns": 0,
+              "title": "Discursive psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Display rules"
+            },
+            {
+              "ns": 0,
+              "title": "Distracted driving"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Domain-general learning"
+            },
+            {
+              "ns": 0,
+              "title": "Domain-specific learning"
+            },
+            {
+              "ns": 0,
+              "title": "Domain specificity"
+            },
+            {
+              "ns": 0,
+              "title": "Donald Broadbent"
+            },
+            {
+              "ns": 0,
+              "title": "Donald O. Hebb"
+            },
+            {
+              "ns": 0,
+              "title": "Donald T. Campbell"
+            },
+            {
+              "ns": 0,
+              "title": "Doomscrolling"
+            },
+            {
+              "ns": 0,
+              "title": "Dual-coding theories"
+            },
+            {
+              "ns": 0,
+              "title": "Dual inheritance theory"
+            },
+            {
+              "ns": 0,
+              "title": "Dual process theory"
+            },
+            {
+              "ns": 0,
+              "title": "Dualism (philosophy of mind)"
+            },
+            {
+              "ns": 0,
+              "title": "Déjà Vu"
+            },
+            {
+              "ns": 0,
+              "title": "Eating disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Echo chamber (media)"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Econometrics"
+            },
+            {
+              "ns": 0,
+              "title": "Economic history"
+            },
+            {
+              "ns": 0,
+              "title": "Economics"
+            },
+            {
+              "ns": 0,
+              "title": "Ed Diener"
+            },
+            {
+              "ns": 0,
+              "title": "Education"
+            },
+            {
+              "ns": 0,
+              "title": "Educational psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Educational video game"
+            },
+            {
+              "ns": 0,
+              "title": "Edutainment"
+            },
+            {
+              "ns": 0,
+              "title": "Edward Thorndike"
+            },
+            {
+              "ns": 0,
+              "title": "Edward Titchener"
+            },
+            {
+              "ns": 0,
+              "title": "Effects of hormones on sexual motivation"
+            },
+            {
+              "ns": 0,
+              "title": "Effects of violence in mass media"
+            },
+            {
+              "ns": 0,
+              "title": "Eiffel Tower"
+            },
+            {
+              "ns": 0,
+              "title": "Eleanor Rosch"
+            },
+            {
+              "ns": 0,
+              "title": "Eleanor Saffran"
+            },
+            {
+              "ns": 0,
+              "title": "Elizabeth Bates"
+            },
+            {
+              "ns": 0,
+              "title": "Elizabeth Loftus"
+            },
+            {
+              "ns": 0,
+              "title": "Ellen Markman"
+            },
+            {
+              "ns": 0,
+              "title": "Elliot Aronson"
+            },
+            {
+              "ns": 0,
+              "title": "Embodied cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Embodied embedded cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Emotion"
+            },
+            {
+              "ns": 0,
+              "title": "Emotion and memory"
+            },
+            {
+              "ns": 0,
+              "title": "Emotion in animals"
+            },
+            {
+              "ns": 0,
+              "title": "Emotional contagion"
+            },
+            {
+              "ns": 0,
+              "title": "Empathising–systemising theory"
+            },
+            {
+              "ns": 0,
+              "title": "Empirical science"
+            },
+            {
+              "ns": 0,
+              "title": "Empiricism"
+            },
+            {
+              "ns": 0,
+              "title": "Enactivism"
+            },
+            {
+              "ns": 0,
+              "title": "Endel Tulving"
+            },
+            {
+              "ns": 0,
+              "title": "Engineering psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental social science"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental studies"
+            },
+            {
+              "ns": 0,
+              "title": "Epidemiology of representations"
+            },
+            {
+              "ns": 0,
+              "title": "Episodic memory"
+            },
+            {
+              "ns": 0,
+              "title": "Ergonomics"
+            },
+            {
+              "ns": 0,
+              "title": "Eric Lenneberg"
+            },
+            {
+              "ns": 0,
+              "title": "Erik Erikson"
+            },
+            {
+              "ns": 0,
+              "title": "Ernest Hilgard"
+            },
+            {
+              "ns": 0,
+              "title": "Ethology"
+            },
+            {
+              "ns": 0,
+              "title": "Eugene Galanter"
+            },
+            {
+              "ns": 0,
+              "title": "Event perception"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of color vision in primates"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of emotion"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of human intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of morality"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of nervous systems"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of schizophrenia"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of the brain"
+            },
+            {
+              "ns": 0,
+              "title": "Evolution of the eye"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionarily stable strategy"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary aesthetics"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary approaches to depression"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary biology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary developmental psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary economics"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary educational psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary linguistics"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary medicine"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary mismatch"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary musicology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary origin of religions"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary psychiatry"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary psychology and culture"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary psychology of language"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary psychology of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Exaptation"
+            },
+            {
+              "ns": 0,
+              "title": "Executive functions"
+            },
+            {
+              "ns": 0,
+              "title": "Experimental psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Expressive aphasia"
+            },
+            {
+              "ns": 0,
+              "title": "Extended mind thesis"
+            },
+            {
+              "ns": 0,
+              "title": "Externality"
+            },
+            {
+              "ns": 0,
+              "title": "Eyewitness memory"
+            },
+            {
+              "ns": 0,
+              "title": "Face perception"
+            },
+            {
+              "ns": 0,
+              "title": "Facebook–Cambridge Analytica data scandal"
+            },
+            {
+              "ns": 0,
+              "title": "Facial expression"
+            },
+            {
+              "ns": 0,
+              "title": "Fake news website"
+            },
+            {
+              "ns": 0,
+              "title": "Fake news websites in the United States"
+            },
+            {
+              "ns": 0,
+              "title": "False memories"
+            },
+            {
+              "ns": 0,
+              "title": "Fascination with death"
+            },
+            {
+              "ns": 0,
+              "title": "Fashion psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Fear of falling"
+            },
+            {
+              "ns": 0,
+              "title": "Fear of missing out"
+            },
+            {
+              "ns": 0,
+              "title": "Feeling"
+            },
+            {
+              "ns": 0,
+              "title": "Female intrasexual competition"
+            },
+            {
+              "ns": 0,
+              "title": "Feminist psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Fergus Craik"
+            },
+            {
+              "ns": 0,
+              "title": "Fight-or-flight response"
+            },
+            {
+              "ns": 0,
+              "title": "Filter bubble"
+            },
+            {
+              "ns": 0,
+              "title": "Fisher's principle"
+            },
+            {
+              "ns": 0,
+              "title": "Fitness (biology)"
+            },
+            {
+              "ns": 0,
+              "title": "Flashbulb memory"
+            },
+            {
+              "ns": 0,
+              "title": "Flynn effect"
+            },
+            {
+              "ns": 0,
+              "title": "Folk biology"
+            },
+            {
+              "ns": 0,
+              "title": "Folk psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Folk taxonomy"
+            },
+            {
+              "ns": 0,
+              "title": "Food psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Food studies"
+            },
+            {
+              "ns": 0,
+              "title": "Forensic psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Forgetting curve"
+            },
+            {
+              "ns": 0,
+              "title": "Form perception"
+            },
+            {
+              "ns": 0,
+              "title": "Frederic Bartlett"
+            },
+            {
+              "ns": 0,
+              "title": "Functional psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Functionalism (philosophy of mind)"
+            },
+            {
+              "ns": 0,
+              "title": "Fuzzy-trace theory"
+            },
+            {
+              "ns": 0,
+              "title": "G factor in non-humans"
+            },
+            {
+              "ns": 0,
+              "title": "Game with a purpose"
+            },
+            {
+              "ns": 0,
+              "title": "Games for Change"
+            },
+            {
+              "ns": 0,
+              "title": "Gamification"
+            },
+            {
+              "ns": 0,
+              "title": "Gamification of learning"
+            },
+            {
+              "ns": 0,
+              "title": "Gatekeeping (communication)"
+            },
+            {
+              "ns": 0,
+              "title": "Geisteswissenschaft"
+            },
+            {
+              "ns": 0,
+              "title": "Gender differences in suicide"
+            },
+            {
+              "ns": 0,
+              "title": "Gender role"
+            },
+            {
+              "ns": 0,
+              "title": "Gender studies"
+            },
+            {
+              "ns": 0,
+              "title": "Gene-centered view of evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Generalized anxiety disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Generative grammar"
+            },
+            {
+              "ns": 0,
+              "title": "Genetic epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Geography"
+            },
+            {
+              "ns": 0,
+              "title": "George Armitage Miller"
+            },
+            {
+              "ns": 0,
+              "title": "George Berkeley"
+            },
+            {
+              "ns": 0,
+              "title": "George Mandler"
+            },
+            {
+              "ns": 0,
+              "title": "George Sperling"
+            },
+            {
+              "ns": 0,
+              "title": "Gestalt psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Giacomo Rizzolatti"
+            },
+            {
+              "ns": 0,
+              "title": "Glasser's choice theory"
+            },
+            {
+              "ns": 0,
+              "title": "Global studies"
+            },
+            {
+              "ns": 0,
+              "title": "Global warming game"
+            },
+            {
+              "ns": 0,
+              "title": "Gordon Allport"
+            },
+            {
+              "ns": 0,
+              "title": "Gordon H. Bower"
+            },
+            {
+              "ns": 0,
+              "title": "Gordon Moskowitz"
+            },
+            {
+              "ns": 0,
+              "title": "Grammar"
+            },
+            {
+              "ns": 0,
+              "title": "Great ape language"
+            },
+            {
+              "ns": 0,
+              "title": "Griefer"
+            },
+            {
+              "ns": 0,
+              "title": "Group selection"
+            },
+            {
+              "ns": 0,
+              "title": "Hallucinations"
+            },
+            {
+              "ns": 0,
+              "title": "Hamiltonian spite"
+            },
+            {
+              "ns": 0,
+              "title": "Hans Eysenck"
+            },
+            {
+              "ns": 0,
+              "title": "Harry Harlow"
+            },
+            {
+              "ns": 0,
+              "title": "Hdl (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Health psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Henry L. Roediger III"
+            },
+            {
+              "ns": 0,
+              "title": "Herbert A. Simon"
+            },
+            {
+              "ns": 0,
+              "title": "Hermann Ebbinghaus"
+            },
+            {
+              "ns": 0,
+              "title": "Historical sociology"
+            },
+            {
+              "ns": 0,
+              "title": "History"
+            },
+            {
+              "ns": 0,
+              "title": "History of evolutionary psychology"
+            },
+            {
+              "ns": 0,
+              "title": "History of evolutionary thought"
+            },
+            {
+              "ns": 0,
+              "title": "History of psychology"
+            },
+            {
+              "ns": 0,
+              "title": "History of science"
+            },
+            {
+              "ns": 0,
+              "title": "History of technology"
+            },
+            {
+              "ns": 0,
+              "title": "History of the social sciences"
+            },
+            {
+              "ns": 0,
+              "title": "Hologenome theory of evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Hot take"
+            },
+            {
+              "ns": 0,
+              "title": "Human-interest story"
+            },
+            {
+              "ns": 0,
+              "title": "Human behavior"
+            },
+            {
+              "ns": 0,
+              "title": "Human bonding"
+            },
+            {
+              "ns": 0,
+              "title": "Human ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Human evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Human female sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Human geography"
+            },
+            {
+              "ns": 0,
+              "title": "Human intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Human male sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Human mating strategies"
+            },
+            {
+              "ns": 0,
+              "title": "Human multitasking"
+            },
+            {
+              "ns": 0,
+              "title": "Human science"
+            },
+            {
+              "ns": 0,
+              "title": "Human sexual activity"
+            },
+            {
+              "ns": 0,
+              "title": "Human sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Human subject research"
+            },
+            {
+              "ns": 0,
+              "title": "Humanistic psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Humanities"
+            },
+            {
+              "ns": 0,
+              "title": "Human–animal communication"
+            },
+            {
+              "ns": 0,
+              "title": "Human–computer interaction"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Illusory truth effect"
+            },
+            {
+              "ns": 0,
+              "title": "Imagination inflation"
+            },
+            {
+              "ns": 0,
+              "title": "Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Imprinted brain hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Inbreeding avoidance"
+            },
+            {
+              "ns": 0,
+              "title": "Incest taboo"
+            },
+            {
+              "ns": 0,
+              "title": "Inclusive fitness in humans"
+            },
+            {
+              "ns": 0,
+              "title": "Indeterminism"
+            },
+            {
+              "ns": 0,
+              "title": "Index of psychology articles"
+            },
+            {
+              "ns": 0,
+              "title": "Index of sociology articles"
+            },
+            {
+              "ns": 0,
+              "title": "Industrial and organizational psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Influence-for-hire"
+            },
+            {
+              "ns": 0,
+              "title": "Infodemic"
+            },
+            {
+              "ns": 0,
+              "title": "Information explosion"
+            },
+            {
+              "ns": 0,
+              "title": "Information overload"
+            },
+            {
+              "ns": 0,
+              "title": "Information pollution"
+            },
+            {
+              "ns": 0,
+              "title": "Information processing (psychology)"
+            },
+            {
+              "ns": 0,
+              "title": "Information science"
+            },
+            {
+              "ns": 0,
+              "title": "Information theory"
+            },
+            {
+              "ns": 0,
+              "title": "Information–action ratio"
+            },
+            {
+              "ns": 0,
+              "title": "Infotainment"
+            },
+            {
+              "ns": 0,
+              "title": "Innate"
+            },
+            {
+              "ns": 0,
+              "title": "Insomnia"
+            },
+            {
+              "ns": 0,
+              "title": "Integrated geography"
+            },
+            {
+              "ns": 0,
+              "title": "Intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Intelligent tutoring system"
+            },
+            {
+              "ns": 0,
+              "title": "Interference theory"
+            },
+            {
+              "ns": 0,
+              "title": "International relations"
+            },
+            {
+              "ns": 0,
+              "title": "Internet addiction disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Internet sex addiction"
+            },
+            {
+              "ns": 0,
+              "title": "Intertrial priming"
+            },
+            {
+              "ns": 0,
+              "title": "Interview (research)"
+            },
+            {
+              "ns": 0,
+              "title": "Ivan Pavlov"
+            },
+            {
+              "ns": 0,
+              "title": "J. P. Guilford"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "James McClelland (psychologist)"
+            },
+            {
+              "ns": 0,
+              "title": "Jean Matter Mandler"
+            },
+            {
+              "ns": 0,
+              "title": "Jean Piaget"
+            },
+            {
+              "ns": 0,
+              "title": "Jerome Bruner"
+            },
+            {
+              "ns": 0,
+              "title": "Jerome Kagan"
+            },
+            {
+              "ns": 0,
+              "title": "John B. Watson"
+            },
+            {
+              "ns": 0,
+              "title": "John Locke"
+            },
+            {
+              "ns": 0,
+              "title": "John Robert Anderson (psychologist)"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph E. LeDoux"
+            },
+            {
+              "ns": 0,
+              "title": "Journalistic scandal"
+            },
+            {
+              "ns": 0,
+              "title": "Junk food news"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisprudence"
+            },
+            {
+              "ns": 0,
+              "title": "K. Anders Ericsson"
+            },
+            {
+              "ns": 0,
+              "title": "Karl H. Pribram"
+            },
+            {
+              "ns": 0,
+              "title": "Kin recognition"
+            },
+            {
+              "ns": 0,
+              "title": "Kin selection"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge divide"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge gap hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge organization"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge representation"
+            },
+            {
+              "ns": 0,
+              "title": "Kurt Lewin"
+            },
+            {
+              "ns": 0,
+              "title": "Lamarckism"
+            },
+            {
+              "ns": 0,
+              "title": "Land-use planning"
+            },
+            {
+              "ns": 0,
+              "title": "Language"
+            },
+            {
+              "ns": 0,
+              "title": "Language acquisition"
+            },
+            {
+              "ns": 0,
+              "title": "Language development"
+            },
+            {
+              "ns": 0,
+              "title": "Language processing"
+            },
+            {
+              "ns": 0,
+              "title": "Larry Squire"
+            },
+            {
+              "ns": 0,
+              "title": "Law"
+            },
+            {
+              "ns": 0,
+              "title": "Lawrence Kohlberg"
+            },
+            {
+              "ns": 0,
+              "title": "Lead–crime hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Learning"
+            },
+            {
+              "ns": 0,
+              "title": "Learning disability"
+            },
+            {
+              "ns": 0,
+              "title": "Least objectionable program"
+            },
+            {
+              "ns": 0,
+              "title": "Legal history"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-12T04:36:04Z",
+          "lastrevid": 1389107707,
+          "length": 56268
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=5961&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:10.257519+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 13478109,
+          "ns": 0,
+          "title": "Partnership (Hong Kong)",
+          "extract": "A partnership in Hong Kong is a business entity formed by the Partnerships Ordinance, which defines a partnership as \"the relation between persons carrying on a business in common with a view of profit\" and is not a joint stock company or an incorporated company.  If the business entity registers with the Registrar of Companies it takes the form of a limited partnership defined in the Limited Partnerships Ordinance.  However, if this business entity fails to register with the Registrar of Companies, then it becomes a general partnership as a default.\n\n\n== Limited partnership ==\nIn a limited partnership the general partners are liable for all debts and obligations of the firm while the limited partners are liable only for the capital they contributed to the firm.\nIn a limited partnership the general partners manage the firm while the limited partners may not. And should limited partners do so, then they become personally liable for the debts of obligations of the firm in the same manner as a general partner.\nUnless a partnership agreement between the partners demand otherwise, (1) a majority of the general partners decide ordinary business matters, (2) a limited partner may assign his partnership interest, (3) a limited partner cannot dissolve a partnership, (4) the introduction of a new partner does not require the consent of the existing limited partners.\n\n\n== General partnership ==\nIn a general partnership all partners are general partners so each one is liable for all debts and obligations of the firm.\n\n\n== Notes ==\n\n\n== See also ==\nPartnership\nPartnership taxation (Hong Kong)",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-17T19:36:47Z",
+          "lastrevid": 1365629374,
+          "length": 3071,
+          "fullurl": "https://en.wikipedia.org/wiki/Partnership_(Hong_Kong)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Partnership_(Hong_Kong)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Partnership_(Hong_Kong)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Partnership+%28Hong+Kong%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:57:14.733090+00:00"
+}

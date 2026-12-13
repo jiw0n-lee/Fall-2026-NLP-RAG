@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 26147831,
+          "ns": 0,
+          "title": "Social Psychology (journal)",
+          "extract": "Social Psychology is a peer-reviewed academic journal covering research in social psychology. It focuses on empirical contributions to the field.\n\n\n== History ==\nSocial Psychology was established in 1970 as the Zeitschrift für Sozialpsychologie by Hubert Feger, Carl Friedrich Graumann, Klaus Holzkamp, and Martin Irle. Its publishing language was German, and the journal was published by Verlag Hans Huber (Bern, Switzerland). In the second half of the 1980s, the founding editors were successively replaced and terms have since been limited to about four years. In the year 2000, the journal adopted English as a second publishing language, which became the sole publishing language in 2008 when the journal moved to Hogrefe Publishing and its title was changed to Social Psychology. Previous editors-in-chief include Gerd Bohner (Bielefeld University), Hans-Peter Erb (Helmut Schmidt University), and Christian Unkelbach (University of Cologne). Since spring 2016, Kai Epstude (University of Groningen) is the editor-in chief.\n\n\n== References ==\n\n\n== External links ==\nOfficial website",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-05T00:52:41Z",
+          "lastrevid": 1352441402,
+          "length": 3972,
+          "fullurl": "https://en.wikipedia.org/wiki/Social_Psychology_(journal)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Social_Psychology_(journal)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Social_Psychology_(journal)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Social+Psychology+%28journal%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:59:39.948468+00:00"
+}

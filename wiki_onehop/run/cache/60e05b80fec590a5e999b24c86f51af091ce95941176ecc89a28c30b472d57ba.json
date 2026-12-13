@@ -1,0 +1,1033 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 988,
+          "ns": 0,
+          "title": "Applied ethics",
+          "links": [
+            {
+              "ns": 0,
+              "title": "A Theory of Justice"
+            },
+            {
+              "ns": 0,
+              "title": "A Treatise of Human Nature"
+            },
+            {
+              "ns": 0,
+              "title": "Accountability"
+            },
+            {
+              "ns": 0,
+              "title": "Act utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Adam Smith"
+            },
+            {
+              "ns": 0,
+              "title": "After Virtue"
+            },
+            {
+              "ns": 0,
+              "title": "Alasdair MacIntyre"
+            },
+            {
+              "ns": 0,
+              "title": "An Introduction to the Principles of Morals and Legislation"
+            },
+            {
+              "ns": 0,
+              "title": "Animal Liberation (book)"
+            },
+            {
+              "ns": 0,
+              "title": "Animal ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Applied epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Applied philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Aristotelian ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Aristotle"
+            },
+            {
+              "ns": 0,
+              "title": "Arthur Schopenhauer"
+            },
+            {
+              "ns": 0,
+              "title": "Augustine of Hippo"
+            },
+            {
+              "ns": 0,
+              "title": "Authority"
+            },
+            {
+              "ns": 0,
+              "title": "Autonomy"
+            },
+            {
+              "ns": 0,
+              "title": "Axiological ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Baruch Spinoza"
+            },
+            {
+              "ns": 0,
+              "title": "Beneficence (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Bernard Williams"
+            },
+            {
+              "ns": 0,
+              "title": "Bioethics"
+            },
+            {
+              "ns": 0,
+              "title": "Blame"
+            },
+            {
+              "ns": 0,
+              "title": "Buddhist ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Business ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Case-based reasoning"
+            },
+            {
+              "ns": 0,
+              "title": "Casuistry"
+            },
+            {
+              "ns": 0,
+              "title": "Categorical Imperative"
+            },
+            {
+              "ns": 0,
+              "title": "Catholic Church"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Taylor (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Christian ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Christine Korsgaard"
+            },
+            {
+              "ns": 0,
+              "title": "Cicero"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitivism (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Compassion"
+            },
+            {
+              "ns": 0,
+              "title": "Computer ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Confucius"
+            },
+            {
+              "ns": 0,
+              "title": "Conscience"
+            },
+            {
+              "ns": 0,
+              "title": "Consent"
+            },
+            {
+              "ns": 0,
+              "title": "Consequentialism"
+            },
+            {
+              "ns": 0,
+              "title": "Culture of life"
+            },
+            {
+              "ns": 0,
+              "title": "David Benatar"
+            },
+            {
+              "ns": 0,
+              "title": "David Hume"
+            },
+            {
+              "ns": 0,
+              "title": "Deontological ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Deontology"
+            },
+            {
+              "ns": 0,
+              "title": "Derek Parfit"
+            },
+            {
+              "ns": 0,
+              "title": "Descriptive ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Desert (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Dietrich Bonhoeffer"
+            },
+            {
+              "ns": 0,
+              "title": "Dignity"
+            },
+            {
+              "ns": 0,
+              "title": "Diogenes"
+            },
+            {
+              "ns": 0,
+              "title": "Discourse ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Divine command theory"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Double standard"
+            },
+            {
+              "ns": 0,
+              "title": "Duty"
+            },
+            {
+              "ns": 0,
+              "title": "Economic ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Effective altruism"
+            },
+            {
+              "ns": 0,
+              "title": "Egalitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Either/Or (Kierkegaard book)"
+            },
+            {
+              "ns": 0,
+              "title": "Elements of the Philosophy of Right"
+            },
+            {
+              "ns": 0,
+              "title": "Emotivism"
+            },
+            {
+              "ns": 0,
+              "title": "Engineering ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Epicureanism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical code"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical codes"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical dilemma"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical intuitionism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical naturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical non-naturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical subjectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics in religion"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of artificial intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of care"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of eating meat"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of technology"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of terraforming"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics of uncertain sentience"
+            },
+            {
+              "ns": 0,
+              "title": "Etiquette"
+            },
+            {
+              "ns": 0,
+              "title": "Eudaimonia"
+            },
+            {
+              "ns": 0,
+              "title": "Euthanasia"
+            },
+            {
+              "ns": 0,
+              "title": "Euthyphro dilemma"
+            },
+            {
+              "ns": 0,
+              "title": "Evil"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Existentialism"
+            },
+            {
+              "ns": 0,
+              "title": "Expressivism"
+            },
+            {
+              "ns": 0,
+              "title": "Family values"
+            },
+            {
+              "ns": 0,
+              "title": "Feminist ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Fidelity"
+            },
+            {
+              "ns": 0,
+              "title": "Free will"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Nietzsche"
+            },
+            {
+              "ns": 0,
+              "title": "G. E. M. Anscombe"
+            },
+            {
+              "ns": 0,
+              "title": "G. E. Moore"
+            },
+            {
+              "ns": 0,
+              "title": "Georg Wilhelm Friedrich Hegel"
+            },
+            {
+              "ns": 0,
+              "title": "Golden Rule"
+            },
+            {
+              "ns": 0,
+              "title": "Good"
+            },
+            {
+              "ns": 0,
+              "title": "Good and evil"
+            },
+            {
+              "ns": 0,
+              "title": "Greed"
+            },
+            {
+              "ns": 0,
+              "title": "Groundwork of the Metaphysics of Morals"
+            },
+            {
+              "ns": 0,
+              "title": "Happiness"
+            },
+            {
+              "ns": 0,
+              "title": "Henry Sidgwick"
+            },
+            {
+              "ns": 0,
+              "title": "History of ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Honour"
+            },
+            {
+              "ns": 0,
+              "title": "Human rights"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Ideal (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Ideal observer theory"
+            },
+            {
+              "ns": 0,
+              "title": "Ideology"
+            },
+            {
+              "ns": 0,
+              "title": "Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Immorality"
+            },
+            {
+              "ns": 0,
+              "title": "Importance"
+            },
+            {
+              "ns": 0,
+              "title": "Insects in ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Instrumental and intrinsic value"
+            },
+            {
+              "ns": 0,
+              "title": "Intent"
+            },
+            {
+              "ns": 0,
+              "title": "Internet Encyclopedia of Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Intrinsic value (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic ethics"
+            },
+            {
+              "ns": 0,
+              "title": "J. L. Mackie"
+            },
+            {
+              "ns": 0,
+              "title": "James Childress"
+            },
+            {
+              "ns": 0,
+              "title": "Jeremy Bentham"
+            },
+            {
+              "ns": 0,
+              "title": "Jewish ethics"
+            },
+            {
+              "ns": 0,
+              "title": "John Dewey"
+            },
+            {
+              "ns": 0,
+              "title": "John Rawls"
+            },
+            {
+              "ns": 0,
+              "title": "John Stuart Mill"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph Butler"
+            },
+            {
+              "ns": 0,
+              "title": "Joxe Azurmendi"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisprudence"
+            },
+            {
+              "ns": 0,
+              "title": "Justice"
+            },
+            {
+              "ns": 0,
+              "title": "Kantian ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Barth"
+            },
+            {
+              "ns": 0,
+              "title": "Kural"
+            },
+            {
+              "ns": 0,
+              "title": "Land ethic"
+            },
+            {
+              "ns": 0,
+              "title": "Legal ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Liberty"
+            },
+            {
+              "ns": 0,
+              "title": "List of ethicists"
+            },
+            {
+              "ns": 0,
+              "title": "Loyalty"
+            },
+            {
+              "ns": 0,
+              "title": "Machine ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Macroethics and microethics"
+            },
+            {
+              "ns": 0,
+              "title": "Marketing ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Martha Nussbaum"
+            },
+            {
+              "ns": 0,
+              "title": "Master of Applied Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Media ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Medical ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Mencius"
+            },
+            {
+              "ns": 0,
+              "title": "Meta-ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Metaethics"
+            },
+            {
+              "ns": 0,
+              "title": "Moral absolutism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral agency"
+            },
+            {
+              "ns": 0,
+              "title": "Moral circle expansion"
+            },
+            {
+              "ns": 0,
+              "title": "Moral constructivism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral courage"
+            },
+            {
+              "ns": 0,
+              "title": "Moral hierarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Moral imperative"
+            },
+            {
+              "ns": 0,
+              "title": "Moral nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral particularism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Moral rationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral realism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral universalism"
+            },
+            {
+              "ns": 0,
+              "title": "Morality"
+            },
+            {
+              "ns": 0,
+              "title": "Motive (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Mozi"
+            },
+            {
+              "ns": 0,
+              "title": "Natural Law"
+            },
+            {
+              "ns": 0,
+              "title": "Nicomachean Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Non-cognitivism"
+            },
+            {
+              "ns": 0,
+              "title": "Norm (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Normative ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Nursing ethics"
+            },
+            {
+              "ns": 0,
+              "title": "OCLC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Oath"
+            },
+            {
+              "ns": 0,
+              "title": "On the Genealogy of Morality"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Oxford University Press"
+            },
+            {
+              "ns": 0,
+              "title": "Pacifism"
+            },
+            {
+              "ns": 0,
+              "title": "Paradigm"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Tillich"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Singer"
+            },
+            {
+              "ns": 0,
+              "title": "PhilPapers"
+            },
+            {
+              "ns": 0,
+              "title": "Philippa Foot"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Plato"
+            },
+            {
+              "ns": 0,
+              "title": "Political freedom"
+            },
+            {
+              "ns": 0,
+              "title": "Political philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Population ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Practical Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Pragmatic ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Precautionary principle"
+            },
+            {
+              "ns": 0,
+              "title": "Precept"
+            },
+            {
+              "ns": 0,
+              "title": "Preference"
+            },
+            {
+              "ns": 0,
+              "title": "Prima facie"
+            },
+            {
+              "ns": 0,
+              "title": "Primum non nocere"
+            },
+            {
+              "ns": 0,
+              "title": "Principia Ethica"
+            },
+            {
+              "ns": 0,
+              "title": "Principlism"
+            },
+            {
+              "ns": 0,
+              "title": "Prioritarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Professional ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Programming ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Punishment"
+            },
+            {
+              "ns": 0,
+              "title": "Quasi-realism"
+            },
+            {
+              "ns": 0,
+              "title": "R. M. Hare"
+            },
+            {
+              "ns": 0,
+              "title": "Reasons and Persons"
+            },
+            {
+              "ns": 0,
+              "title": "Rehabilitation (penology)"
+            },
+            {
+              "ns": 0,
+              "title": "Research ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Rights"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Merrihew Adams"
+            },
+            {
+              "ns": 0,
+              "title": "Role ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Rule utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Secular ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Social philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Socrates"
+            },
+            {
+              "ns": 0,
+              "title": "Spinoza's Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Stephen Toulmin"
+            },
+            {
+              "ns": 0,
+              "title": "Stewardship"
+            },
+            {
+              "ns": 0,
+              "title": "Stoicism"
+            },
+            {
+              "ns": 0,
+              "title": "Suffering"
+            },
+            {
+              "ns": 0,
+              "title": "Suffering-focused ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Sympathy"
+            },
+            {
+              "ns": 0,
+              "title": "Søren Kierkegaard"
+            },
+            {
+              "ns": 0,
+              "title": "Taoism"
+            },
+            {
+              "ns": 0,
+              "title": "The Methods of Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "The Right and the Good"
+            },
+            {
+              "ns": 0,
+              "title": "The Theory of Moral Sentiments"
+            },
+            {
+              "ns": 0,
+              "title": "Theory"
+            },
+            {
+              "ns": 0,
+              "title": "Thiruvalluvar"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Aquinas"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Nagel"
+            },
+            {
+              "ns": 0,
+              "title": "Tom Beauchamp"
+            },
+            {
+              "ns": 0,
+              "title": "Torture"
+            },
+            {
+              "ns": 0,
+              "title": "Trust (social science)"
+            },
+            {
+              "ns": 0,
+              "title": "Universal prescriptivism"
+            },
+            {
+              "ns": 0,
+              "title": "Utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Utilitarianism (book)"
+            },
+            {
+              "ns": 0,
+              "title": "Utility"
+            },
+            {
+              "ns": 0,
+              "title": "Value (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Value pluralism"
+            },
+            {
+              "ns": 0,
+              "title": "Value theory"
+            },
+            {
+              "ns": 0,
+              "title": "Vice"
+            },
+            {
+              "ns": 0,
+              "title": "Virtue"
+            },
+            {
+              "ns": 0,
+              "title": "Virtue ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Vow"
+            },
+            {
+              "ns": 0,
+              "title": "Whistleblowing"
+            },
+            {
+              "ns": 0,
+              "title": "William Frankena"
+            },
+            {
+              "ns": 0,
+              "title": "Work ethic"
+            },
+            {
+              "ns": 0,
+              "title": "Wrongdoing"
+            },
+            {
+              "ns": 0,
+              "title": "Xunzi (philosopher)"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T18:31:34Z",
+          "lastrevid": 1390736460,
+          "length": 12485
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=988&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:32.193896+00:00"
+}

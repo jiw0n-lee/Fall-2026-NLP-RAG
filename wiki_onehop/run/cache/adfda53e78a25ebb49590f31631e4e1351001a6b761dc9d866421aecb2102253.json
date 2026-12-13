@@ -1,0 +1,814 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 13212,
+          "ns": 0,
+          "title": "History of Europe",
+          "links": [
+            {
+              "ns": 0,
+              "title": "The City of God"
+            },
+            {
+              "ns": 0,
+              "title": "The Communist Manifesto"
+            },
+            {
+              "ns": 0,
+              "title": "The Copernican Revolution (book)"
+            },
+            {
+              "ns": 0,
+              "title": "The Discarded Image"
+            },
+            {
+              "ns": 0,
+              "title": "The Enlightenment"
+            },
+            {
+              "ns": 0,
+              "title": "The General Crisis"
+            },
+            {
+              "ns": 0,
+              "title": "The Holocaust"
+            },
+            {
+              "ns": 0,
+              "title": "The Journal of Economic History"
+            },
+            {
+              "ns": 0,
+              "title": "The Last Supper (Leonardo da Vinci)"
+            },
+            {
+              "ns": 0,
+              "title": "The Ninety-Five Theses"
+            },
+            {
+              "ns": 0,
+              "title": "The Prince"
+            },
+            {
+              "ns": 0,
+              "title": "The Signing of Peace in the Hall of Mirrors"
+            },
+            {
+              "ns": 0,
+              "title": "The WEIRDest People in the World"
+            },
+            {
+              "ns": 0,
+              "title": "The Wall Street Journal"
+            },
+            {
+              "ns": 0,
+              "title": "The Wealth of Nations"
+            },
+            {
+              "ns": 0,
+              "title": "The empire on which the sun never sets"
+            },
+            {
+              "ns": 0,
+              "title": "The holocaust"
+            },
+            {
+              "ns": 0,
+              "title": "Theatre of ancient Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Thebes, Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Theodore Metochites"
+            },
+            {
+              "ns": 0,
+              "title": "Theodore S. Hamerow"
+            },
+            {
+              "ns": 0,
+              "title": "Theodore Wertime"
+            },
+            {
+              "ns": 0,
+              "title": "Theodosius I"
+            },
+            {
+              "ns": 0,
+              "title": "Thera"
+            },
+            {
+              "ns": 0,
+              "title": "Thera eruption"
+            },
+            {
+              "ns": 0,
+              "title": "Thessalonica"
+            },
+            {
+              "ns": 0,
+              "title": "Third-country economic relationships with the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Third Council of Toledo"
+            },
+            {
+              "ns": 0,
+              "title": "Third Mongol invasion of Poland"
+            },
+            {
+              "ns": 0,
+              "title": "Thirty Years' War"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Aquinas"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Asbridge"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Becket"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Jefferson"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Kuhn"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Newcomen"
+            },
+            {
+              "ns": 0,
+              "title": "Thracians"
+            },
+            {
+              "ns": 0,
+              "title": "Three-body problem"
+            },
+            {
+              "ns": 0,
+              "title": "Three-phase electric power"
+            },
+            {
+              "ns": 0,
+              "title": "Thuringi"
+            },
+            {
+              "ns": 0,
+              "title": "Tide"
+            },
+            {
+              "ns": 0,
+              "title": "Tim Berners-Lee"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of European Union history"
+            },
+            {
+              "ns": 0,
+              "title": "Timeline of post-classical history"
+            },
+            {
+              "ns": 0,
+              "title": "Tiryns"
+            },
+            {
+              "ns": 0,
+              "title": "Tommaso da Modena"
+            },
+            {
+              "ns": 0,
+              "title": "Total war"
+            },
+            {
+              "ns": 0,
+              "title": "Town"
+            },
+            {
+              "ns": 0,
+              "title": "Trade unions in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Trajan"
+            },
+            {
+              "ns": 0,
+              "title": "Tram"
+            },
+            {
+              "ns": 0,
+              "title": "Transatlantic relations"
+            },
+            {
+              "ns": 0,
+              "title": "Transatlantic telegraph cable"
+            },
+            {
+              "ns": 0,
+              "title": "Transformer"
+            },
+            {
+              "ns": 0,
+              "title": "Transition economy"
+            },
+            {
+              "ns": 0,
+              "title": "Transpadane Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Transport in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Treasury of Atreus"
+            },
+            {
+              "ns": 0,
+              "title": "Treaties of Nijmegen"
+            },
+            {
+              "ns": 0,
+              "title": "Treaties of Rome"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Accession 2011"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Frankfurt (1871)"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Karlowitz"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of London (1839)"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Nystad"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Saint-Clair-sur-Epte"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Tordesillas"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Venice"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Verdun"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty of Versailles"
+            },
+            {
+              "ns": 0,
+              "title": "Trench warfare"
+            },
+            {
+              "ns": 0,
+              "title": "Treviso"
+            },
+            {
+              "ns": 0,
+              "title": "Trial by ordeal"
+            },
+            {
+              "ns": 0,
+              "title": "Triple Alliance (1882)"
+            },
+            {
+              "ns": 0,
+              "title": "Triple Entente"
+            },
+            {
+              "ns": 0,
+              "title": "Trundholm sun chariot"
+            },
+            {
+              "ns": 0,
+              "title": "Tsar"
+            },
+            {
+              "ns": 0,
+              "title": "Tsardom of Russia"
+            },
+            {
+              "ns": 0,
+              "title": "Tuberculosis"
+            },
+            {
+              "ns": 0,
+              "title": "Tumulus culture"
+            },
+            {
+              "ns": 0,
+              "title": "Turkoman (ethnonym)"
+            },
+            {
+              "ns": 0,
+              "title": "Tycho Brahe"
+            },
+            {
+              "ns": 0,
+              "title": "Typhus"
+            },
+            {
+              "ns": 0,
+              "title": "Ugarit"
+            },
+            {
+              "ns": 0,
+              "title": "Ukrainian Greek Catholic Church"
+            },
+            {
+              "ns": 0,
+              "title": "Ukrainian People's Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Unam sanctam"
+            },
+            {
+              "ns": 0,
+              "title": "Unification of Germany"
+            },
+            {
+              "ns": 0,
+              "title": "Unification of Italy"
+            },
+            {
+              "ns": 0,
+              "title": "Unification of Norway"
+            },
+            {
+              "ns": 0,
+              "title": "Unification of theories in physics"
+            },
+            {
+              "ns": 0,
+              "title": "Union of Utrecht"
+            },
+            {
+              "ns": 0,
+              "title": "United Kingdom government austerity programme"
+            },
+            {
+              "ns": 0,
+              "title": "United Kingdom of Great Britain and Ireland"
+            },
+            {
+              "ns": 0,
+              "title": "United Kingdom of the Netherlands"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations"
+            },
+            {
+              "ns": 0,
+              "title": "United States"
+            },
+            {
+              "ns": 0,
+              "title": "United States dollar"
+            },
+            {
+              "ns": 0,
+              "title": "Universal access to education"
+            },
+            {
+              "ns": 0,
+              "title": "University of Bologna"
+            },
+            {
+              "ns": 0,
+              "title": "University of Michigan Press"
+            },
+            {
+              "ns": 0,
+              "title": "University of Oxford"
+            },
+            {
+              "ns": 0,
+              "title": "University of Pennsylvania Press"
+            },
+            {
+              "ns": 0,
+              "title": "Uprising of Asen and Peter"
+            },
+            {
+              "ns": 0,
+              "title": "Urnfield culture"
+            },
+            {
+              "ns": 0,
+              "title": "Uta Merzbach"
+            },
+            {
+              "ns": 0,
+              "title": "Valencian Community"
+            },
+            {
+              "ns": 0,
+              "title": "Vallée du Rhône (France)"
+            },
+            {
+              "ns": 0,
+              "title": "Vandals"
+            },
+            {
+              "ns": 0,
+              "title": "Varangians"
+            },
+            {
+              "ns": 0,
+              "title": "Varna culture"
+            },
+            {
+              "ns": 0,
+              "title": "Vasco da Gama"
+            },
+            {
+              "ns": 0,
+              "title": "Venetian glass"
+            },
+            {
+              "ns": 0,
+              "title": "Venetian navy"
+            },
+            {
+              "ns": 0,
+              "title": "Venetian painting"
+            },
+            {
+              "ns": 0,
+              "title": "Venetian slave trade"
+            },
+            {
+              "ns": 0,
+              "title": "Vercelli"
+            },
+            {
+              "ns": 0,
+              "title": "Vernacular"
+            },
+            {
+              "ns": 0,
+              "title": "Verona"
+            },
+            {
+              "ns": 0,
+              "title": "Versailles Peace Conference"
+            },
+            {
+              "ns": 0,
+              "title": "Versailles Treaty"
+            },
+            {
+              "ns": 0,
+              "title": "Vicenza"
+            },
+            {
+              "ns": 0,
+              "title": "Viking Age"
+            },
+            {
+              "ns": 0,
+              "title": "Viking activity in the British Isles"
+            },
+            {
+              "ns": 0,
+              "title": "Viking expansion"
+            },
+            {
+              "ns": 0,
+              "title": "Visa policy of the Schengen Area"
+            },
+            {
+              "ns": 0,
+              "title": "Visigothic Code"
+            },
+            {
+              "ns": 0,
+              "title": "Visigothic Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Visigoths"
+            },
+            {
+              "ns": 0,
+              "title": "Vladimir-Suzdal"
+            },
+            {
+              "ns": 0,
+              "title": "Vladimir Lenin"
+            },
+            {
+              "ns": 0,
+              "title": "Volga trade route"
+            },
+            {
+              "ns": 0,
+              "title": "Voyages of Christopher Columbus"
+            },
+            {
+              "ns": 0,
+              "title": "Wall Street crash of 1929"
+            },
+            {
+              "ns": 0,
+              "title": "Walls of Constantinople"
+            },
+            {
+              "ns": 0,
+              "title": "War Guilt Clause"
+            },
+            {
+              "ns": 0,
+              "title": "War in Donbas"
+            },
+            {
+              "ns": 0,
+              "title": "War of the First Coalition"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Fourth Coalition"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Second Coalition"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Sicilian Vespers"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Spanish Succession"
+            },
+            {
+              "ns": 0,
+              "title": "War of the Third Coalition"
+            },
+            {
+              "ns": 0,
+              "title": "Warren Treadgold"
+            },
+            {
+              "ns": 0,
+              "title": "Wars of the Diadochi"
+            },
+            {
+              "ns": 0,
+              "title": "Wars of the Roses"
+            },
+            {
+              "ns": 0,
+              "title": "Warsaw Ghetto"
+            },
+            {
+              "ns": 0,
+              "title": "Warsaw Pact"
+            },
+            {
+              "ns": 0,
+              "title": "Warsaw Pact invasion of Czechoslovakia"
+            },
+            {
+              "ns": 0,
+              "title": "Watermill"
+            },
+            {
+              "ns": 0,
+              "title": "Wayback Machine"
+            },
+            {
+              "ns": 0,
+              "title": "Web browser"
+            },
+            {
+              "ns": 0,
+              "title": "Wehrmacht"
+            },
+            {
+              "ns": 0,
+              "title": "Weimar Republic"
+            },
+            {
+              "ns": 0,
+              "title": "West Asia"
+            },
+            {
+              "ns": 0,
+              "title": "West Francia"
+            },
+            {
+              "ns": 0,
+              "title": "Western Allied invasion of Germany"
+            },
+            {
+              "ns": 0,
+              "title": "Western Bloc"
+            },
+            {
+              "ns": 0,
+              "title": "Western Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Western Front (World War I)"
+            },
+            {
+              "ns": 0,
+              "title": "Western Hunter-Gatherers"
+            },
+            {
+              "ns": 0,
+              "title": "Western Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Western Schism"
+            },
+            {
+              "ns": 0,
+              "title": "Western Steppe Herders"
+            },
+            {
+              "ns": 0,
+              "title": "Western bloc"
+            },
+            {
+              "ns": 0,
+              "title": "Western hunter-gatherer"
+            },
+            {
+              "ns": 0,
+              "title": "Western hunter-gatherers"
+            },
+            {
+              "ns": 0,
+              "title": "Western imperialism in Asia"
+            },
+            {
+              "ns": 0,
+              "title": "Western literature"
+            },
+            {
+              "ns": 0,
+              "title": "Western painting"
+            },
+            {
+              "ns": 0,
+              "title": "White Sea"
+            },
+            {
+              "ns": 0,
+              "title": "Will Durant"
+            },
+            {
+              "ns": 0,
+              "title": "William Baumol"
+            },
+            {
+              "ns": 0,
+              "title": "William Chester Jordan"
+            },
+            {
+              "ns": 0,
+              "title": "William Orpen"
+            },
+            {
+              "ns": 0,
+              "title": "William the Conqueror"
+            },
+            {
+              "ns": 0,
+              "title": "Willibrord"
+            },
+            {
+              "ns": 0,
+              "title": "Windmill"
+            },
+            {
+              "ns": 0,
+              "title": "Winston Churchill"
+            },
+            {
+              "ns": 0,
+              "title": "Wittenberg"
+            },
+            {
+              "ns": 0,
+              "title": "Women in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "World War I"
+            },
+            {
+              "ns": 0,
+              "title": "World War II"
+            },
+            {
+              "ns": 0,
+              "title": "World War II casualties"
+            },
+            {
+              "ns": 0,
+              "title": "World War II reparations"
+            },
+            {
+              "ns": 0,
+              "title": "World War I reparations"
+            },
+            {
+              "ns": 0,
+              "title": "World Wide Web"
+            },
+            {
+              "ns": 0,
+              "title": "World currency"
+            },
+            {
+              "ns": 0,
+              "title": "Yale University Press"
+            },
+            {
+              "ns": 0,
+              "title": "Yamnaya culture"
+            },
+            {
+              "ns": 0,
+              "title": "Year of Africa"
+            },
+            {
+              "ns": 0,
+              "title": "Yellow fever"
+            },
+            {
+              "ns": 0,
+              "title": "Yuan dynasty"
+            },
+            {
+              "ns": 0,
+              "title": "Yugoslav Wars"
+            },
+            {
+              "ns": 0,
+              "title": "Árpád"
+            },
+            {
+              "ns": 0,
+              "title": "Æthelberht of Kent"
+            },
+            {
+              "ns": 0,
+              "title": "Æthelstan"
+            },
+            {
+              "ns": 0,
+              "title": "Île-de-France"
+            },
+            {
+              "ns": 0,
+              "title": "Île aux Juifs"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=13212&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=13212%7C0%7CThe_City_of_God&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:54.208558+00:00"
+}

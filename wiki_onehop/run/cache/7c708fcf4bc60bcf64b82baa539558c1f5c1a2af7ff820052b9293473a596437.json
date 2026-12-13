@@ -1,0 +1,577 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 42272,
+          "ns": 0,
+          "title": "Management accounting",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting networks and associations"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting period"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting research"
+            },
+            {
+              "ns": 0,
+              "title": "Accounting standard"
+            },
+            {
+              "ns": 0,
+              "title": "Accrual"
+            },
+            {
+              "ns": 0,
+              "title": "Activity-based costing"
+            },
+            {
+              "ns": 0,
+              "title": "American Institute of Certified Public Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "Amortization (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Annual budgeting"
+            },
+            {
+              "ns": 0,
+              "title": "Annual report"
+            },
+            {
+              "ns": 0,
+              "title": "Asset"
+            },
+            {
+              "ns": 0,
+              "title": "Association of Chartered Certified Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "Audit"
+            },
+            {
+              "ns": 0,
+              "title": "Auditor's report"
+            },
+            {
+              "ns": 0,
+              "title": "Balance sheet"
+            },
+            {
+              "ns": 0,
+              "title": "Bank reconciliation"
+            },
+            {
+              "ns": 0,
+              "title": "Bookkeeping"
+            },
+            {
+              "ns": 0,
+              "title": "Budget"
+            },
+            {
+              "ns": 0,
+              "title": "CPA Australia"
+            },
+            {
+              "ns": 0,
+              "title": "Capital budgeting"
+            },
+            {
+              "ns": 0,
+              "title": "Capital expenditure"
+            },
+            {
+              "ns": 0,
+              "title": "Cash"
+            },
+            {
+              "ns": 0,
+              "title": "Cash flow statement"
+            },
+            {
+              "ns": 0,
+              "title": "Certified Management Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Certified Public Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Certified Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Global Management Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Institute of Management Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Institute of Public Finance and Accountancy"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered Professional Accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Chartered accountant"
+            },
+            {
+              "ns": 0,
+              "title": "Constant purchasing power accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Convergence of accounting standards"
+            },
+            {
+              "ns": 0,
+              "title": "Cost-volume-profit analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Cost accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Cost allocation"
+            },
+            {
+              "ns": 0,
+              "title": "Cost analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Cost of goods sold"
+            },
+            {
+              "ns": 0,
+              "title": "Cost–benefit analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Creative accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Dearborn, Michigan"
+            },
+            {
+              "ns": 0,
+              "title": "Debits and credits"
+            },
+            {
+              "ns": 0,
+              "title": "Decision theory"
+            },
+            {
+              "ns": 0,
+              "title": "Depreciation"
+            },
+            {
+              "ns": 0,
+              "title": "Double-entry bookkeeping system"
+            },
+            {
+              "ns": 0,
+              "title": "Earnings management"
+            },
+            {
+              "ns": 0,
+              "title": "Economic entity"
+            },
+            {
+              "ns": 0,
+              "title": "Equity (finance)"
+            },
+            {
+              "ns": 0,
+              "title": "Error account"
+            },
+            {
+              "ns": 0,
+              "title": "Expense"
+            },
+            {
+              "ns": 0,
+              "title": "FIFO and LIFO accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Fair value"
+            },
+            {
+              "ns": 0,
+              "title": "Financial accountancy"
+            },
+            {
+              "ns": 0,
+              "title": "Financial accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Financial audit"
+            },
+            {
+              "ns": 0,
+              "title": "Financial forecasting"
+            },
+            {
+              "ns": 0,
+              "title": "Financial planning (business)"
+            },
+            {
+              "ns": 0,
+              "title": "Financial statement"
+            },
+            {
+              "ns": 0,
+              "title": "Financial statement analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Forensic accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Fortune 500"
+            },
+            {
+              "ns": 0,
+              "title": "Fund accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Funds transfer pricing"
+            },
+            {
+              "ns": 0,
+              "title": "General journal"
+            },
+            {
+              "ns": 0,
+              "title": "General ledger"
+            },
+            {
+              "ns": 0,
+              "title": "Generally Accepted Auditing Standards"
+            },
+            {
+              "ns": 0,
+              "title": "Generally accepted accounting principles"
+            },
+            {
+              "ns": 0,
+              "title": "Going concern"
+            },
+            {
+              "ns": 0,
+              "title": "Goodwill (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Governmental accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Grenzplankostenrechnung"
+            },
+            {
+              "ns": 0,
+              "title": "Gross income"
+            },
+            {
+              "ns": 0,
+              "title": "Historical cost"
+            },
+            {
+              "ns": 0,
+              "title": "History of accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Hollywood accounting"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "IT cost transparency"
+            },
+            {
+              "ns": 0,
+              "title": "Income statement"
+            },
+            {
+              "ns": 0,
+              "title": "Information economy"
+            },
+            {
+              "ns": 0,
+              "title": "Institute of Certified Management Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "Institute of Cost Accountants of India"
+            },
+            {
+              "ns": 0,
+              "title": "Institute of Cost and Management Accountants of Pakistan"
+            },
+            {
+              "ns": 0,
+              "title": "Institute of Management Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "Internal audit"
+            },
+            {
+              "ns": 0,
+              "title": "International Federation of Accountants"
+            },
+            {
+              "ns": 0,
+              "title": "International Financial Reporting Standards"
+            },
+            {
+              "ns": 0,
+              "title": "International Standards on Auditing"
+            },
+            {
+              "ns": 0,
+              "title": "Ledger"
+            },
+            {
+              "ns": 0,
+              "title": "Liability (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Luca Pacioli"
+            },
+            {
+              "ns": 0,
+              "title": "Management"
+            },
+            {
+              "ns": 0,
+              "title": "Management Accounting Principles"
+            },
+            {
+              "ns": 0,
+              "title": "Management Accounting Quarterly"
+            },
+            {
+              "ns": 0,
+              "title": "Management accounting principles"
+            },
+            {
+              "ns": 0,
+              "title": "Management discussion and analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Management information system"
+            },
+            {
+              "ns": 0,
+              "title": "Managerial risk accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Matching principle"
+            },
+            {
+              "ns": 0,
+              "title": "Materiality (auditing)"
+            },
+            {
+              "ns": 0,
+              "title": "Net income"
+            },
+            {
+              "ns": 0,
+              "title": "Off-balance-sheet"
+            },
+            {
+              "ns": 0,
+              "title": "Operating expense"
+            },
+            {
+              "ns": 0,
+              "title": "Operations research"
+            },
+            {
+              "ns": 0,
+              "title": "Performance management"
+            },
+            {
+              "ns": 0,
+              "title": "Positive accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Profit (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Profit model"
+            },
+            {
+              "ns": 0,
+              "title": "Resource consumption accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Revenue"
+            },
+            {
+              "ns": 0,
+              "title": "Revenue recognition"
+            },
+            {
+              "ns": 0,
+              "title": "Risk accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Risk management"
+            },
+            {
+              "ns": 0,
+              "title": "Robert S. Kaplan"
+            },
+            {
+              "ns": 0,
+              "title": "Sales forecasting"
+            },
+            {
+              "ns": 0,
+              "title": "Sarbanes–Oxley Act"
+            },
+            {
+              "ns": 0,
+              "title": "Social accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Standard cost accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Standard costing"
+            },
+            {
+              "ns": 0,
+              "title": "Statement of changes in equity"
+            },
+            {
+              "ns": 0,
+              "title": "Strategic management"
+            },
+            {
+              "ns": 0,
+              "title": "Strategic planning"
+            },
+            {
+              "ns": 0,
+              "title": "Tax accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Tax accounting in the United States"
+            },
+            {
+              "ns": 0,
+              "title": "Throughput accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Toyota Production System"
+            },
+            {
+              "ns": 0,
+              "title": "Traditional standard costing"
+            },
+            {
+              "ns": 0,
+              "title": "Transfer pricing"
+            },
+            {
+              "ns": 0,
+              "title": "Trial balance"
+            },
+            {
+              "ns": 0,
+              "title": "Two sets of books"
+            },
+            {
+              "ns": 0,
+              "title": "UVA method"
+            },
+            {
+              "ns": 0,
+              "title": "Unit of account"
+            },
+            {
+              "ns": 0,
+              "title": "Variance (accounting)"
+            },
+            {
+              "ns": 0,
+              "title": "Wayback Machine"
+            },
+            {
+              "ns": 0,
+              "title": "Whole-life cost"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-08T22:52:48Z",
+          "lastrevid": 1386080864,
+          "length": 29993
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=42272&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:23.194762+00:00"
+}

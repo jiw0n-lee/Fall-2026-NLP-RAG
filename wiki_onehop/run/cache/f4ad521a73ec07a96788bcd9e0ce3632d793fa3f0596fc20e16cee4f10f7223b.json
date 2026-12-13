@@ -1,0 +1,2021 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "23040|0|Social_liberalism",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 23040,
+          "ns": 0,
+          "title": "Political philosophy",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Italian idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Italian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques-Bénigne Bossuet"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Derrida"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Lacan"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Maritain"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Rancière"
+            },
+            {
+              "ns": 0,
+              "title": "Jain philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jamal al-Din al-Afghani"
+            },
+            {
+              "ns": 0,
+              "title": "James Burnham"
+            },
+            {
+              "ns": 0,
+              "title": "James Madison"
+            },
+            {
+              "ns": 0,
+              "title": "James VI and I"
+            },
+            {
+              "ns": 0,
+              "title": "Japanese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-François Lyotard"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Jacques Rousseau"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Luc Marion"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Luc Nancy"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Paul Sartre"
+            },
+            {
+              "ns": 0,
+              "title": "Jean Baudrillard"
+            },
+            {
+              "ns": 0,
+              "title": "Jean Bodin"
+            },
+            {
+              "ns": 0,
+              "title": "Jeremy Bentham"
+            },
+            {
+              "ns": 0,
+              "title": "Jewish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jiyuan Yu"
+            },
+            {
+              "ns": 0,
+              "title": "Johann Gottfried Herder"
+            },
+            {
+              "ns": 0,
+              "title": "Johann Gottlieb Fichte"
+            },
+            {
+              "ns": 0,
+              "title": "John Calvin"
+            },
+            {
+              "ns": 0,
+              "title": "John Dewey"
+            },
+            {
+              "ns": 0,
+              "title": "John Locke"
+            },
+            {
+              "ns": 0,
+              "title": "John Milton"
+            },
+            {
+              "ns": 0,
+              "title": "John Rawls"
+            },
+            {
+              "ns": 0,
+              "title": "John Ruskin"
+            },
+            {
+              "ns": 0,
+              "title": "John Stuart Mill"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph de Maistre"
+            },
+            {
+              "ns": 0,
+              "title": "Josiah Royce"
+            },
+            {
+              "ns": 0,
+              "title": "José Ortega y Gasset"
+            },
+            {
+              "ns": 0,
+              "title": "Juan Donoso Cortés"
+            },
+            {
+              "ns": 0,
+              "title": "Judeo-Islamic philosophies (800–1400)"
+            },
+            {
+              "ns": 0,
+              "title": "Judicial power"
+            },
+            {
+              "ns": 0,
+              "title": "Judith Butler"
+            },
+            {
+              "ns": 0,
+              "title": "Julia Kristeva"
+            },
+            {
+              "ns": 0,
+              "title": "Julius Evola"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisprudence"
+            },
+            {
+              "ns": 0,
+              "title": "Juristic persons"
+            },
+            {
+              "ns": 0,
+              "title": "Justice"
+            },
+            {
+              "ns": 0,
+              "title": "Justice as fairness"
+            },
+            {
+              "ns": 0,
+              "title": "Justification (epistemology)"
+            },
+            {
+              "ns": 0,
+              "title": "Justification for the state"
+            },
+            {
+              "ns": 0,
+              "title": "Jürgen Habermas"
+            },
+            {
+              "ns": 0,
+              "title": "Kalam"
+            },
+            {
+              "ns": 0,
+              "title": "Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Jaspers"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Kautsky"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Ludwig von Haller"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Marx"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Polanyi"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Popper"
+            },
+            {
+              "ns": 0,
+              "title": "Katerina Kolozova"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge"
+            },
+            {
+              "ns": 0,
+              "title": "Kokugaku"
+            },
+            {
+              "ns": 0,
+              "title": "Korean Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Korean philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Krausism"
+            },
+            {
+              "ns": 0,
+              "title": "Kyoto School"
+            },
+            {
+              "ns": 0,
+              "title": "Lactantius"
+            },
+            {
+              "ns": 0,
+              "title": "Laozi"
+            },
+            {
+              "ns": 0,
+              "title": "Law"
+            },
+            {
+              "ns": 0,
+              "title": "Leap of faith"
+            },
+            {
+              "ns": 0,
+              "title": "Lebensphilosophie"
+            },
+            {
+              "ns": 0,
+              "title": "Left-wing politics"
+            },
+            {
+              "ns": 0,
+              "title": "Left–right political spectrum"
+            },
+            {
+              "ns": 0,
+              "title": "Legal positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Legal systems"
+            },
+            {
+              "ns": 0,
+              "title": "Legalism (Chinese philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Legislative power"
+            },
+            {
+              "ns": 0,
+              "title": "Legitimacy (political)"
+            },
+            {
+              "ns": 0,
+              "title": "Leo Strauss"
+            },
+            {
+              "ns": 0,
+              "title": "Leonardo Bruni"
+            },
+            {
+              "ns": 0,
+              "title": "Leszek Kołakowski"
+            },
+            {
+              "ns": 0,
+              "title": "Leviathan (Hobbes book)"
+            },
+            {
+              "ns": 0,
+              "title": "Liberal conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Liberalism"
+            },
+            {
+              "ns": 0,
+              "title": "Libertarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Libertarianism (metaphysics)"
+            },
+            {
+              "ns": 0,
+              "title": "Liberty"
+            },
+            {
+              "ns": 0,
+              "title": "License"
+            },
+            {
+              "ns": 0,
+              "title": "Linguistic determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Linguistic turn"
+            },
+            {
+              "ns": 0,
+              "title": "List of Slovene philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "List of political ideologies"
+            },
+            {
+              "ns": 0,
+              "title": "List of political philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "Living standards"
+            },
+            {
+              "ns": 0,
+              "title": "Ljubljana school of psychoanalysis"
+            },
+            {
+              "ns": 0,
+              "title": "Localism (politics)"
+            },
+            {
+              "ns": 0,
+              "title": "Logic"
+            },
+            {
+              "ns": 0,
+              "title": "Logical positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Lord–bondsman dialectic"
+            },
+            {
+              "ns": 0,
+              "title": "Louis Althusser"
+            },
+            {
+              "ns": 0,
+              "title": "Louis de Bonald"
+            },
+            {
+              "ns": 0,
+              "title": "Loyalty"
+            },
+            {
+              "ns": 0,
+              "title": "Luce Irigaray"
+            },
+            {
+              "ns": 0,
+              "title": "Lucien Goldmann"
+            },
+            {
+              "ns": 0,
+              "title": "Ludwig Feuerbach"
+            },
+            {
+              "ns": 0,
+              "title": "Ludwig Wittgenstein"
+            },
+            {
+              "ns": 0,
+              "title": "Ludwig von Mises"
+            },
+            {
+              "ns": 0,
+              "title": "Madhyamaka"
+            },
+            {
+              "ns": 0,
+              "title": "Mahatma Gandhi"
+            },
+            {
+              "ns": 0,
+              "title": "Maimonides"
+            },
+            {
+              "ns": 0,
+              "title": "Manuel DeLanda"
+            },
+            {
+              "ns": 0,
+              "title": "Mao Zedong"
+            },
+            {
+              "ns": 0,
+              "title": "Marginalized groups"
+            },
+            {
+              "ns": 0,
+              "title": "Mark Fisher"
+            },
+            {
+              "ns": 0,
+              "title": "Marquis de Condorcet"
+            },
+            {
+              "ns": 0,
+              "title": "Marquis de Sade"
+            },
+            {
+              "ns": 0,
+              "title": "Marsilius of Padua"
+            },
+            {
+              "ns": 0,
+              "title": "Martha Nussbaum"
+            },
+            {
+              "ns": 0,
+              "title": "Martin Buber"
+            },
+            {
+              "ns": 0,
+              "title": "Martin Heidegger"
+            },
+            {
+              "ns": 0,
+              "title": "Martin Luther"
+            },
+            {
+              "ns": 0,
+              "title": "Marx's theory of alienation"
+            },
+            {
+              "ns": 0,
+              "title": "Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Marxist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Marxist theory"
+            },
+            {
+              "ns": 0,
+              "title": "Mary Wollstonecraft"
+            },
+            {
+              "ns": 0,
+              "title": "Mass media"
+            },
+            {
+              "ns": 0,
+              "title": "Master–slave morality"
+            },
+            {
+              "ns": 0,
+              "title": "Materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Matthew Arnold"
+            },
+            {
+              "ns": 0,
+              "title": "Maurice Blanchot"
+            },
+            {
+              "ns": 0,
+              "title": "Maurice Merleau-Ponty"
+            },
+            {
+              "ns": 0,
+              "title": "Max Horkheimer"
+            },
+            {
+              "ns": 0,
+              "title": "Max Stirner"
+            },
+            {
+              "ns": 0,
+              "title": "Max Weber"
+            },
+            {
+              "ns": 0,
+              "title": "Mazdakism"
+            },
+            {
+              "ns": 0,
+              "title": "Meaning of life"
+            },
+            {
+              "ns": 0,
+              "title": "Means of communication"
+            },
+            {
+              "ns": 0,
+              "title": "Means of production"
+            },
+            {
+              "ns": 0,
+              "title": "Media studies"
+            },
+            {
+              "ns": 0,
+              "title": "Medical"
+            },
+            {
+              "ns": 0,
+              "title": "Medieval period"
+            },
+            {
+              "ns": 0,
+              "title": "Medieval philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Megarian school"
+            },
+            {
+              "ns": 0,
+              "title": "Mencius"
+            },
+            {
+              "ns": 0,
+              "title": "Meritocracies"
+            },
+            {
+              "ns": 0,
+              "title": "Meritocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Meritocratic"
+            },
+            {
+              "ns": 0,
+              "title": "Meta-ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphilosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysical naturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysics"
+            },
+            {
+              "ns": 0,
+              "title": "Methodological individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Oakeshott"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Walzer"
+            },
+            {
+              "ns": 0,
+              "title": "Michel Foucault"
+            },
+            {
+              "ns": 0,
+              "title": "Michel Henry"
+            },
+            {
+              "ns": 0,
+              "title": "Michel Serres"
+            },
+            {
+              "ns": 0,
+              "title": "Michel de Montaigne"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Eastern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Mikhail Bakunin"
+            },
+            {
+              "ns": 0,
+              "title": "Militarist"
+            },
+            {
+              "ns": 0,
+              "title": "Mind–body dualism"
+            },
+            {
+              "ns": 0,
+              "title": "Mithraism"
+            },
+            {
+              "ns": 0,
+              "title": "Modern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Modernism"
+            },
+            {
+              "ns": 0,
+              "title": "Modernity"
+            },
+            {
+              "ns": 0,
+              "title": "Mohism"
+            },
+            {
+              "ns": 0,
+              "title": "Monarch"
+            },
+            {
+              "ns": 0,
+              "title": "Monarchia"
+            },
+            {
+              "ns": 0,
+              "title": "Monarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Monarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Monism"
+            },
+            {
+              "ns": 0,
+              "title": "Monoculturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Monopoly"
+            },
+            {
+              "ns": 0,
+              "title": "Monopoly on violence"
+            },
+            {
+              "ns": 0,
+              "title": "Montesquieu"
+            },
+            {
+              "ns": 0,
+              "title": "Moral absolutism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral education"
+            },
+            {
+              "ns": 0,
+              "title": "Moral nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral particularism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral realism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral universalism"
+            },
+            {
+              "ns": 0,
+              "title": "Morality"
+            },
+            {
+              "ns": 0,
+              "title": "Mores"
+            },
+            {
+              "ns": 0,
+              "title": "Mozi"
+            },
+            {
+              "ns": 0,
+              "title": "Muhammad"
+            },
+            {
+              "ns": 0,
+              "title": "Muhammad Iqbal"
+            },
+            {
+              "ns": 0,
+              "title": "Multiculturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Muqaddimah"
+            },
+            {
+              "ns": 0,
+              "title": "Murray Rothbard"
+            },
+            {
+              "ns": 0,
+              "title": "Mīmāṃsā"
+            },
+            {
+              "ns": 0,
+              "title": "Nation"
+            },
+            {
+              "ns": 0,
+              "title": "Nation-states"
+            },
+            {
+              "ns": 0,
+              "title": "National character"
+            },
+            {
+              "ns": 0,
+              "title": "National identity"
+            },
+            {
+              "ns": 0,
+              "title": "Nationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Natural environment"
+            },
+            {
+              "ns": 0,
+              "title": "Natural law"
+            },
+            {
+              "ns": 0,
+              "title": "Natural law theory"
+            },
+            {
+              "ns": 0,
+              "title": "Natural resources"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalized epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Navya-Nyāya"
+            },
+            {
+              "ns": 0,
+              "title": "Nazi Germany"
+            },
+            {
+              "ns": 0,
+              "title": "Nazism"
+            },
+            {
+              "ns": 0,
+              "title": "Negative and positive rights"
+            },
+            {
+              "ns": 0,
+              "title": "Negative liberty"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Confucian"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoliberalism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoplatonism"
+            },
+            {
+              "ns": 0,
+              "title": "Neopythagoreanism"
+            },
+            {
+              "ns": 0,
+              "title": "New Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "New historicism"
+            },
+            {
+              "ns": 0,
+              "title": "Newtonianism"
+            },
+            {
+              "ns": 0,
+              "title": "Niccolò Machiavelli"
+            },
+            {
+              "ns": 0,
+              "title": "Nick Land"
+            },
+            {
+              "ns": 0,
+              "title": "Night-watchman state"
+            },
+            {
+              "ns": 0,
+              "title": "Nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Niklas Luhmann"
+            },
+            {
+              "ns": 0,
+              "title": "Nimbarka Sampradaya"
+            },
+            {
+              "ns": 0,
+              "title": "Nizam al-Mulk"
+            },
+            {
+              "ns": 0,
+              "title": "Noam Chomsky"
+            },
+            {
+              "ns": 0,
+              "title": "Nobility"
+            },
+            {
+              "ns": 0,
+              "title": "Noble lie"
+            },
+            {
+              "ns": 0,
+              "title": "Noblesse oblige"
+            },
+            {
+              "ns": 0,
+              "title": "Nominalism"
+            },
+            {
+              "ns": 0,
+              "title": "Non-aggression principle"
+            },
+            {
+              "ns": 0,
+              "title": "Non-philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Non-representational theory"
+            },
+            {
+              "ns": 0,
+              "title": "Normative"
+            },
+            {
+              "ns": 0,
+              "title": "Normative ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Normativity"
+            },
+            {
+              "ns": 0,
+              "title": "Nostalgia"
+            },
+            {
+              "ns": 0,
+              "title": "Nyaya"
+            },
+            {
+              "ns": 0,
+              "title": "Obedience (human behavior)"
+            },
+            {
+              "ns": 0,
+              "title": "Objective idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivity (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Observation"
+            },
+            {
+              "ns": 0,
+              "title": "Occamism"
+            },
+            {
+              "ns": 0,
+              "title": "Ochlocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Oedipus complex"
+            },
+            {
+              "ns": 0,
+              "title": "Oligarchies"
+            },
+            {
+              "ns": 0,
+              "title": "Oligarchy"
+            },
+            {
+              "ns": 0,
+              "title": "On Liberty"
+            },
+            {
+              "ns": 0,
+              "title": "One-Dimensional Man"
+            },
+            {
+              "ns": 0,
+              "title": "Ontology"
+            },
+            {
+              "ns": 0,
+              "title": "Ontopoetics"
+            },
+            {
+              "ns": 0,
+              "title": "Open society"
+            },
+            {
+              "ns": 0,
+              "title": "Oration on the Dignity of Man"
+            },
+            {
+              "ns": 0,
+              "title": "Ordered liberty"
+            },
+            {
+              "ns": 0,
+              "title": "Ordinary language philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Organization"
+            },
+            {
+              "ns": 0,
+              "title": "Original position"
+            },
+            {
+              "ns": 0,
+              "title": "Oswald Spengler"
+            },
+            {
+              "ns": 0,
+              "title": "Other (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Othmar Spann"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Overton window"
+            },
+            {
+              "ns": 0,
+              "title": "Ownership"
+            },
+            {
+              "ns": 0,
+              "title": "Pakistani philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Paternalistic conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Patriarcha"
+            },
+            {
+              "ns": 0,
+              "title": "Patriarchal"
+            },
+            {
+              "ns": 0,
+              "title": "Patriotism"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Ricœur"
+            },
+            {
+              "ns": 0,
+              "title": "Paul de Man"
+            },
+            {
+              "ns": 0,
+              "title": "Peace"
+            },
+            {
+              "ns": 0,
+              "title": "Peasantry"
+            },
+            {
+              "ns": 0,
+              "title": "People"
+            },
+            {
+              "ns": 0,
+              "title": "Perfectionism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Peripatetic school"
+            },
+            {
+              "ns": 0,
+              "title": "Permission (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Personal growth"
+            },
+            {
+              "ns": 0,
+              "title": "Personalism"
+            },
+            {
+              "ns": 0,
+              "title": "Personhood"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Kropotkin"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Sloterdijk"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Wessel Zapffe"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenology (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "PhilPapers"
+            },
+            {
+              "ns": 0,
+              "title": "Philipp Mainländer"
+            },
+            {
+              "ns": 0,
+              "title": "Philippe Lacoue-Labarthe"
+            },
+            {
+              "ns": 0,
+              "title": "Philosopher king"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical pessimism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical realism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Canada"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Malta"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Taiwan"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Friedrich Nietzsche"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Søren Kierkegaard"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of culture"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of education"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of history"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of information"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of language"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of law"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of life"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of mathematics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of mind"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of science"
+            },
+            {
+              "ns": 0,
+              "title": "Physicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Pierre-Joseph Proudhon"
+            },
+            {
+              "ns": 0,
+              "title": "Pierre Bourdieu"
+            },
+            {
+              "ns": 0,
+              "title": "Pierre Guillaume Frédéric le Play"
+            },
+            {
+              "ns": 0,
+              "title": "Pierre Klossowski"
+            },
+            {
+              "ns": 0,
+              "title": "Plato"
+            },
+            {
+              "ns": 0,
+              "title": "Plato's political philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Platonic Academy"
+            },
+            {
+              "ns": 0,
+              "title": "Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Pleasure"
+            },
+            {
+              "ns": 0,
+              "title": "Pluralism (political philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Plutocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Political Theory (journal)"
+            },
+            {
+              "ns": 0,
+              "title": "Political equality"
+            },
+            {
+              "ns": 0,
+              "title": "Political ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Political ideologies"
+            },
+            {
+              "ns": 0,
+              "title": "Political institutions"
+            },
+            {
+              "ns": 0,
+              "title": "Political journalism"
+            },
+            {
+              "ns": 0,
+              "title": "Political legitimacy"
+            },
+            {
+              "ns": 0,
+              "title": "Political methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Political obligation"
+            },
+            {
+              "ns": 0,
+              "title": "Political participation"
+            },
+            {
+              "ns": 0,
+              "title": "Political philosophy of Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Political repression"
+            },
+            {
+              "ns": 0,
+              "title": "Political science"
+            },
+            {
+              "ns": 0,
+              "title": "Political spectrum"
+            },
+            {
+              "ns": 0,
+              "title": "Political stability"
+            },
+            {
+              "ns": 0,
+              "title": "Political theology"
+            },
+            {
+              "ns": 0,
+              "title": "Political violence"
+            },
+            {
+              "ns": 0,
+              "title": "Politics"
+            },
+            {
+              "ns": 0,
+              "title": "Politics (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Polybius"
+            },
+            {
+              "ns": 0,
+              "title": "Polylogism"
+            },
+            {
+              "ns": 0,
+              "title": "Pope Gelasius I"
+            },
+            {
+              "ns": 0,
+              "title": "Populism"
+            },
+            {
+              "ns": 0,
+              "title": "Positive liberty"
+            },
+            {
+              "ns": 0,
+              "title": "Positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Post-capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Post-structuralism"
+            },
+            {
+              "ns": 0,
+              "title": "Postanalytic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Postcolonialism"
+            },
+            {
+              "ns": 0,
+              "title": "Postcritique"
+            },
+            {
+              "ns": 0,
+              "title": "Posthumanism"
+            },
+            {
+              "ns": 0,
+              "title": "Postmodern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Postmodernism"
+            },
+            {
+              "ns": 0,
+              "title": "Power-knowledge"
+            },
+            {
+              "ns": 0,
+              "title": "Power (political science)"
+            },
+            {
+              "ns": 0,
+              "title": "Power (social and political)"
+            },
+            {
+              "ns": 0,
+              "title": "Practical philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Pragmatism"
+            },
+            {
+              "ns": 0,
+              "title": "Pre-Socratic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Private property"
+            },
+            {
+              "ns": 0,
+              "title": "Private sphere"
+            },
+            {
+              "ns": 0,
+              "title": "Process philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Profit maximization"
+            },
+            {
+              "ns": 0,
+              "title": "Progress"
+            },
+            {
+              "ns": 0,
+              "title": "Progressivism"
+            },
+            {
+              "ns": 0,
+              "title": "Propaganda"
+            },
+            {
+              "ns": 0,
+              "title": "Property"
+            },
+            {
+              "ns": 0,
+              "title": "Property is theft"
+            },
+            {
+              "ns": 0,
+              "title": "Psychoanalysis"
+            },
+            {
+              "ns": 0,
+              "title": "Psychoanalytic theory"
+            },
+            {
+              "ns": 0,
+              "title": "Psychological egoism"
+            },
+            {
+              "ns": 0,
+              "title": "Public morality"
+            },
+            {
+              "ns": 0,
+              "title": "Public property"
+            },
+            {
+              "ns": 0,
+              "title": "Public sphere"
+            },
+            {
+              "ns": 0,
+              "title": "Pudgalavada"
+            },
+            {
+              "ns": 0,
+              "title": "Punishment"
+            },
+            {
+              "ns": 0,
+              "title": "Pyrrhonism"
+            },
+            {
+              "ns": 0,
+              "title": "Pythagoreanism"
+            },
+            {
+              "ns": 0,
+              "title": "Qualitative research"
+            },
+            {
+              "ns": 0,
+              "title": "Quality of life"
+            },
+            {
+              "ns": 0,
+              "title": "Quantitative research"
+            },
+            {
+              "ns": 0,
+              "title": "Quentin Meillassoux"
+            },
+            {
+              "ns": 0,
+              "title": "Quietism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Race (human categorization)"
+            },
+            {
+              "ns": 0,
+              "title": "Ralph Waldo Emerson"
+            },
+            {
+              "ns": 0,
+              "title": "Rational-legal authority"
+            },
+            {
+              "ns": 0,
+              "title": "Rationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Rationality"
+            },
+            {
+              "ns": 0,
+              "title": "Ray Brassier"
+            },
+            {
+              "ns": 0,
+              "title": "Raymond Aron"
+            },
+            {
+              "ns": 0,
+              "title": "Reactionary"
+            },
+            {
+              "ns": 0,
+              "title": "Realism (international relations)"
+            },
+            {
+              "ns": 0,
+              "title": "Reality"
+            },
+            {
+              "ns": 0,
+              "title": "Reason"
+            },
+            {
+              "ns": 0,
+              "title": "Reductionism"
+            },
+            {
+              "ns": 0,
+              "title": "Reflections on the Revolution in France"
+            },
+            {
+              "ns": 0,
+              "title": "Reflective equilibrium"
+            },
+            {
+              "ns": 0,
+              "title": "Reformed epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Regime"
+            },
+            {
+              "ns": 0,
+              "title": "Reification (Marxism)"
+            },
+            {
+              "ns": 0,
+              "title": "Reinhold Niebuhr"
+            },
+            {
+              "ns": 0,
+              "title": "Relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Religion in politics"
+            },
+            {
+              "ns": 0,
+              "title": "Religious nationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Ren (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Renaissance humanism"
+            },
+            {
+              "ns": 0,
+              "title": "René Guénon"
+            },
+            {
+              "ns": 0,
+              "title": "Representative democracies"
+            },
+            {
+              "ns": 0,
+              "title": "Representative democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Republic (Plato)"
+            },
+            {
+              "ns": 0,
+              "title": "Republicanism"
+            },
+            {
+              "ns": 0,
+              "title": "Ressentiment"
+            },
+            {
+              "ns": 0,
+              "title": "Retributive justice"
+            },
+            {
+              "ns": 0,
+              "title": "Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Rig Veda"
+            },
+            {
+              "ns": 0,
+              "title": "Right"
+            },
+            {
+              "ns": 0,
+              "title": "Right-wing politics"
+            },
+            {
+              "ns": 0,
+              "title": "Rights"
+            },
+            {
+              "ns": 0,
+              "title": "Rights of Man"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Filmer"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Michels"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Nozick"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Owen"
+            },
+            {
+              "ns": 0,
+              "title": "Roger Scruton"
+            },
+            {
+              "ns": 0,
+              "title": "Roland Barthes"
+            },
+            {
+              "ns": 0,
+              "title": "Roman Dmowski"
+            },
+            {
+              "ns": 0,
+              "title": "Roman Ingarden"
+            },
+            {
+              "ns": 0,
+              "title": "Roman philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Romanian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Romanticism"
+            },
+            {
+              "ns": 0,
+              "title": "Ronald Dworkin"
+            },
+            {
+              "ns": 0,
+              "title": "Rosa Luxemburg"
+            },
+            {
+              "ns": 0,
+              "title": "Ruhollah Khomeini"
+            },
+            {
+              "ns": 0,
+              "title": "Rule of law"
+            },
+            {
+              "ns": 0,
+              "title": "Ruling class"
+            },
+            {
+              "ns": 0,
+              "title": "Russell Kirk"
+            },
+            {
+              "ns": 0,
+              "title": "Russian cosmism"
+            },
+            {
+              "ns": 0,
+              "title": "Russian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "SSRN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Said Nursi"
+            },
+            {
+              "ns": 0,
+              "title": "Salary"
+            },
+            {
+              "ns": 0,
+              "title": "Samkhya"
+            },
+            {
+              "ns": 0,
+              "title": "Samuel P. Huntington"
+            },
+            {
+              "ns": 0,
+              "title": "Samuel von Pufendorf"
+            },
+            {
+              "ns": 0,
+              "title": "Sangha"
+            },
+            {
+              "ns": 0,
+              "title": "Sarah Kofman"
+            },
+            {
+              "ns": 0,
+              "title": "Sarvastivada"
+            },
+            {
+              "ns": 0,
+              "title": "Sarvepalli Radhakrishnan"
+            },
+            {
+              "ns": 0,
+              "title": "Satyagraha"
+            },
+            {
+              "ns": 0,
+              "title": "Sautrāntika"
+            },
+            {
+              "ns": 0,
+              "title": "Sayyid Qutb"
+            },
+            {
+              "ns": 0,
+              "title": "Scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "School of Names"
+            },
+            {
+              "ns": 0,
+              "title": "School of Naturalists"
+            },
+            {
+              "ns": 0,
+              "title": "School of the Sextii"
+            },
+            {
+              "ns": 0,
+              "title": "Scientific realism"
+            },
+            {
+              "ns": 0,
+              "title": "Scientific skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Scientism"
+            },
+            {
+              "ns": 0,
+              "title": "Scotism"
+            },
+            {
+              "ns": 0,
+              "title": "Scottish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Second Sophistic"
+            },
+            {
+              "ns": 0,
+              "title": "Secular state"
+            },
+            {
+              "ns": 0,
+              "title": "Secularism"
+            },
+            {
+              "ns": 0,
+              "title": "Self-deception"
+            },
+            {
+              "ns": 0,
+              "title": "Self-interest"
+            },
+            {
+              "ns": 0,
+              "title": "Semantics"
+            },
+            {
+              "ns": 0,
+              "title": "Semiotics"
+            },
+            {
+              "ns": 0,
+              "title": "Separation of powers"
+            },
+            {
+              "ns": 0,
+              "title": "Separation of religion and state"
+            },
+            {
+              "ns": 0,
+              "title": "Separatism"
+            },
+            {
+              "ns": 0,
+              "title": "Sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Shang Yang"
+            },
+            {
+              "ns": 0,
+              "title": "Sharia"
+            },
+            {
+              "ns": 0,
+              "title": "Shuddhadvaita"
+            },
+            {
+              "ns": 0,
+              "title": "Simone Weil"
+            },
+            {
+              "ns": 0,
+              "title": "Simone de Beauvoir"
+            },
+            {
+              "ns": 0,
+              "title": "Sittlichkeit"
+            },
+            {
+              "ns": 0,
+              "title": "Siyasatnama"
+            },
+            {
+              "ns": 0,
+              "title": "Skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Slavoj Žižek"
+            },
+            {
+              "ns": 0,
+              "title": "Social alienation"
+            },
+            {
+              "ns": 0,
+              "title": "Social change"
+            },
+            {
+              "ns": 0,
+              "title": "Social class"
+            },
+            {
+              "ns": 0,
+              "title": "Social conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Social constructionism"
+            },
+            {
+              "ns": 0,
+              "title": "Social contract"
+            },
+            {
+              "ns": 0,
+              "title": "Social contract theory"
+            },
+            {
+              "ns": 0,
+              "title": "Social criticism"
+            },
+            {
+              "ns": 0,
+              "title": "Social democracies"
+            },
+            {
+              "ns": 0,
+              "title": "Social democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Social equality"
+            },
+            {
+              "ns": 0,
+              "title": "Social fragmentation"
+            },
+            {
+              "ns": 0,
+              "title": "Social identity"
+            },
+            {
+              "ns": 0,
+              "title": "Social inequality"
+            },
+            {
+              "ns": 0,
+              "title": "Social justice"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=23040&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=23040%7C0%7CItalian_idealism&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:34.242691+00:00"
+}

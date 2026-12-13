@@ -1,0 +1,158 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 21351321,
+          "ns": 0,
+          "title": "Criminal law",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Thin skull rule"
+            },
+            {
+              "ns": 0,
+              "title": "Tort"
+            },
+            {
+              "ns": 0,
+              "title": "Torture"
+            },
+            {
+              "ns": 0,
+              "title": "Transferred intent"
+            },
+            {
+              "ns": 0,
+              "title": "Transport law"
+            },
+            {
+              "ns": 0,
+              "title": "Treason"
+            },
+            {
+              "ns": 0,
+              "title": "Treaty"
+            },
+            {
+              "ns": 0,
+              "title": "Trespass"
+            },
+            {
+              "ns": 0,
+              "title": "Trial"
+            },
+            {
+              "ns": 0,
+              "title": "Trial advocacy"
+            },
+            {
+              "ns": 0,
+              "title": "Tribunal"
+            },
+            {
+              "ns": 0,
+              "title": "Trier of fact"
+            },
+            {
+              "ns": 0,
+              "title": "Trust (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Twelve Tables"
+            },
+            {
+              "ns": 0,
+              "title": "Ultra vires"
+            },
+            {
+              "ns": 0,
+              "title": "Unenforced law"
+            },
+            {
+              "ns": 0,
+              "title": "United States and the International Criminal Court"
+            },
+            {
+              "ns": 0,
+              "title": "Universal jurisdiction"
+            },
+            {
+              "ns": 0,
+              "title": "Ur"
+            },
+            {
+              "ns": 0,
+              "title": "Ur-Nammu"
+            },
+            {
+              "ns": 0,
+              "title": "Urukagina"
+            },
+            {
+              "ns": 0,
+              "title": "Uttering"
+            },
+            {
+              "ns": 0,
+              "title": "Vandalism"
+            },
+            {
+              "ns": 0,
+              "title": "Verdict"
+            },
+            {
+              "ns": 0,
+              "title": "Vicarious liability (criminal)"
+            },
+            {
+              "ns": 0,
+              "title": "Voyeurism"
+            },
+            {
+              "ns": 0,
+              "title": "War crime"
+            },
+            {
+              "ns": 0,
+              "title": "Well-being"
+            },
+            {
+              "ns": 0,
+              "title": "Wildlife smuggling"
+            },
+            {
+              "ns": 0,
+              "title": "Will and testament"
+            },
+            {
+              "ns": 0,
+              "title": "William the Conqueror"
+            },
+            {
+              "ns": 0,
+              "title": "Women in law"
+            },
+            {
+              "ns": 0,
+              "title": "Xeer"
+            },
+            {
+              "ns": 0,
+              "title": "Yassa"
+            },
+            {
+              "ns": 0,
+              "title": "Zoophilia"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=21351321&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=21351321%7C0%7CThin_skull_rule&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:58:59.215469+00:00"
+}

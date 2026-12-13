@@ -1,0 +1,2021 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "261873|0|Political_philosophy",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 261873,
+          "ns": 0,
+          "title": "Virtue ethics",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Hans Hahn (mathematician)"
+            },
+            {
+              "ns": 0,
+              "title": "Hans Reichenbach"
+            },
+            {
+              "ns": 0,
+              "title": "Hans Urs von Balthasar"
+            },
+            {
+              "ns": 0,
+              "title": "Happiness"
+            },
+            {
+              "ns": 0,
+              "title": "Hard determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Hard incompatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Harry Frankfurt"
+            },
+            {
+              "ns": 0,
+              "title": "Hartry Field"
+            },
+            {
+              "ns": 0,
+              "title": "Hecato of Rhodes"
+            },
+            {
+              "ns": 0,
+              "title": "Hedda Hassel Mørch"
+            },
+            {
+              "ns": 0,
+              "title": "Hegelianism"
+            },
+            {
+              "ns": 0,
+              "title": "Hellenistic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Helvidius Priscus"
+            },
+            {
+              "ns": 0,
+              "title": "Henri de Lubac"
+            },
+            {
+              "ns": 0,
+              "title": "Henry Sidgwick"
+            },
+            {
+              "ns": 0,
+              "title": "Herbert Feigl"
+            },
+            {
+              "ns": 0,
+              "title": "Herillus"
+            },
+            {
+              "ns": 0,
+              "title": "Hermeneutical"
+            },
+            {
+              "ns": 0,
+              "title": "Hermeneutics"
+            },
+            {
+              "ns": 0,
+              "title": "Heroic virtue"
+            },
+            {
+              "ns": 0,
+              "title": "Hexis"
+            },
+            {
+              "ns": 0,
+              "title": "Hierocles (Stoic)"
+            },
+            {
+              "ns": 0,
+              "title": "Hilaire Belloc"
+            },
+            {
+              "ns": 0,
+              "title": "Hilary Putnam"
+            },
+            {
+              "ns": 0,
+              "title": "Hilary of Poitiers"
+            },
+            {
+              "ns": 0,
+              "title": "Hildegard of Bingen"
+            },
+            {
+              "ns": 0,
+              "title": "Hindu philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Historicism"
+            },
+            {
+              "ns": 0,
+              "title": "History"
+            },
+            {
+              "ns": 0,
+              "title": "History of Animals"
+            },
+            {
+              "ns": 0,
+              "title": "History of ethics"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Finland"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Poland"
+            },
+            {
+              "ns": 0,
+              "title": "Holism"
+            },
+            {
+              "ns": 0,
+              "title": "Homer"
+            },
+            {
+              "ns": 0,
+              "title": "Honesty"
+            },
+            {
+              "ns": 0,
+              "title": "Honour"
+            },
+            {
+              "ns": 0,
+              "title": "Hope (virtue)"
+            },
+            {
+              "ns": 0,
+              "title": "Horror vacui (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Hospitality"
+            },
+            {
+              "ns": 0,
+              "title": "Hrī (Buddhism)"
+            },
+            {
+              "ns": 0,
+              "title": "Huayan"
+            },
+            {
+              "ns": 0,
+              "title": "Hugh Mellor"
+            },
+            {
+              "ns": 0,
+              "title": "Hugh of Saint Victor"
+            },
+            {
+              "ns": 0,
+              "title": "Hugo Kołłątaj"
+            },
+            {
+              "ns": 0,
+              "title": "Human rights"
+            },
+            {
+              "ns": 0,
+              "title": "Humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Humanitas"
+            },
+            {
+              "ns": 0,
+              "title": "Humanity (virtue)"
+            },
+            {
+              "ns": 0,
+              "title": "Humility"
+            },
+            {
+              "ns": 0,
+              "title": "Huw Price"
+            },
+            {
+              "ns": 0,
+              "title": "Hylomorphism"
+            },
+            {
+              "ns": 0,
+              "title": "Hypokeimenon"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Ian Hacking"
+            },
+            {
+              "ns": 0,
+              "title": "Ideal (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Ideal observer theory"
+            },
+            {
+              "ns": 0,
+              "title": "Idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Ideology"
+            },
+            {
+              "ns": 0,
+              "title": "Ignacy Krasicki"
+            },
+            {
+              "ns": 0,
+              "title": "Illuminationism"
+            },
+            {
+              "ns": 0,
+              "title": "Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Immorality"
+            },
+            {
+              "ns": 0,
+              "title": "Impartiality"
+            },
+            {
+              "ns": 0,
+              "title": "Importance"
+            },
+            {
+              "ns": 0,
+              "title": "Imre Lakatos"
+            },
+            {
+              "ns": 0,
+              "title": "Incompatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Incontinence (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Indian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Indigenous American philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Indonesian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Innocence"
+            },
+            {
+              "ns": 0,
+              "title": "Insects in ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Insight"
+            },
+            {
+              "ns": 0,
+              "title": "Institutional theory of art"
+            },
+            {
+              "ns": 0,
+              "title": "Instrumental and intrinsic value"
+            },
+            {
+              "ns": 0,
+              "title": "Integrity"
+            },
+            {
+              "ns": 0,
+              "title": "Internalism and externalism"
+            },
+            {
+              "ns": 0,
+              "title": "International development"
+            },
+            {
+              "ns": 0,
+              "title": "Internet Encyclopedia of Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Intrinsic"
+            },
+            {
+              "ns": 0,
+              "title": "Intrinsic value (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Ionian School (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Iranian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Irenaeus"
+            },
+            {
+              "ns": 0,
+              "title": "Iris Murdoch"
+            },
+            {
+              "ns": 0,
+              "title": "Irish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Irrelevant conclusion"
+            },
+            {
+              "ns": 0,
+              "title": "Isaiah Berlin"
+            },
+            {
+              "ns": 0,
+              "title": "Isidore of Seville"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic Golden Age"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Italian idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Italian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ivan Illich"
+            },
+            {
+              "ns": 0,
+              "title": "J. J. C. Smart"
+            },
+            {
+              "ns": 0,
+              "title": "J. L. Austin"
+            },
+            {
+              "ns": 0,
+              "title": "J. L. Mackie"
+            },
+            {
+              "ns": 0,
+              "title": "J. O. Urmson"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Jaakko Hintikka"
+            },
+            {
+              "ns": 0,
+              "title": "Jacopo Zabarella"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques-Bénigne Bossuet"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Maritain"
+            },
+            {
+              "ns": 0,
+              "title": "Jaegwon Kim"
+            },
+            {
+              "ns": 0,
+              "title": "Jain philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "James F. Conant"
+            },
+            {
+              "ns": 0,
+              "title": "James Page (Australian educationist)"
+            },
+            {
+              "ns": 0,
+              "title": "Jan Łukasiewicz"
+            },
+            {
+              "ns": 0,
+              "title": "Japanese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Luc Marion"
+            },
+            {
+              "ns": 0,
+              "title": "Jean Buridan"
+            },
+            {
+              "ns": 0,
+              "title": "Jeremy Bentham"
+            },
+            {
+              "ns": 0,
+              "title": "Jeremy Waldron"
+            },
+            {
+              "ns": 0,
+              "title": "Jerome"
+            },
+            {
+              "ns": 0,
+              "title": "Jerry Fodor"
+            },
+            {
+              "ns": 0,
+              "title": "Jewish ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Jewish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jing (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Jiyuan Yu"
+            },
+            {
+              "ns": 0,
+              "title": "John Cassian"
+            },
+            {
+              "ns": 0,
+              "title": "John Chrysostom"
+            },
+            {
+              "ns": 0,
+              "title": "John Climacus"
+            },
+            {
+              "ns": 0,
+              "title": "John Courtney Murray"
+            },
+            {
+              "ns": 0,
+              "title": "John Dewey"
+            },
+            {
+              "ns": 0,
+              "title": "John Dupré"
+            },
+            {
+              "ns": 0,
+              "title": "John Finnis"
+            },
+            {
+              "ns": 0,
+              "title": "John Haldane (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "John Henry Newman"
+            },
+            {
+              "ns": 0,
+              "title": "John Lucas (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "John McDowell"
+            },
+            {
+              "ns": 0,
+              "title": "John Perry (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "John Rawls"
+            },
+            {
+              "ns": 0,
+              "title": "John Scotus Eriugena"
+            },
+            {
+              "ns": 0,
+              "title": "John Searle"
+            },
+            {
+              "ns": 0,
+              "title": "John Stuart Mill"
+            },
+            {
+              "ns": 0,
+              "title": "John Wisdom"
+            },
+            {
+              "ns": 0,
+              "title": "John of Damascus"
+            },
+            {
+              "ns": 0,
+              "title": "Josef Pieper"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph Butler"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph de Maistre"
+            },
+            {
+              "ns": 0,
+              "title": "Journal of Value Inquiry"
+            },
+            {
+              "ns": 0,
+              "title": "Joxe Azurmendi"
+            },
+            {
+              "ns": 0,
+              "title": "Juan Caramuel y Lobkowitz"
+            },
+            {
+              "ns": 0,
+              "title": "Juan Donoso Cortés"
+            },
+            {
+              "ns": 0,
+              "title": "Juan de Mariana"
+            },
+            {
+              "ns": 0,
+              "title": "Judeo-Islamic philosophies (800–1400)"
+            },
+            {
+              "ns": 0,
+              "title": "Judgement"
+            },
+            {
+              "ns": 0,
+              "title": "Judith Jarvis Thomson"
+            },
+            {
+              "ns": 0,
+              "title": "Julia Annas"
+            },
+            {
+              "ns": 0,
+              "title": "Junius Rusticus"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisprudence"
+            },
+            {
+              "ns": 0,
+              "title": "Just price"
+            },
+            {
+              "ns": 0,
+              "title": "Just war theory"
+            },
+            {
+              "ns": 0,
+              "title": "Justice"
+            },
+            {
+              "ns": 0,
+              "title": "Justice: What's the Right Thing to Do?"
+            },
+            {
+              "ns": 0,
+              "title": "Justice (virtue)"
+            },
+            {
+              "ns": 0,
+              "title": "Justin Martyr"
+            },
+            {
+              "ns": 0,
+              "title": "Kalam"
+            },
+            {
+              "ns": 0,
+              "title": "Kantian ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Barth"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Popper"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Rahner"
+            },
+            {
+              "ns": 0,
+              "title": "Karuṇā"
+            },
+            {
+              "ns": 0,
+              "title": "Katalepsis"
+            },
+            {
+              "ns": 0,
+              "title": "Kathekon"
+            },
+            {
+              "ns": 0,
+              "title": "Keith Donnellan"
+            },
+            {
+              "ns": 0,
+              "title": "Kindness"
+            },
+            {
+              "ns": 0,
+              "title": "Kit Fine"
+            },
+            {
+              "ns": 0,
+              "title": "Kokugaku"
+            },
+            {
+              "ns": 0,
+              "title": "Korean Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Korean philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Krausism"
+            },
+            {
+              "ns": 0,
+              "title": "Kshama"
+            },
+            {
+              "ns": 0,
+              "title": "Kshanti"
+            },
+            {
+              "ns": 0,
+              "title": "Kural"
+            },
+            {
+              "ns": 0,
+              "title": "Kurt Grelling"
+            },
+            {
+              "ns": 0,
+              "title": "Kurt Gödel"
+            },
+            {
+              "ns": 0,
+              "title": "Kyoto School"
+            },
+            {
+              "ns": 0,
+              "title": "L. A. Paul"
+            },
+            {
+              "ns": 0,
+              "title": "LCCN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Land ethic"
+            },
+            {
+              "ns": 0,
+              "title": "Lawrence C. Becker"
+            },
+            {
+              "ns": 0,
+              "title": "Lectures (Musonius Rufus)"
+            },
+            {
+              "ns": 0,
+              "title": "Legal ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Legal positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Legalism (Chinese philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Lexis (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Li (Confucianism)"
+            },
+            {
+              "ns": 0,
+              "title": "Liberation theology"
+            },
+            {
+              "ns": 0,
+              "title": "Libertarianism (metaphysics)"
+            },
+            {
+              "ns": 0,
+              "title": "Liberty"
+            },
+            {
+              "ns": 0,
+              "title": "Linda Trinkaus Zagzebski"
+            },
+            {
+              "ns": 0,
+              "title": "Linguistic turn"
+            },
+            {
+              "ns": 0,
+              "title": "List of Catholic philosophers and theologians"
+            },
+            {
+              "ns": 0,
+              "title": "List of Slovene philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "List of Stoic philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "List of ethicists"
+            },
+            {
+              "ns": 0,
+              "title": "Livy"
+            },
+            {
+              "ns": 0,
+              "title": "Logic"
+            },
+            {
+              "ns": 0,
+              "title": "Logical atomism"
+            },
+            {
+              "ns": 0,
+              "title": "Logical positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Logical possibility"
+            },
+            {
+              "ns": 0,
+              "title": "Logos"
+            },
+            {
+              "ns": 0,
+              "title": "Louise Antony"
+            },
+            {
+              "ns": 0,
+              "title": "Love"
+            },
+            {
+              "ns": 0,
+              "title": "Loyalty"
+            },
+            {
+              "ns": 0,
+              "title": "Lucius Annaeus Cornutus"
+            },
+            {
+              "ns": 0,
+              "title": "Ludwig Wittgenstein"
+            },
+            {
+              "ns": 0,
+              "title": "Luis de Molina"
+            },
+            {
+              "ns": 0,
+              "title": "Lullism"
+            },
+            {
+              "ns": 0,
+              "title": "Lust"
+            },
+            {
+              "ns": 0,
+              "title": "Lwów–Warsaw school"
+            },
+            {
+              "ns": 0,
+              "title": "Lyceum (classical)"
+            },
+            {
+              "ns": 0,
+              "title": "Lyco of Troas"
+            },
+            {
+              "ns": 0,
+              "title": "Machine ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Madhyamaka"
+            },
+            {
+              "ns": 0,
+              "title": "Magna Moralia"
+            },
+            {
+              "ns": 0,
+              "title": "Magnanimity"
+            },
+            {
+              "ns": 0,
+              "title": "Magnificence (history of ideas)"
+            },
+            {
+              "ns": 0,
+              "title": "Maimonides"
+            },
+            {
+              "ns": 0,
+              "title": "Maitrī"
+            },
+            {
+              "ns": 0,
+              "title": "Mara bar Serapion"
+            },
+            {
+              "ns": 0,
+              "title": "Marcus Aurelius"
+            },
+            {
+              "ns": 0,
+              "title": "Maria Gaetana Agnesi"
+            },
+            {
+              "ns": 0,
+              "title": "Marketing ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Marshall McLuhan"
+            },
+            {
+              "ns": 0,
+              "title": "Martha Nussbaum"
+            },
+            {
+              "ns": 0,
+              "title": "Martin Seligman"
+            },
+            {
+              "ns": 0,
+              "title": "Martin of Braga"
+            },
+            {
+              "ns": 0,
+              "title": "Martín de Azpilcueta"
+            },
+            {
+              "ns": 0,
+              "title": "Marxist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Mathematical logic"
+            },
+            {
+              "ns": 0,
+              "title": "Maurice Blondel"
+            },
+            {
+              "ns": 0,
+              "title": "Maximus the Confessor"
+            },
+            {
+              "ns": 0,
+              "title": "Mazdakism"
+            },
+            {
+              "ns": 0,
+              "title": "Mechanics (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Media ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Medical ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Medieval philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Meditations"
+            },
+            {
+              "ns": 0,
+              "title": "Meekness"
+            },
+            {
+              "ns": 0,
+              "title": "Megarian school"
+            },
+            {
+              "ns": 0,
+              "title": "Meister Eckhart"
+            },
+            {
+              "ns": 0,
+              "title": "Mencius"
+            },
+            {
+              "ns": 0,
+              "title": "Mercy"
+            },
+            {
+              "ns": 0,
+              "title": "Meta-ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Metabasis paradox"
+            },
+            {
+              "ns": 0,
+              "title": "Metaethics"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphilosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysical naturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysical necessity"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysics"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysics (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Meteorology (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Dummett"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Sandel"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Slote"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Walzer"
+            },
+            {
+              "ns": 0,
+              "title": "Michał Heller"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Eastern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Mimesis"
+            },
+            {
+              "ns": 0,
+              "title": "Mind–body dualism"
+            },
+            {
+              "ns": 0,
+              "title": "Minima naturalia"
+            },
+            {
+              "ns": 0,
+              "title": "Miranda Fricker"
+            },
+            {
+              "ns": 0,
+              "title": "Mithraism"
+            },
+            {
+              "ns": 0,
+              "title": "Mixed government"
+            },
+            {
+              "ns": 0,
+              "title": "Mnesarchus of Athens"
+            },
+            {
+              "ns": 0,
+              "title": "Modal realism"
+            },
+            {
+              "ns": 0,
+              "title": "Modality (semantics)"
+            },
+            {
+              "ns": 0,
+              "title": "Moderate realism"
+            },
+            {
+              "ns": 0,
+              "title": "Moderation"
+            },
+            {
+              "ns": 0,
+              "title": "Modern Moral Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Modern Stoicism"
+            },
+            {
+              "ns": 0,
+              "title": "Modern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Modernism"
+            },
+            {
+              "ns": 0,
+              "title": "Modesty"
+            },
+            {
+              "ns": 0,
+              "title": "Mohism"
+            },
+            {
+              "ns": 0,
+              "title": "Molinism"
+            },
+            {
+              "ns": 0,
+              "title": "Monism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral absolute"
+            },
+            {
+              "ns": 0,
+              "title": "Moral absolutism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral agency"
+            },
+            {
+              "ns": 0,
+              "title": "Moral character"
+            },
+            {
+              "ns": 0,
+              "title": "Moral circle expansion"
+            },
+            {
+              "ns": 0,
+              "title": "Moral constructivism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral courage"
+            },
+            {
+              "ns": 0,
+              "title": "Moral hierarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Moral imperative"
+            },
+            {
+              "ns": 0,
+              "title": "Moral nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral particularism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Moral rationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral realism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral universalism"
+            },
+            {
+              "ns": 0,
+              "title": "Morality"
+            },
+            {
+              "ns": 0,
+              "title": "Moritz Schlick"
+            },
+            {
+              "ns": 0,
+              "title": "Mortimer Adler"
+            },
+            {
+              "ns": 0,
+              "title": "Mortimer J. Adler"
+            },
+            {
+              "ns": 0,
+              "title": "Morton White"
+            },
+            {
+              "ns": 0,
+              "title": "Movement of Animals"
+            },
+            {
+              "ns": 0,
+              "title": "Mozi"
+            },
+            {
+              "ns": 0,
+              "title": "Mudita"
+            },
+            {
+              "ns": 0,
+              "title": "Murray Rothbard"
+            },
+            {
+              "ns": 0,
+              "title": "Mythos (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Mīmāṃsā"
+            },
+            {
+              "ns": 0,
+              "title": "Nancy Cartwright (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Nathan Salmón"
+            },
+            {
+              "ns": 0,
+              "title": "Natural kind"
+            },
+            {
+              "ns": 0,
+              "title": "Natural law"
+            },
+            {
+              "ns": 0,
+              "title": "Natural slavery"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalized epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Nature (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Navya-Nyāya"
+            },
+            {
+              "ns": 0,
+              "title": "Ned Block"
+            },
+            {
+              "ns": 0,
+              "title": "Negative visualization"
+            },
+            {
+              "ns": 0,
+              "title": "Nelson Goodman"
+            },
+            {
+              "ns": 0,
+              "title": "Nemesis (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoplatonism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoplatonism and Christianity"
+            },
+            {
+              "ns": 0,
+              "title": "Neopragmatism"
+            },
+            {
+              "ns": 0,
+              "title": "Neopythagoreanism"
+            },
+            {
+              "ns": 0,
+              "title": "Neostoicism"
+            },
+            {
+              "ns": 0,
+              "title": "Neurophilosophy"
+            },
+            {
+              "ns": 0,
+              "title": "New Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "New Testament"
+            },
+            {
+              "ns": 0,
+              "title": "New historicism"
+            },
+            {
+              "ns": 0,
+              "title": "Newtonianism"
+            },
+            {
+              "ns": 0,
+              "title": "Niccolò Machiavelli"
+            },
+            {
+              "ns": 0,
+              "title": "Nicholas Rescher"
+            },
+            {
+              "ns": 0,
+              "title": "Nicholas Wolterstorff"
+            },
+            {
+              "ns": 0,
+              "title": "Nicholas of Autrecourt"
+            },
+            {
+              "ns": 0,
+              "title": "Nicholas of Cusa"
+            },
+            {
+              "ns": 0,
+              "title": "Nick Bostrom"
+            },
+            {
+              "ns": 0,
+              "title": "Nicolas Malebranche"
+            },
+            {
+              "ns": 0,
+              "title": "Nicole Oresme"
+            },
+            {
+              "ns": 0,
+              "title": "Nicomachean Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Nimbarka Sampradaya"
+            },
+            {
+              "ns": 0,
+              "title": "Nine Noble Virtues"
+            },
+            {
+              "ns": 0,
+              "title": "Nishkama Karma"
+            },
+            {
+              "ns": 0,
+              "title": "Noam Chomsky"
+            },
+            {
+              "ns": 0,
+              "title": "Nominalism"
+            },
+            {
+              "ns": 0,
+              "title": "Non-classical logic"
+            },
+            {
+              "ns": 0,
+              "title": "Non-cognitivism"
+            },
+            {
+              "ns": 0,
+              "title": "Non-possession"
+            },
+            {
+              "ns": 0,
+              "title": "Nonattachment (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Norm (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Norman Malcolm"
+            },
+            {
+              "ns": 0,
+              "title": "Normative ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Nous"
+            },
+            {
+              "ns": 0,
+              "title": "Nouvelle théologie"
+            },
+            {
+              "ns": 0,
+              "title": "Nursing ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Nyaya"
+            },
+            {
+              "ns": 0,
+              "title": "OCLC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Oath"
+            },
+            {
+              "ns": 0,
+              "title": "Objective idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivity (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Occamism"
+            },
+            {
+              "ns": 0,
+              "title": "Oikeiôsis"
+            },
+            {
+              "ns": 0,
+              "title": "Omoluwabi"
+            },
+            {
+              "ns": 0,
+              "title": "On Breath"
+            },
+            {
+              "ns": 0,
+              "title": "On Colors"
+            },
+            {
+              "ns": 0,
+              "title": "On Divination in Sleep"
+            },
+            {
+              "ns": 0,
+              "title": "On Dreams"
+            },
+            {
+              "ns": 0,
+              "title": "On Generation and Corruption"
+            },
+            {
+              "ns": 0,
+              "title": "On Indivisible Lines"
+            },
+            {
+              "ns": 0,
+              "title": "On Interpretation"
+            },
+            {
+              "ns": 0,
+              "title": "On Length and Shortness of Life"
+            },
+            {
+              "ns": 0,
+              "title": "On Liberty"
+            },
+            {
+              "ns": 0,
+              "title": "On Marvellous Things Heard"
+            },
+            {
+              "ns": 0,
+              "title": "On Melissus, Xenophanes, and Gorgias"
+            },
+            {
+              "ns": 0,
+              "title": "On Memory"
+            },
+            {
+              "ns": 0,
+              "title": "On Passions"
+            },
+            {
+              "ns": 0,
+              "title": "On Plants"
+            },
+            {
+              "ns": 0,
+              "title": "On Sleep"
+            },
+            {
+              "ns": 0,
+              "title": "On Things Heard"
+            },
+            {
+              "ns": 0,
+              "title": "On Virtues and Vices"
+            },
+            {
+              "ns": 0,
+              "title": "On Youth, Old Age, Life and Death, and Respiration"
+            },
+            {
+              "ns": 0,
+              "title": "On the Genealogy of Morality"
+            },
+            {
+              "ns": 0,
+              "title": "On the Heavens"
+            },
+            {
+              "ns": 0,
+              "title": "On the Soul"
+            },
+            {
+              "ns": 0,
+              "title": "On the Universe"
+            },
+            {
+              "ns": 0,
+              "title": "Ontology"
+            },
+            {
+              "ns": 0,
+              "title": "Opsis"
+            },
+            {
+              "ns": 0,
+              "title": "Ordinary language philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Organon"
+            },
+            {
+              "ns": 0,
+              "title": "Origen"
+            },
+            {
+              "ns": 0,
+              "title": "Original sin"
+            },
+            {
+              "ns": 0,
+              "title": "Otto Neurath"
+            },
+            {
+              "ns": 0,
+              "title": "Ousia"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Oxford University Press"
+            },
+            {
+              "ns": 0,
+              "title": "P. F. Strawson"
+            },
+            {
+              "ns": 0,
+              "title": "PMC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "PMID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Pacifism"
+            },
+            {
+              "ns": 0,
+              "title": "Paconius Agrippinus"
+            },
+            {
+              "ns": 0,
+              "title": "Pakistani philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Panaetius"
+            },
+            {
+              "ns": 0,
+              "title": "Papirius Fabianus"
+            },
+            {
+              "ns": 0,
+              "title": "Paraconsistent logic"
+            },
+            {
+              "ns": 0,
+              "title": "Paradeigma"
+            },
+            {
+              "ns": 0,
+              "title": "Paradox of analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Paradoxa Stoicorum"
+            },
+            {
+              "ns": 0,
+              "title": "Parts of Animals"
+            },
+            {
+              "ns": 0,
+              "title": "Parva Naturalia"
+            },
+            {
+              "ns": 0,
+              "title": "Paschasius Radbertus"
+            },
+            {
+              "ns": 0,
+              "title": "Passive intellect"
+            },
+            {
+              "ns": 0,
+              "title": "Patience"
+            },
+            {
+              "ns": 0,
+              "title": "Patricia Churchland"
+            },
+            {
+              "ns": 0,
+              "title": "Patrick Suppes"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Benacerraf"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Boghossian"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Churchland"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Feyerabend"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Grice"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Ricoeur"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Tillich"
+            },
+            {
+              "ns": 0,
+              "title": "Paul the Apostle"
+            },
+            {
+              "ns": 0,
+              "title": "Peace education"
+            },
+            {
+              "ns": 0,
+              "title": "Penelope Maddy"
+            },
+            {
+              "ns": 0,
+              "title": "Performativity"
+            },
+            {
+              "ns": 0,
+              "title": "Peripatetic school"
+            },
+            {
+              "ns": 0,
+              "title": "Peripeteia"
+            },
+            {
+              "ns": 0,
+              "title": "Persaeus"
+            },
+            {
+              "ns": 0,
+              "title": "Persius"
+            },
+            {
+              "ns": 0,
+              "title": "Personalism"
+            },
+            {
+              "ns": 0,
+              "title": "Personality"
+            },
+            {
+              "ns": 0,
+              "title": "Perspicacity"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Abelard"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Binsfeld"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Galison"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Geach"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Hacker"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Lombard"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Singer"
+            },
+            {
+              "ns": 0,
+              "title": "Peter of Spain"
+            },
+            {
+              "ns": 0,
+              "title": "Peter van Inwagen"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenology (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Philanthropy"
+            },
+            {
+              "ns": 0,
+              "title": "Philia"
+            },
+            {
+              "ns": 0,
+              "title": "Philippa Foot"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical logic"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical pessimism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical realism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Canada"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Malta"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Taiwan"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Friedrich Nietzsche"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Marcus Aurelius"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Søren Kierkegaard"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of education"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of information"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of language"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of mathematics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of mind"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of science"
+            },
+            {
+              "ns": 0,
+              "title": "Philotimo"
+            },
+            {
+              "ns": 0,
+              "title": "Phronesis"
+            },
+            {
+              "ns": 0,
+              "title": "Physicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Physics (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Physiognomonics"
+            },
+            {
+              "ns": 0,
+              "title": "Physis"
+            },
+            {
+              "ns": 0,
+              "title": "Pietas"
+            },
+            {
+              "ns": 0,
+              "title": "Pietro Pomponazzi"
+            },
+            {
+              "ns": 0,
+              "title": "Piety"
+            },
+            {
+              "ns": 0,
+              "title": "Pittsburgh school"
+            },
+            {
+              "ns": 0,
+              "title": "Pity"
+            },
+            {
+              "ns": 0,
+              "title": "Plato"
+            },
+            {
+              "ns": 0,
+              "title": "Platonic Academy"
+            },
+            {
+              "ns": 0,
+              "title": "Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Pleonexia"
+            },
+            {
+              "ns": 0,
+              "title": "Plutarch"
+            },
+            {
+              "ns": 0,
+              "title": "Pneuma"
+            },
+            {
+              "ns": 0,
+              "title": "Poetics (Aristotle)"
+            },
+            {
+              "ns": 0,
+              "title": "Polis"
+            },
+            {
+              "ns": 0,
+              "title": "Politeness"
+            },
+            {
+              "ns": 0,
+              "title": "Political freedom"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=261873&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=261873%7C0%7CHans_Hahn_%28mathematician%29&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:30.247549+00:00"
+}

@@ -1,0 +1,742 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 47763,
+          "ns": 0,
+          "title": "Environmental economics",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Reclaimed lumber"
+            },
+            {
+              "ns": 0,
+              "title": "Reclaimed water"
+            },
+            {
+              "ns": 0,
+              "title": "Recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Recycling by product"
+            },
+            {
+              "ns": 0,
+              "title": "Recycling rates by country"
+            },
+            {
+              "ns": 0,
+              "title": "Regional economics"
+            },
+            {
+              "ns": 0,
+              "title": "Regional planning"
+            },
+            {
+              "ns": 0,
+              "title": "Regional science"
+            },
+            {
+              "ns": 0,
+              "title": "Regulatory economics"
+            },
+            {
+              "ns": 0,
+              "title": "Renewable energy"
+            },
+            {
+              "ns": 0,
+              "title": "Renewable energy commercialization"
+            },
+            {
+              "ns": 0,
+              "title": "Renewable energy transition"
+            },
+            {
+              "ns": 0,
+              "title": "Renewable resource"
+            },
+            {
+              "ns": 0,
+              "title": "Reproductive rights"
+            },
+            {
+              "ns": 0,
+              "title": "Resource economics"
+            },
+            {
+              "ns": 0,
+              "title": "Resource recovery"
+            },
+            {
+              "ns": 0,
+              "title": "Resources for the Future"
+            },
+            {
+              "ns": 0,
+              "title": "Retention basin"
+            },
+            {
+              "ns": 0,
+              "title": "Reuse"
+            },
+            {
+              "ns": 0,
+              "title": "Rio Declaration on Environment and Development"
+            },
+            {
+              "ns": 0,
+              "title": "Risk assessment"
+            },
+            {
+              "ns": 0,
+              "title": "Rivalry (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Road ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Robert N. Stavins"
+            },
+            {
+              "ns": 0,
+              "title": "Ronald Coase"
+            },
+            {
+              "ns": 0,
+              "title": "Run-of-the-river hydroelectricity"
+            },
+            {
+              "ns": 0,
+              "title": "Rural economics"
+            },
+            {
+              "ns": 0,
+              "title": "Rural sociology"
+            },
+            {
+              "ns": 0,
+              "title": "S2CID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Schools of economic thought"
+            },
+            {
+              "ns": 0,
+              "title": "Science, technology and society"
+            },
+            {
+              "ns": 0,
+              "title": "Science studies"
+            },
+            {
+              "ns": 0,
+              "title": "Service economy"
+            },
+            {
+              "ns": 0,
+              "title": "Sewage treatment"
+            },
+            {
+              "ns": 0,
+              "title": "Sexecology"
+            },
+            {
+              "ns": 0,
+              "title": "Simple living"
+            },
+            {
+              "ns": 0,
+              "title": "Small hydro"
+            },
+            {
+              "ns": 0,
+              "title": "Social accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Social choice"
+            },
+            {
+              "ns": 0,
+              "title": "Social choice theory"
+            },
+            {
+              "ns": 0,
+              "title": "Social cost of carbon"
+            },
+            {
+              "ns": 0,
+              "title": "Social ecology (theory)"
+            },
+            {
+              "ns": 0,
+              "title": "Social return on investment"
+            },
+            {
+              "ns": 0,
+              "title": "Socially responsible business"
+            },
+            {
+              "ns": 0,
+              "title": "Socially responsible marketing"
+            },
+            {
+              "ns": 0,
+              "title": "Society"
+            },
+            {
+              "ns": 0,
+              "title": "Solar cooker"
+            },
+            {
+              "ns": 0,
+              "title": "Space sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Spatial econometrics"
+            },
+            {
+              "ns": 0,
+              "title": "Spatial planning"
+            },
+            {
+              "ns": 0,
+              "title": "Stakeholder analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Steady-state economy"
+            },
+            {
+              "ns": 0,
+              "title": "Strategic Sustainable Investing"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability advertising"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability and environmental management"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability and systemic change resistance"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability brand"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability in construction"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability marketing myopia"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability measurement"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability metrics and indices"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability organization"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability organizations"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability reporting"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability science"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability standards and certification"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainability studies"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable Development Goals"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable advertising"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable agriculture"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable architecture"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable art"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable business"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable city"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable community"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable consumer behaviour"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable consumption"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable design"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable design standards"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable development"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable development goals"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable diet"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable drainage system"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable energy"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable fashion"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable finance"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable fishery"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable food system"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable food systems"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable forest management"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable gardening"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable industries"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable landscape architecture"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable livelihood"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable living"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable management"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable market"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable materials management"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable packaging"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable population"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable procurement"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable refurbishment"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable sanitation"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable sourcing"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable tourism"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable transport"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable urban drainage systems"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable urban infrastructure"
+            },
+            {
+              "ns": 0,
+              "title": "Sustainable yield"
+            },
+            {
+              "ns": 0,
+              "title": "Systems ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Tax, tariff and trade"
+            },
+            {
+              "ns": 0,
+              "title": "Technogaianism"
+            },
+            {
+              "ns": 0,
+              "title": "Textile recycling"
+            },
+            {
+              "ns": 0,
+              "title": "The New Palgrave: A Dictionary of Economics"
+            },
+            {
+              "ns": 0,
+              "title": "The New Palgrave Dictionary of Economics"
+            },
+            {
+              "ns": 0,
+              "title": "Theoretical economics"
+            },
+            {
+              "ns": 0,
+              "title": "Thermoeconomics"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Robert Malthus"
+            },
+            {
+              "ns": 0,
+              "title": "Three pillars of sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Tidal power"
+            },
+            {
+              "ns": 0,
+              "title": "Tidal stream generator"
+            },
+            {
+              "ns": 0,
+              "title": "Timber recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Time series econometrics"
+            },
+            {
+              "ns": 0,
+              "title": "Tire recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Toxicant"
+            },
+            {
+              "ns": 0,
+              "title": "Tradeable emissions permits"
+            },
+            {
+              "ns": 0,
+              "title": "Tragedy of the commons"
+            },
+            {
+              "ns": 0,
+              "title": "Transaction cost"
+            },
+            {
+              "ns": 0,
+              "title": "Transition management (governance)"
+            },
+            {
+              "ns": 0,
+              "title": "Transport economics"
+            },
+            {
+              "ns": 0,
+              "title": "Travel cost analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Tree box filter"
+            },
+            {
+              "ns": 0,
+              "title": "Two-child policy"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations Conference on Sustainable Development"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations Conference on the Human Environment"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations Millennium Declaration"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations Population Fund"
+            },
+            {
+              "ns": 0,
+              "title": "United Nations world population conferences"
+            },
+            {
+              "ns": 0,
+              "title": "United States Environmental Protection Agency"
+            },
+            {
+              "ns": 0,
+              "title": "Urban ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Urban economics"
+            },
+            {
+              "ns": 0,
+              "title": "Urban geography"
+            },
+            {
+              "ns": 0,
+              "title": "Urban metabolism"
+            },
+            {
+              "ns": 0,
+              "title": "Urban planning"
+            },
+            {
+              "ns": 0,
+              "title": "Urban studies"
+            },
+            {
+              "ns": 0,
+              "title": "Used good"
+            },
+            {
+              "ns": 0,
+              "title": "Value of Earth"
+            },
+            {
+              "ns": 0,
+              "title": "Value of biodiversity"
+            },
+            {
+              "ns": 0,
+              "title": "Value of life"
+            },
+            {
+              "ns": 0,
+              "title": "Viable (Environmental economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Voluntary Human Extinction Movement"
+            },
+            {
+              "ns": 0,
+              "title": "Wallace E. Oates"
+            },
+            {
+              "ns": 0,
+              "title": "Waste-to-energy"
+            },
+            {
+              "ns": 0,
+              "title": "Waste hierarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Waste management"
+            },
+            {
+              "ns": 0,
+              "title": "Waste minimisation"
+            },
+            {
+              "ns": 0,
+              "title": "Waste valorization"
+            },
+            {
+              "ns": 0,
+              "title": "Water-sensitive urban design"
+            },
+            {
+              "ns": 0,
+              "title": "Water conservation"
+            },
+            {
+              "ns": 0,
+              "title": "Water cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Water footprint"
+            },
+            {
+              "ns": 0,
+              "title": "Water heat recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Water purification"
+            },
+            {
+              "ns": 0,
+              "title": "Water quality"
+            },
+            {
+              "ns": 0,
+              "title": "Water recycling shower"
+            },
+            {
+              "ns": 0,
+              "title": "Water scarcity"
+            },
+            {
+              "ns": 0,
+              "title": "Water security"
+            },
+            {
+              "ns": 0,
+              "title": "Wayback Machine"
+            },
+            {
+              "ns": 0,
+              "title": "Welfare economics"
+            },
+            {
+              "ns": 0,
+              "title": "Willingness to pay"
+            },
+            {
+              "ns": 0,
+              "title": "World3"
+            },
+            {
+              "ns": 0,
+              "title": "World Conference on Cultural Policies and Sustainable Development"
+            },
+            {
+              "ns": 0,
+              "title": "World Population Conference"
+            },
+            {
+              "ns": 0,
+              "title": "World Population Day"
+            },
+            {
+              "ns": 0,
+              "title": "World Population Foundation"
+            },
+            {
+              "ns": 0,
+              "title": "World population"
+            },
+            {
+              "ns": 0,
+              "title": "World population milestones"
+            },
+            {
+              "ns": 0,
+              "title": "Zero population growth"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=47763&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=47763%7C0%7CReclaimed_lumber&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:20.192152+00:00"
+}

@@ -1,0 +1,409 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 17352869,
+          "ns": 0,
+          "title": "Criminal defenses",
+          "links": [
+            {
+              "ns": 0,
+              "title": "A Rake's Progress"
+            },
+            {
+              "ns": 0,
+              "title": "Acquittal"
+            },
+            {
+              "ns": 0,
+              "title": "Actual innocence"
+            },
+            {
+              "ns": 0,
+              "title": "Actus reus"
+            },
+            {
+              "ns": 0,
+              "title": "Age of criminal responsibility"
+            },
+            {
+              "ns": 0,
+              "title": "Alibi"
+            },
+            {
+              "ns": 0,
+              "title": "Arson"
+            },
+            {
+              "ns": 0,
+              "title": "Aspirin"
+            },
+            {
+              "ns": 0,
+              "title": "Assault occasioning actual bodily harm"
+            },
+            {
+              "ns": 0,
+              "title": "Attempted murder"
+            },
+            {
+              "ns": 0,
+              "title": "Automatism (law)"
+            },
+            {
+              "ns": 0,
+              "title": "BBC News"
+            },
+            {
+              "ns": 0,
+              "title": "Balance of probabilities"
+            },
+            {
+              "ns": 0,
+              "title": "Bethlem Hospital"
+            },
+            {
+              "ns": 0,
+              "title": "British Broadcasting Corporation"
+            },
+            {
+              "ns": 0,
+              "title": "Common law"
+            },
+            {
+              "ns": 0,
+              "title": "Consent (criminal law)"
+            },
+            {
+              "ns": 0,
+              "title": "Conservative Party (UK)"
+            },
+            {
+              "ns": 0,
+              "title": "Contract law"
+            },
+            {
+              "ns": 0,
+              "title": "Criminal Procedure (Insanity and Unfitness to Plead) Act 1991"
+            },
+            {
+              "ns": 0,
+              "title": "Criminal defense lawyer"
+            },
+            {
+              "ns": 0,
+              "title": "Criminal law"
+            },
+            {
+              "ns": 0,
+              "title": "Criminal procedure"
+            },
+            {
+              "ns": 0,
+              "title": "Culpability"
+            },
+            {
+              "ns": 0,
+              "title": "DPP v. Majewski"
+            },
+            {
+              "ns": 0,
+              "title": "DPP v Morgan"
+            },
+            {
+              "ns": 0,
+              "title": "Defense of infancy"
+            },
+            {
+              "ns": 0,
+              "title": "Depression (mood)"
+            },
+            {
+              "ns": 0,
+              "title": "Diminished responsibility"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Duress"
+            },
+            {
+              "ns": 0,
+              "title": "Entrapment"
+            },
+            {
+              "ns": 0,
+              "title": "Estate (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Evidence (law)"
+            },
+            {
+              "ns": 0,
+              "title": "False confession"
+            },
+            {
+              "ns": 0,
+              "title": "Fire"
+            },
+            {
+              "ns": 0,
+              "title": "Firearm"
+            },
+            {
+              "ns": 0,
+              "title": "Good Samaritan law"
+            },
+            {
+              "ns": 0,
+              "title": "Immunity from prosecution"
+            },
+            {
+              "ns": 0,
+              "title": "Impossibility defense"
+            },
+            {
+              "ns": 0,
+              "title": "Insanity"
+            },
+            {
+              "ns": 0,
+              "title": "Insanity defense"
+            },
+            {
+              "ns": 0,
+              "title": "Intoxication defense"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisdiction"
+            },
+            {
+              "ns": 0,
+              "title": "Legal immunity"
+            },
+            {
+              "ns": 0,
+              "title": "Legal liability"
+            },
+            {
+              "ns": 0,
+              "title": "Loss of control defence"
+            },
+            {
+              "ns": 0,
+              "title": "M'Naghten's case"
+            },
+            {
+              "ns": 0,
+              "title": "M'Naghten rules"
+            },
+            {
+              "ns": 0,
+              "title": "Manslaughter"
+            },
+            {
+              "ns": 0,
+              "title": "Manslaughter in English law"
+            },
+            {
+              "ns": 0,
+              "title": "Mens rea"
+            },
+            {
+              "ns": 0,
+              "title": "Mental Disorder (Insanity) Defense"
+            },
+            {
+              "ns": 0,
+              "title": "Mental disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Mental hospital"
+            },
+            {
+              "ns": 0,
+              "title": "Michelangelo Buonarroti"
+            },
+            {
+              "ns": 0,
+              "title": "Mistake (criminal law)"
+            },
+            {
+              "ns": 0,
+              "title": "Murder"
+            },
+            {
+              "ns": 0,
+              "title": "Muscle"
+            },
+            {
+              "ns": 0,
+              "title": "Necessity (criminal law)"
+            },
+            {
+              "ns": 0,
+              "title": "Pardon"
+            },
+            {
+              "ns": 0,
+              "title": "Partial defense"
+            },
+            {
+              "ns": 0,
+              "title": "Petrol"
+            },
+            {
+              "ns": 0,
+              "title": "Police"
+            },
+            {
+              "ns": 0,
+              "title": "Political defense"
+            },
+            {
+              "ns": 0,
+              "title": "Property law"
+            },
+            {
+              "ns": 0,
+              "title": "Provocation (law)"
+            },
+            {
+              "ns": 0,
+              "title": "Psychiatric hospital"
+            },
+            {
+              "ns": 0,
+              "title": "RAF"
+            },
+            {
+              "ns": 0,
+              "title": "R v Williams"
+            },
+            {
+              "ns": 0,
+              "title": "Relationship breakup"
+            },
+            {
+              "ns": 0,
+              "title": "Right of self-defense"
+            },
+            {
+              "ns": 0,
+              "title": "Rough sex murder defense"
+            },
+            {
+              "ns": 0,
+              "title": "Sanctuary city"
+            },
+            {
+              "ns": 0,
+              "title": "Self-defence in English law"
+            },
+            {
+              "ns": 0,
+              "title": "Self-defense (theory)"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual abuse"
+            },
+            {
+              "ns": 0,
+              "title": "Sir Robert Peel"
+            },
+            {
+              "ns": 0,
+              "title": "Specific intent"
+            },
+            {
+              "ns": 0,
+              "title": "Statute of limitations"
+            },
+            {
+              "ns": 0,
+              "title": "Strangling"
+            },
+            {
+              "ns": 0,
+              "title": "Suicide pact"
+            },
+            {
+              "ns": 0,
+              "title": "The Journal of Criminal Law & Criminology"
+            },
+            {
+              "ns": 0,
+              "title": "Tort law"
+            },
+            {
+              "ns": 0,
+              "title": "Torture"
+            },
+            {
+              "ns": 0,
+              "title": "Tramp"
+            },
+            {
+              "ns": 0,
+              "title": "Treason"
+            },
+            {
+              "ns": 0,
+              "title": "Tribunal"
+            },
+            {
+              "ns": 0,
+              "title": "Trust law"
+            },
+            {
+              "ns": 0,
+              "title": "United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "Valium"
+            },
+            {
+              "ns": 0,
+              "title": "Verdict"
+            },
+            {
+              "ns": 0,
+              "title": "Wardrobe"
+            },
+            {
+              "ns": 0,
+              "title": "Will and testament"
+            },
+            {
+              "ns": 0,
+              "title": "William Hogarth"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-08T23:00:35Z",
+          "lastrevid": 1387765674,
+          "length": 20314
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=17352869&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:02.187432+00:00"
+}

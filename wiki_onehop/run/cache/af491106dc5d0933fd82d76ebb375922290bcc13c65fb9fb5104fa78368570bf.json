@@ -1,0 +1,270 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 8195726,
+          "ns": 0,
+          "title": "International law",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Universal jurisdiction"
+            },
+            {
+              "ns": 0,
+              "title": "University of Münster"
+            },
+            {
+              "ns": 0,
+              "title": "University of North Carolina Press"
+            },
+            {
+              "ns": 0,
+              "title": "Unmanned combat aerial vehicle"
+            },
+            {
+              "ns": 0,
+              "title": "Use of force in international law"
+            },
+            {
+              "ns": 0,
+              "title": "Validity (logic)"
+            },
+            {
+              "ns": 0,
+              "title": "Verdict"
+            },
+            {
+              "ns": 0,
+              "title": "Vienna Convention for the Protection of the Ozone Layer"
+            },
+            {
+              "ns": 0,
+              "title": "Vienna Convention on the Law of Treaties"
+            },
+            {
+              "ns": 0,
+              "title": "Vienna Convention on the Law of Treaties Between States and International Organizations or Between International Organizations"
+            },
+            {
+              "ns": 0,
+              "title": "Vienna Declaration and Programme of Action"
+            },
+            {
+              "ns": 0,
+              "title": "Violent non-state actor"
+            },
+            {
+              "ns": 0,
+              "title": "Visegrád Group"
+            },
+            {
+              "ns": 0,
+              "title": "War"
+            },
+            {
+              "ns": 0,
+              "title": "War crime"
+            },
+            {
+              "ns": 0,
+              "title": "Warfare"
+            },
+            {
+              "ns": 0,
+              "title": "Warring States period"
+            },
+            {
+              "ns": 0,
+              "title": "Warsaw Pact"
+            },
+            {
+              "ns": 0,
+              "title": "Washington Consensus"
+            },
+            {
+              "ns": 0,
+              "title": "Wayback Machine"
+            },
+            {
+              "ns": 0,
+              "title": "West Nordic Council"
+            },
+            {
+              "ns": 0,
+              "title": "Western Bloc"
+            },
+            {
+              "ns": 0,
+              "title": "Western Christianity"
+            },
+            {
+              "ns": 0,
+              "title": "Western European and Others Group"
+            },
+            {
+              "ns": 0,
+              "title": "Western Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Western astrology"
+            },
+            {
+              "ns": 0,
+              "title": "Western canon"
+            },
+            {
+              "ns": 0,
+              "title": "Western culture"
+            },
+            {
+              "ns": 0,
+              "title": "Western dance (Europe and North America)"
+            },
+            {
+              "ns": 0,
+              "title": "Western dress codes"
+            },
+            {
+              "ns": 0,
+              "title": "Western education"
+            },
+            {
+              "ns": 0,
+              "title": "Western esotericism"
+            },
+            {
+              "ns": 0,
+              "title": "Western law"
+            },
+            {
+              "ns": 0,
+              "title": "Western literature"
+            },
+            {
+              "ns": 0,
+              "title": "Western media"
+            },
+            {
+              "ns": 0,
+              "title": "Western painting"
+            },
+            {
+              "ns": 0,
+              "title": "Western pattern diet"
+            },
+            {
+              "ns": 0,
+              "title": "Western philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Western physical culture"
+            },
+            {
+              "ns": 0,
+              "title": "Western religions"
+            },
+            {
+              "ns": 0,
+              "title": "Western sports"
+            },
+            {
+              "ns": 0,
+              "title": "Western values"
+            },
+            {
+              "ns": 0,
+              "title": "Western world"
+            },
+            {
+              "ns": 0,
+              "title": "Westernization"
+            },
+            {
+              "ns": 0,
+              "title": "Westphalian system"
+            },
+            {
+              "ns": 0,
+              "title": "Whole-of-society"
+            },
+            {
+              "ns": 0,
+              "title": "Will and testament"
+            },
+            {
+              "ns": 0,
+              "title": "William Burke-White"
+            },
+            {
+              "ns": 0,
+              "title": "William Schabas"
+            },
+            {
+              "ns": 0,
+              "title": "Women in law"
+            },
+            {
+              "ns": 0,
+              "title": "World Bank Group"
+            },
+            {
+              "ns": 0,
+              "title": "World Charter for Nature"
+            },
+            {
+              "ns": 0,
+              "title": "World Health Organization"
+            },
+            {
+              "ns": 0,
+              "title": "World War I"
+            },
+            {
+              "ns": 0,
+              "title": "World War II"
+            },
+            {
+              "ns": 0,
+              "title": "Xeer"
+            },
+            {
+              "ns": 0,
+              "title": "Yassa"
+            },
+            {
+              "ns": 0,
+              "title": "Yearbook of International Organizations"
+            },
+            {
+              "ns": 0,
+              "title": "Yogyakarta Principles"
+            },
+            {
+              "ns": 0,
+              "title": "Yugoslav Wars"
+            },
+            {
+              "ns": 0,
+              "title": "Zhongyuan"
+            },
+            {
+              "ns": 0,
+              "title": "Éditions Dalloz"
+            },
+            {
+              "ns": 0,
+              "title": "Ḫattušili III"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=8195726&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=8195726%7C0%7CUniversal_jurisdiction&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:08.197746+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 19848707,
+          "ns": 0,
+          "title": "Bench (law)",
+          "extract": "Bench used in a legal context can have several meanings. First, it can simply indicate the location in a courtroom where a judge sits.  Second, the term bench is a metonym used to describe members of the judiciary collectively, or the judges of a particular court, such as the King's Bench or the Common Bench in England and Wales, or the federal bench in the United States.  Third, the term is used to differentiate judges, who are referred to as \"the bench\", from attorneys or barristers, who are referred to as \"the bar\". The phrase \"bench and bar\" denotes all judges and lawyers collectively.  The term \"full bench\" is used when all the judges of a certain court sit together to hear a case, as in the phrase \"before the full bench\", which is also referred to as en banc.\nThe historical roots of the term come from judges formerly having sat on long seats or benches (freestanding or against a wall) when presiding over a court. The bench is usually an elevated desk area that allows a judge to view, and to be seen by, the entire courtroom. The bench was a typical feature of the courts of the Order of St. John in Malta, such as at the Castellania, where judges and the nominated College of Advocates sat for court cases and review laws.\n\n\n== See also ==\nBank\nBar (law)\nBench trial\nBencher\nEn banc\nFull court\n\n\n== References ==\n\n\n=== Sources ===",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T07:15:08Z",
+          "lastrevid": 1379612378,
+          "length": 4249,
+          "fullurl": "https://en.wikipedia.org/wiki/Bench_(law)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Bench_(law)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Bench_(law)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Bench+%28law%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:57:30.723513+00:00"
+}

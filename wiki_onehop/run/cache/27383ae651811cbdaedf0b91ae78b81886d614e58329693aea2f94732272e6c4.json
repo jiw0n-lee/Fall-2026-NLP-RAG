@@ -1,0 +1,2028 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "23040|0|Italian_idealism",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 23040,
+          "ns": 0,
+          "title": "Political philosophy",
+          "links": [
+            {
+              "ns": 0,
+              "title": "A Conflict of Visions"
+            },
+            {
+              "ns": 0,
+              "title": "A Theory of Justice"
+            },
+            {
+              "ns": 0,
+              "title": "A Vindication of Natural Society"
+            },
+            {
+              "ns": 0,
+              "title": "Abdullah Öcalan"
+            },
+            {
+              "ns": 0,
+              "title": "Abhidharma"
+            },
+            {
+              "ns": 0,
+              "title": "Absolute idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Absolute monarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Absurdism"
+            },
+            {
+              "ns": 0,
+              "title": "Abuse of power"
+            },
+            {
+              "ns": 0,
+              "title": "Academic Skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Achintya Bheda Abheda"
+            },
+            {
+              "ns": 0,
+              "title": "Action (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Action theory (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Activism"
+            },
+            {
+              "ns": 0,
+              "title": "Adam Smith"
+            },
+            {
+              "ns": 0,
+              "title": "Advaita Vedanta"
+            },
+            {
+              "ns": 0,
+              "title": "Advocacy"
+            },
+            {
+              "ns": 0,
+              "title": "Aesthetic emotions"
+            },
+            {
+              "ns": 0,
+              "title": "Aesthetics"
+            },
+            {
+              "ns": 0,
+              "title": "African philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Africana philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Afterlife"
+            },
+            {
+              "ns": 0,
+              "title": "Age of Enlightenment"
+            },
+            {
+              "ns": 0,
+              "title": "Agency (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Agnotology"
+            },
+            {
+              "ns": 0,
+              "title": "Agrarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Agriculturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Ajñana"
+            },
+            {
+              "ns": 0,
+              "title": "Al-Farabi"
+            },
+            {
+              "ns": 0,
+              "title": "Al-Ghazali"
+            },
+            {
+              "ns": 0,
+              "title": "Al-Mawardi"
+            },
+            {
+              "ns": 0,
+              "title": "Alain Badiou"
+            },
+            {
+              "ns": 0,
+              "title": "Alain de Benoist"
+            },
+            {
+              "ns": 0,
+              "title": "Alasdair MacIntyre"
+            },
+            {
+              "ns": 0,
+              "title": "Albert Camus"
+            },
+            {
+              "ns": 0,
+              "title": "Aleksandr Dugin"
+            },
+            {
+              "ns": 0,
+              "title": "Alexandre Kojève"
+            },
+            {
+              "ns": 0,
+              "title": "Alexandre Koyré"
+            },
+            {
+              "ns": 0,
+              "title": "Alexis de Tocqueville"
+            },
+            {
+              "ns": 0,
+              "title": "Ali Shariati"
+            },
+            {
+              "ns": 0,
+              "title": "Alterity"
+            },
+            {
+              "ns": 0,
+              "title": "Always already"
+            },
+            {
+              "ns": 0,
+              "title": "American philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Analects"
+            },
+            {
+              "ns": 0,
+              "title": "Analytic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Analytical Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Analytical feminism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchist communism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarcho-capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarcho-syndicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Anarchy (international relations)"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient China"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Chinese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Egyptian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greek"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Greek philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient India"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient Roman philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient history"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient period"
+            },
+            {
+              "ns": 0,
+              "title": "Ancient philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Anekantavada"
+            },
+            {
+              "ns": 0,
+              "title": "Angst"
+            },
+            {
+              "ns": 0,
+              "title": "Anomie"
+            },
+            {
+              "ns": 0,
+              "title": "Anthropocentric"
+            },
+            {
+              "ns": 0,
+              "title": "Anti-realism"
+            },
+            {
+              "ns": 0,
+              "title": "Antihumanism"
+            },
+            {
+              "ns": 0,
+              "title": "Antonio Gramsci"
+            },
+            {
+              "ns": 0,
+              "title": "Antonio Negri"
+            },
+            {
+              "ns": 0,
+              "title": "Apollonian and Dionysian"
+            },
+            {
+              "ns": 0,
+              "title": "Applied ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Applied philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Aristocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Aristotelianism"
+            },
+            {
+              "ns": 0,
+              "title": "Aristotle"
+            },
+            {
+              "ns": 0,
+              "title": "Arnold Gehlen"
+            },
+            {
+              "ns": 0,
+              "title": "Arthashastra"
+            },
+            {
+              "ns": 0,
+              "title": "Arthur Schopenhauer"
+            },
+            {
+              "ns": 0,
+              "title": "Atomism"
+            },
+            {
+              "ns": 0,
+              "title": "Auguste Comte"
+            },
+            {
+              "ns": 0,
+              "title": "Augustine"
+            },
+            {
+              "ns": 0,
+              "title": "Augustine of Hippo"
+            },
+            {
+              "ns": 0,
+              "title": "Augustinianism"
+            },
+            {
+              "ns": 0,
+              "title": "Australian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Authenticity (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Authoritarian conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Authoritarian regimes"
+            },
+            {
+              "ns": 0,
+              "title": "Authoritarian state"
+            },
+            {
+              "ns": 0,
+              "title": "Authoritarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Authority"
+            },
+            {
+              "ns": 0,
+              "title": "Autocracies"
+            },
+            {
+              "ns": 0,
+              "title": "Autocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Autonomy"
+            },
+            {
+              "ns": 0,
+              "title": "Avempace"
+            },
+            {
+              "ns": 0,
+              "title": "Averroes"
+            },
+            {
+              "ns": 0,
+              "title": "Averroism"
+            },
+            {
+              "ns": 0,
+              "title": "Avicenna"
+            },
+            {
+              "ns": 0,
+              "title": "Avicennism"
+            },
+            {
+              "ns": 0,
+              "title": "Aztec philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "B. F. Skinner"
+            },
+            {
+              "ns": 0,
+              "title": "B. R. Ambedkar"
+            },
+            {
+              "ns": 0,
+              "title": "Balance of nature"
+            },
+            {
+              "ns": 0,
+              "title": "Balance of power (international relations)"
+            },
+            {
+              "ns": 0,
+              "title": "Baruch Spinoza"
+            },
+            {
+              "ns": 0,
+              "title": "Behaviorism"
+            },
+            {
+              "ns": 0,
+              "title": "Being in itself"
+            },
+            {
+              "ns": 0,
+              "title": "Bellum omnium contra omnes"
+            },
+            {
+              "ns": 0,
+              "title": "Benedetto Croce"
+            },
+            {
+              "ns": 0,
+              "title": "Benjamin Constant"
+            },
+            {
+              "ns": 0,
+              "title": "Benjamin Franklin"
+            },
+            {
+              "ns": 0,
+              "title": "Benjamin Tucker"
+            },
+            {
+              "ns": 0,
+              "title": "Bernard Stiegler"
+            },
+            {
+              "ns": 0,
+              "title": "Bertrand Russell"
+            },
+            {
+              "ns": 0,
+              "title": "Bhedabheda"
+            },
+            {
+              "ns": 0,
+              "title": "Binary opposition"
+            },
+            {
+              "ns": 0,
+              "title": "Body politic"
+            },
+            {
+              "ns": 0,
+              "title": "Boredom"
+            },
+            {
+              "ns": 0,
+              "title": "Bottom-up and top-down approaches"
+            },
+            {
+              "ns": 0,
+              "title": "British idealism"
+            },
+            {
+              "ns": 0,
+              "title": "British philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Bruno Latour"
+            },
+            {
+              "ns": 0,
+              "title": "Budapest School"
+            },
+            {
+              "ns": 0,
+              "title": "Buddhist"
+            },
+            {
+              "ns": 0,
+              "title": "Buddhist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Buddhist socialism"
+            },
+            {
+              "ns": 0,
+              "title": "Bureaucracy"
+            },
+            {
+              "ns": 0,
+              "title": "Byung-Chul Han"
+            },
+            {
+              "ns": 0,
+              "title": "Byzantine philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Caliphates"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Carl Schmitt"
+            },
+            {
+              "ns": 0,
+              "title": "Cartesianism"
+            },
+            {
+              "ns": 0,
+              "title": "Caste system in India"
+            },
+            {
+              "ns": 0,
+              "title": "Catherine Malabou"
+            },
+            {
+              "ns": 0,
+              "title": "Catholic social teaching"
+            },
+            {
+              "ns": 0,
+              "title": "Centrism"
+            },
+            {
+              "ns": 0,
+              "title": "Cesare Beccaria"
+            },
+            {
+              "ns": 0,
+              "title": "Chan Buddhism"
+            },
+            {
+              "ns": 0,
+              "title": "Chanakya"
+            },
+            {
+              "ns": 0,
+              "title": "Chantal Mouffe"
+            },
+            {
+              "ns": 0,
+              "title": "Charismatic authority"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Fourier"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Maurras"
+            },
+            {
+              "ns": 0,
+              "title": "Charles Taylor (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Charvaka"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Chinese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Christian democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Christian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Christian world"
+            },
+            {
+              "ns": 0,
+              "title": "Christopher Lasch"
+            },
+            {
+              "ns": 0,
+              "title": "Cicero"
+            },
+            {
+              "ns": 0,
+              "title": "Citizenship"
+            },
+            {
+              "ns": 0,
+              "title": "City-states"
+            },
+            {
+              "ns": 0,
+              "title": "Civic virtue"
+            },
+            {
+              "ns": 0,
+              "title": "Civil liberties"
+            },
+            {
+              "ns": 0,
+              "title": "Civilization and Its Discontents"
+            },
+            {
+              "ns": 0,
+              "title": "Clash of Civilizations"
+            },
+            {
+              "ns": 0,
+              "title": "Class struggle"
+            },
+            {
+              "ns": 0,
+              "title": "Class system"
+            },
+            {
+              "ns": 0,
+              "title": "Classical Realism"
+            },
+            {
+              "ns": 0,
+              "title": "Classical liberalism"
+            },
+            {
+              "ns": 0,
+              "title": "Classical utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Claude Adrien Helvétius"
+            },
+            {
+              "ns": 0,
+              "title": "Claude Lévi-Strauss"
+            },
+            {
+              "ns": 0,
+              "title": "Climate change"
+            },
+            {
+              "ns": 0,
+              "title": "Coercion"
+            },
+            {
+              "ns": 0,
+              "title": "Coherentism"
+            },
+            {
+              "ns": 0,
+              "title": "Collective defense"
+            },
+            {
+              "ns": 0,
+              "title": "Collective ownership"
+            },
+            {
+              "ns": 0,
+              "title": "Collectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Collectivism and individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Collectivist anarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Colonialism"
+            },
+            {
+              "ns": 0,
+              "title": "Common good"
+            },
+            {
+              "ns": 0,
+              "title": "Common sense"
+            },
+            {
+              "ns": 0,
+              "title": "Communication"
+            },
+            {
+              "ns": 0,
+              "title": "Communism"
+            },
+            {
+              "ns": 0,
+              "title": "Communist revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Communitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Compatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Conceptual analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Conceptual model"
+            },
+            {
+              "ns": 0,
+              "title": "Conceptualism"
+            },
+            {
+              "ns": 0,
+              "title": "Confederalism"
+            },
+            {
+              "ns": 0,
+              "title": "Conflict resolution"
+            },
+            {
+              "ns": 0,
+              "title": "Conflict theories"
+            },
+            {
+              "ns": 0,
+              "title": "Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Confucius"
+            },
+            {
+              "ns": 0,
+              "title": "Consent"
+            },
+            {
+              "ns": 0,
+              "title": "Consent of the governed"
+            },
+            {
+              "ns": 0,
+              "title": "Consequentialism"
+            },
+            {
+              "ns": 0,
+              "title": "Conservatism"
+            },
+            {
+              "ns": 0,
+              "title": "Constitution"
+            },
+            {
+              "ns": 0,
+              "title": "Constitutional democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Contemporary philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Continental philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Contractarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Contractualism"
+            },
+            {
+              "ns": 0,
+              "title": "Convention (norm)"
+            },
+            {
+              "ns": 0,
+              "title": "Copyright"
+            },
+            {
+              "ns": 0,
+              "title": "Cornelius Castoriadis"
+            },
+            {
+              "ns": 0,
+              "title": "Corporatism"
+            },
+            {
+              "ns": 0,
+              "title": "Correctional institution"
+            },
+            {
+              "ns": 0,
+              "title": "Cosmopolitanism"
+            },
+            {
+              "ns": 0,
+              "title": "Counterculture"
+            },
+            {
+              "ns": 0,
+              "title": "Crime"
+            },
+            {
+              "ns": 0,
+              "title": "Critical rationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Critical theory"
+            },
+            {
+              "ns": 0,
+              "title": "Critique"
+            },
+            {
+              "ns": 0,
+              "title": "Critique of political economy"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural critic"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural heritage"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural pessimism"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural relativists"
+            },
+            {
+              "ns": 0,
+              "title": "Culturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Culture"
+            },
+            {
+              "ns": 0,
+              "title": "Customary law"
+            },
+            {
+              "ns": 0,
+              "title": "Cynicism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Cyrenaics"
+            },
+            {
+              "ns": 0,
+              "title": "Czech philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Dan Zahavi"
+            },
+            {
+              "ns": 0,
+              "title": "Danish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Dante Alighieri"
+            },
+            {
+              "ns": 0,
+              "title": "Dasein"
+            },
+            {
+              "ns": 0,
+              "title": "David Hume"
+            },
+            {
+              "ns": 0,
+              "title": "De Officiis"
+            },
+            {
+              "ns": 0,
+              "title": "De re publica"
+            },
+            {
+              "ns": 0,
+              "title": "Death drive"
+            },
+            {
+              "ns": 0,
+              "title": "Decentralized"
+            },
+            {
+              "ns": 0,
+              "title": "Deconstruction"
+            },
+            {
+              "ns": 0,
+              "title": "Deep ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Democracies"
+            },
+            {
+              "ns": 0,
+              "title": "Democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Democracy in America"
+            },
+            {
+              "ns": 0,
+              "title": "Deontology"
+            },
+            {
+              "ns": 0,
+              "title": "Determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Dictator"
+            },
+            {
+              "ns": 0,
+              "title": "Dictatorship"
+            },
+            {
+              "ns": 0,
+              "title": "Dieter Henrich"
+            },
+            {
+              "ns": 0,
+              "title": "Difference (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Différance"
+            },
+            {
+              "ns": 0,
+              "title": "Direct democracies"
+            },
+            {
+              "ns": 0,
+              "title": "Disagreement (epistemology)"
+            },
+            {
+              "ns": 0,
+              "title": "Discourse"
+            },
+            {
+              "ns": 0,
+              "title": "Discrimination"
+            },
+            {
+              "ns": 0,
+              "title": "Disobedience"
+            },
+            {
+              "ns": 0,
+              "title": "Dispositif"
+            },
+            {
+              "ns": 0,
+              "title": "Dispositio"
+            },
+            {
+              "ns": 0,
+              "title": "Distributism"
+            },
+            {
+              "ns": 0,
+              "title": "Distributive justice"
+            },
+            {
+              "ns": 0,
+              "title": "Divine right of kings"
+            },
+            {
+              "ns": 0,
+              "title": "Divine will"
+            },
+            {
+              "ns": 0,
+              "title": "Division of labor"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Duty"
+            },
+            {
+              "ns": 0,
+              "title": "Duḥkha"
+            },
+            {
+              "ns": 0,
+              "title": "Dvaita Vedanta"
+            },
+            {
+              "ns": 0,
+              "title": "Early modern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ecocentrism"
+            },
+            {
+              "ns": 0,
+              "title": "Economic inequality"
+            },
+            {
+              "ns": 0,
+              "title": "Economic materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Ecosystem"
+            },
+            {
+              "ns": 0,
+              "title": "Edith Stein"
+            },
+            {
+              "ns": 0,
+              "title": "Edmund Burke"
+            },
+            {
+              "ns": 0,
+              "title": "Edmund Husserl"
+            },
+            {
+              "ns": 0,
+              "title": "Edo neo-Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Eduard Bernstein"
+            },
+            {
+              "ns": 0,
+              "title": "Education"
+            },
+            {
+              "ns": 0,
+              "title": "Egalitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Eleatics"
+            },
+            {
+              "ns": 0,
+              "title": "Election"
+            },
+            {
+              "ns": 0,
+              "title": "Elements of the Philosophy of Right"
+            },
+            {
+              "ns": 0,
+              "title": "Eliminative materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Elite"
+            },
+            {
+              "ns": 0,
+              "title": "Elite theory"
+            },
+            {
+              "ns": 0,
+              "title": "Elitism"
+            },
+            {
+              "ns": 0,
+              "title": "Emancipation"
+            },
+            {
+              "ns": 0,
+              "title": "Emergentism"
+            },
+            {
+              "ns": 0,
+              "title": "Emil Cioran"
+            },
+            {
+              "ns": 0,
+              "title": "Emmanuel Levinas"
+            },
+            {
+              "ns": 0,
+              "title": "Emotion regime"
+            },
+            {
+              "ns": 0,
+              "title": "Empirical"
+            },
+            {
+              "ns": 0,
+              "title": "Empiricism"
+            },
+            {
+              "ns": 0,
+              "title": "End in itself"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental degradation"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental justice"
+            },
+            {
+              "ns": 0,
+              "title": "Environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Epicureanism"
+            },
+            {
+              "ns": 0,
+              "title": "Epiphenomenalism"
+            },
+            {
+              "ns": 0,
+              "title": "Epistemological particularism"
+            },
+            {
+              "ns": 0,
+              "title": "Epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Equal opportunity"
+            },
+            {
+              "ns": 0,
+              "title": "Equality before the law"
+            },
+            {
+              "ns": 0,
+              "title": "Equality of opportunity"
+            },
+            {
+              "ns": 0,
+              "title": "Equality of outcome"
+            },
+            {
+              "ns": 0,
+              "title": "Erasmus"
+            },
+            {
+              "ns": 0,
+              "title": "Eretrian school"
+            },
+            {
+              "ns": 0,
+              "title": "Eric Voegelin"
+            },
+            {
+              "ns": 0,
+              "title": "Erich Fromm"
+            },
+            {
+              "ns": 0,
+              "title": "Ernest Renan"
+            },
+            {
+              "ns": 0,
+              "title": "Ernesto Laclau"
+            },
+            {
+              "ns": 0,
+              "title": "Ernst Cassirer"
+            },
+            {
+              "ns": 0,
+              "title": "Eternal law"
+            },
+            {
+              "ns": 0,
+              "title": "Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Ethiopian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Event (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Executive power"
+            },
+            {
+              "ns": 0,
+              "title": "Existence precedes essence"
+            },
+            {
+              "ns": 0,
+              "title": "Existential crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Existentialism"
+            },
+            {
+              "ns": 0,
+              "title": "Expansionism"
+            },
+            {
+              "ns": 0,
+              "title": "Experimental philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Experimentation"
+            },
+            {
+              "ns": 0,
+              "title": "Extremism"
+            },
+            {
+              "ns": 0,
+              "title": "Facticity"
+            },
+            {
+              "ns": 0,
+              "title": "Fake news"
+            },
+            {
+              "ns": 0,
+              "title": "Falsifiability"
+            },
+            {
+              "ns": 0,
+              "title": "Familialism"
+            },
+            {
+              "ns": 0,
+              "title": "Family values"
+            },
+            {
+              "ns": 0,
+              "title": "Fascism"
+            },
+            {
+              "ns": 0,
+              "title": "Federalism"
+            },
+            {
+              "ns": 0,
+              "title": "Feminism"
+            },
+            {
+              "ns": 0,
+              "title": "Feminism in France"
+            },
+            {
+              "ns": 0,
+              "title": "Feminist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Feminist political theory"
+            },
+            {
+              "ns": 0,
+              "title": "Feudalism"
+            },
+            {
+              "ns": 0,
+              "title": "Fideism"
+            },
+            {
+              "ns": 0,
+              "title": "Film studies"
+            },
+            {
+              "ns": 0,
+              "title": "Formalism (art)"
+            },
+            {
+              "ns": 0,
+              "title": "Forms of government"
+            },
+            {
+              "ns": 0,
+              "title": "Foundationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Francesco Guicciardini"
+            },
+            {
+              "ns": 0,
+              "title": "Francis Fukuyama"
+            },
+            {
+              "ns": 0,
+              "title": "Francisco Suárez"
+            },
+            {
+              "ns": 0,
+              "title": "Frankfurt School"
+            },
+            {
+              "ns": 0,
+              "title": "Frantz Fanon"
+            },
+            {
+              "ns": 0,
+              "title": "François Laruelle"
+            },
+            {
+              "ns": 0,
+              "title": "Fredric Jameson"
+            },
+            {
+              "ns": 0,
+              "title": "Free market"
+            },
+            {
+              "ns": 0,
+              "title": "Free will"
+            },
+            {
+              "ns": 0,
+              "title": "Freedom"
+            },
+            {
+              "ns": 0,
+              "title": "Freedom of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Freedom of speech"
+            },
+            {
+              "ns": 0,
+              "title": "French Nietzscheanism"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "French philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Freudo-Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Adolf Trendelenburg"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Engels"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Hayek"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Nietzsche"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Schleiermacher"
+            },
+            {
+              "ns": 0,
+              "title": "Friedrich Wilhelm Joseph Schelling"
+            },
+            {
+              "ns": 0,
+              "title": "Frédéric Bastiat"
+            },
+            {
+              "ns": 0,
+              "title": "Functionalism (philosophy of mind)"
+            },
+            {
+              "ns": 0,
+              "title": "Fundamental ontology"
+            },
+            {
+              "ns": 0,
+              "title": "Félix Guattari"
+            },
+            {
+              "ns": 0,
+              "title": "Gabriel Marcel"
+            },
+            {
+              "ns": 0,
+              "title": "Gaetano Mosca"
+            },
+            {
+              "ns": 0,
+              "title": "Gaston Bachelard"
+            },
+            {
+              "ns": 0,
+              "title": "Gaze"
+            },
+            {
+              "ns": 0,
+              "title": "Gemistos Plethon"
+            },
+            {
+              "ns": 0,
+              "title": "Gender"
+            },
+            {
+              "ns": 0,
+              "title": "Gender Trouble"
+            },
+            {
+              "ns": 0,
+              "title": "Genealogy (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "General will"
+            },
+            {
+              "ns": 0,
+              "title": "Georg Simmel"
+            },
+            {
+              "ns": 0,
+              "title": "Georg Wilhelm Friedrich Hegel"
+            },
+            {
+              "ns": 0,
+              "title": "George Santayana"
+            },
+            {
+              "ns": 0,
+              "title": "Georges Bataille"
+            },
+            {
+              "ns": 0,
+              "title": "Georges Canguilhem"
+            },
+            {
+              "ns": 0,
+              "title": "Georges Sorel"
+            },
+            {
+              "ns": 0,
+              "title": "Germaine de Staël"
+            },
+            {
+              "ns": 0,
+              "title": "German idealism"
+            },
+            {
+              "ns": 0,
+              "title": "German philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Gerontocracy"
+            },
+            {
+              "ns": 0,
+              "title": "Giambattista Vico"
+            },
+            {
+              "ns": 0,
+              "title": "Gilbert Simondon"
+            },
+            {
+              "ns": 0,
+              "title": "Gilles Deleuze"
+            },
+            {
+              "ns": 0,
+              "title": "Giorgio Agamben"
+            },
+            {
+              "ns": 0,
+              "title": "Giovanni Gentile"
+            },
+            {
+              "ns": 0,
+              "title": "Giuseppe Mazzini"
+            },
+            {
+              "ns": 0,
+              "title": "Goal"
+            },
+            {
+              "ns": 0,
+              "title": "God is dead"
+            },
+            {
+              "ns": 0,
+              "title": "Gottfried Wilhelm Leibniz"
+            },
+            {
+              "ns": 0,
+              "title": "Governance"
+            },
+            {
+              "ns": 0,
+              "title": "Government"
+            },
+            {
+              "ns": 0,
+              "title": "Graham Harman"
+            },
+            {
+              "ns": 0,
+              "title": "Group decision-making"
+            },
+            {
+              "ns": 0,
+              "title": "Gustave Le Bon"
+            },
+            {
+              "ns": 0,
+              "title": "Guy Debord"
+            },
+            {
+              "ns": 0,
+              "title": "György Lukács"
+            },
+            {
+              "ns": 0,
+              "title": "Habitus (sociology)"
+            },
+            {
+              "ns": 0,
+              "title": "Han Fei"
+            },
+            {
+              "ns": 0,
+              "title": "Hannah Arendt"
+            },
+            {
+              "ns": 0,
+              "title": "Hans-Georg Gadamer"
+            },
+            {
+              "ns": 0,
+              "title": "Hans-Hermann Hoppe"
+            },
+            {
+              "ns": 0,
+              "title": "Hans Jonas"
+            },
+            {
+              "ns": 0,
+              "title": "Happiness"
+            },
+            {
+              "ns": 0,
+              "title": "Hard determinism"
+            },
+            {
+              "ns": 0,
+              "title": "Hard incompatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Harvey Mansfield"
+            },
+            {
+              "ns": 0,
+              "title": "Hauntology"
+            },
+            {
+              "ns": 0,
+              "title": "Healthcare"
+            },
+            {
+              "ns": 0,
+              "title": "Hegelianism"
+            },
+            {
+              "ns": 0,
+              "title": "Hegemony"
+            },
+            {
+              "ns": 0,
+              "title": "Heidelberg school (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Hellenistic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Henri Bergson"
+            },
+            {
+              "ns": 0,
+              "title": "Henri Lefebvre"
+            },
+            {
+              "ns": 0,
+              "title": "Henri de Saint-Simon"
+            },
+            {
+              "ns": 0,
+              "title": "Henry David Thoreau"
+            },
+            {
+              "ns": 0,
+              "title": "Henry St John, 1st Viscount Bolingbroke"
+            },
+            {
+              "ns": 0,
+              "title": "Herbert Marcuse"
+            },
+            {
+              "ns": 0,
+              "title": "Herbert Spencer"
+            },
+            {
+              "ns": 0,
+              "title": "Hermann Lotze"
+            },
+            {
+              "ns": 0,
+              "title": "Hermeneutics"
+            },
+            {
+              "ns": 0,
+              "title": "Hermeneutics of suspicion"
+            },
+            {
+              "ns": 0,
+              "title": "Hierarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Hindu nationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Hindu philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Hinduism"
+            },
+            {
+              "ns": 0,
+              "title": "Hippolyte Taine"
+            },
+            {
+              "ns": 0,
+              "title": "Historical epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Historical materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Historicism"
+            },
+            {
+              "ns": 0,
+              "title": "Historism"
+            },
+            {
+              "ns": 0,
+              "title": "History"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Finland"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Poland"
+            },
+            {
+              "ns": 0,
+              "title": "History of political thought"
+            },
+            {
+              "ns": 0,
+              "title": "Hobbes's moral and political philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Holism"
+            },
+            {
+              "ns": 0,
+              "title": "Holism in science"
+            },
+            {
+              "ns": 0,
+              "title": "Honour"
+            },
+            {
+              "ns": 0,
+              "title": "Howard Zinn"
+            },
+            {
+              "ns": 0,
+              "title": "Huayan"
+            },
+            {
+              "ns": 0,
+              "title": "Hubert Dreyfus"
+            },
+            {
+              "ns": 0,
+              "title": "Hugo Grotius"
+            },
+            {
+              "ns": 0,
+              "title": "Human nature"
+            },
+            {
+              "ns": 0,
+              "title": "Human rights"
+            },
+            {
+              "ns": 0,
+              "title": "Humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Humanities"
+            },
+            {
+              "ns": 0,
+              "title": "Hélène Cixous"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Iain Hamilton Grant"
+            },
+            {
+              "ns": 0,
+              "title": "Ibn Khaldun"
+            },
+            {
+              "ns": 0,
+              "title": "Ibn Tufayl"
+            },
+            {
+              "ns": 0,
+              "title": "Ideal type"
+            },
+            {
+              "ns": 0,
+              "title": "Idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Idealism in international relations"
+            },
+            {
+              "ns": 0,
+              "title": "Identity (social science)"
+            },
+            {
+              "ns": 0,
+              "title": "Identity formation"
+            },
+            {
+              "ns": 0,
+              "title": "Ideological criticism"
+            },
+            {
+              "ns": 0,
+              "title": "Ideology"
+            },
+            {
+              "ns": 0,
+              "title": "Ignorance"
+            },
+            {
+              "ns": 0,
+              "title": "Illuminationism"
+            },
+            {
+              "ns": 0,
+              "title": "Immanent critique"
+            },
+            {
+              "ns": 0,
+              "title": "Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Impartiality"
+            },
+            {
+              "ns": 0,
+              "title": "Imperialism"
+            },
+            {
+              "ns": 0,
+              "title": "Incompatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Indian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Indian political philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Indiana Philosophy Ontology Project"
+            },
+            {
+              "ns": 0,
+              "title": "Indigenous American philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Individualist anarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Indonesian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Institution"
+            },
+            {
+              "ns": 0,
+              "title": "Institutional discrimination"
+            },
+            {
+              "ns": 0,
+              "title": "Institutional theory of art"
+            },
+            {
+              "ns": 0,
+              "title": "Intellectual property"
+            },
+            {
+              "ns": 0,
+              "title": "Intellectuals and Society"
+            },
+            {
+              "ns": 0,
+              "title": "Interculturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Internalism and externalism"
+            },
+            {
+              "ns": 0,
+              "title": "International relations"
+            },
+            {
+              "ns": 0,
+              "title": "Interpellation (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Interpersonal relationship"
+            },
+            {
+              "ns": 0,
+              "title": "Intersubjectivity"
+            },
+            {
+              "ns": 0,
+              "title": "Invisible hand"
+            },
+            {
+              "ns": 0,
+              "title": "Ionian School (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Iranian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Irish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Irrationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Isaiah Berlin"
+            },
+            {
+              "ns": 0,
+              "title": "Islam"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic modernism"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic world"
+            },
+            {
+              "ns": 0,
+              "title": "Islamism"
+            },
+            {
+              "ns": 0,
+              "title": "Is–ought problem"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-12T21:07:34Z",
+          "lastrevid": 1391179378,
+          "length": 129892
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=23040&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:33.243707+00:00"
+}

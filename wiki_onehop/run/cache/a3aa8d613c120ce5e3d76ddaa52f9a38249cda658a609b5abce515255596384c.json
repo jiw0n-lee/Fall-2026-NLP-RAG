@@ -1,0 +1,558 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 5734,
+          "ns": 0,
+          "title": "Consequentialism",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Rehabilitation (penology)"
+            },
+            {
+              "ns": 0,
+              "title": "Relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Religious philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Renaissance humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Renaissance philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Reproduction"
+            },
+            {
+              "ns": 0,
+              "title": "Research ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Richard B. Brandt"
+            },
+            {
+              "ns": 0,
+              "title": "Rights"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Audi"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Merrihew Adams"
+            },
+            {
+              "ns": 0,
+              "title": "Robert Nozick"
+            },
+            {
+              "ns": 0,
+              "title": "Role ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Romanian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ronald Hamowy"
+            },
+            {
+              "ns": 0,
+              "title": "Rule egoism"
+            },
+            {
+              "ns": 0,
+              "title": "Rule utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Russian cosmism"
+            },
+            {
+              "ns": 0,
+              "title": "Russian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "S2CID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "SAGE Publishing"
+            },
+            {
+              "ns": 0,
+              "title": "Samkhya"
+            },
+            {
+              "ns": 0,
+              "title": "Sarvastivada"
+            },
+            {
+              "ns": 0,
+              "title": "Sautrāntika"
+            },
+            {
+              "ns": 0,
+              "title": "Scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "School of Names"
+            },
+            {
+              "ns": 0,
+              "title": "School of Naturalists"
+            },
+            {
+              "ns": 0,
+              "title": "School of the Sextii"
+            },
+            {
+              "ns": 0,
+              "title": "Science"
+            },
+            {
+              "ns": 0,
+              "title": "Scientific realism"
+            },
+            {
+              "ns": 0,
+              "title": "Scientific skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Scientism"
+            },
+            {
+              "ns": 0,
+              "title": "Scotism"
+            },
+            {
+              "ns": 0,
+              "title": "Scottish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Second Sophistic"
+            },
+            {
+              "ns": 0,
+              "title": "Secular ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Sexual ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Shelly Kagan"
+            },
+            {
+              "ns": 0,
+              "title": "Shuddhadvaita"
+            },
+            {
+              "ns": 0,
+              "title": "Sinologist"
+            },
+            {
+              "ns": 0,
+              "title": "Situational ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Social constructionism"
+            },
+            {
+              "ns": 0,
+              "title": "Social contract"
+            },
+            {
+              "ns": 0,
+              "title": "Social order"
+            },
+            {
+              "ns": 0,
+              "title": "Social philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Socialism"
+            },
+            {
+              "ns": 0,
+              "title": "Socrates"
+            },
+            {
+              "ns": 0,
+              "title": "Solipsism"
+            },
+            {
+              "ns": 0,
+              "title": "Sophist"
+            },
+            {
+              "ns": 0,
+              "title": "Spanish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Spinoza's Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Spinozism"
+            },
+            {
+              "ns": 0,
+              "title": "Stanford Encyclopedia of Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Stanford University"
+            },
+            {
+              "ns": 0,
+              "title": "State consequentialism"
+            },
+            {
+              "ns": 0,
+              "title": "State of affairs (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Stewardship"
+            },
+            {
+              "ns": 0,
+              "title": "Stoicism"
+            },
+            {
+              "ns": 0,
+              "title": "Structuralism"
+            },
+            {
+              "ns": 0,
+              "title": "Subjective idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Subjectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Suffering"
+            },
+            {
+              "ns": 0,
+              "title": "Suffering-focused ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Sufi philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Svatantrika–Prasaṅgika distinction"
+            },
+            {
+              "ns": 0,
+              "title": "Sympathy"
+            },
+            {
+              "ns": 0,
+              "title": "Systemics"
+            },
+            {
+              "ns": 0,
+              "title": "Syādvāda"
+            },
+            {
+              "ns": 0,
+              "title": "Søren Kierkegaard"
+            },
+            {
+              "ns": 0,
+              "title": "T. M. Scanlon"
+            },
+            {
+              "ns": 0,
+              "title": "Taoism"
+            },
+            {
+              "ns": 0,
+              "title": "Taoist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Ted Honderich"
+            },
+            {
+              "ns": 0,
+              "title": "Teleology"
+            },
+            {
+              "ns": 0,
+              "title": "Telos"
+            },
+            {
+              "ns": 0,
+              "title": "The Cambridge History of Ancient China"
+            },
+            {
+              "ns": 0,
+              "title": "The Methods of Ethics"
+            },
+            {
+              "ns": 0,
+              "title": "The Right and the Good"
+            },
+            {
+              "ns": 0,
+              "title": "The Stanford Encyclopedia of Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "The Theory of Moral Sentiments"
+            },
+            {
+              "ns": 0,
+              "title": "Theoretical philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Thiruvalluvar"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Aquinas"
+            },
+            {
+              "ns": 0,
+              "title": "Thomas Nagel"
+            },
+            {
+              "ns": 0,
+              "title": "Thomism"
+            },
+            {
+              "ns": 0,
+              "title": "Tiantai"
+            },
+            {
+              "ns": 0,
+              "title": "Tibetan Buddhism"
+            },
+            {
+              "ns": 0,
+              "title": "Torture"
+            },
+            {
+              "ns": 0,
+              "title": "Transactionalism"
+            },
+            {
+              "ns": 0,
+              "title": "Transcendental idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Transcendentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Trust (social science)"
+            },
+            {
+              "ns": 0,
+              "title": "Two-level utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Ubuntu philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Universal prescriptivism"
+            },
+            {
+              "ns": 0,
+              "title": "Utilitarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Utilitarianism (book)"
+            },
+            {
+              "ns": 0,
+              "title": "Utility"
+            },
+            {
+              "ns": 0,
+              "title": "Vaisheshika"
+            },
+            {
+              "ns": 0,
+              "title": "Value (ethics)"
+            },
+            {
+              "ns": 0,
+              "title": "Value pluralism"
+            },
+            {
+              "ns": 0,
+              "title": "Value theory"
+            },
+            {
+              "ns": 0,
+              "title": "Vedanta"
+            },
+            {
+              "ns": 0,
+              "title": "Vice"
+            },
+            {
+              "ns": 0,
+              "title": "Vienna Circle"
+            },
+            {
+              "ns": 0,
+              "title": "Vietnamese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Violence"
+            },
+            {
+              "ns": 0,
+              "title": "Virtue"
+            },
+            {
+              "ns": 0,
+              "title": "Virtue ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Vishishtadvaita"
+            },
+            {
+              "ns": 0,
+              "title": "Voluntary euthanasia"
+            },
+            {
+              "ns": 0,
+              "title": "Vow"
+            },
+            {
+              "ns": 0,
+              "title": "W. D. Ross"
+            },
+            {
+              "ns": 0,
+              "title": "Walter Sinnott-Armstrong"
+            },
+            {
+              "ns": 0,
+              "title": "War"
+            },
+            {
+              "ns": 0,
+              "title": "Welfarism"
+            },
+            {
+              "ns": 0,
+              "title": "Western Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Western philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Wiktionary"
+            },
+            {
+              "ns": 0,
+              "title": "William Frankena"
+            },
+            {
+              "ns": 0,
+              "title": "William Godwin"
+            },
+            {
+              "ns": 0,
+              "title": "Work ethic"
+            },
+            {
+              "ns": 0,
+              "title": "Wrongdoing"
+            },
+            {
+              "ns": 0,
+              "title": "Xuanxue"
+            },
+            {
+              "ns": 0,
+              "title": "Xun Kuang"
+            },
+            {
+              "ns": 0,
+              "title": "Xunzi (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Yangism"
+            },
+            {
+              "ns": 0,
+              "title": "Yoga Sutras of Patanjali"
+            },
+            {
+              "ns": 0,
+              "title": "Yogachara"
+            },
+            {
+              "ns": 0,
+              "title": "Yugoslav philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Zen"
+            },
+            {
+              "ns": 0,
+              "title": "Zoroastrianism"
+            },
+            {
+              "ns": 0,
+              "title": "Zurvanism"
+            },
+            {
+              "ns": 0,
+              "title": "Ājīvika"
+            },
+            {
+              "ns": 0,
+              "title": "Śūnyatā"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=5734&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=5734%7C0%7CRehabilitation_%28penology%29&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:26.187796+00:00"
+}

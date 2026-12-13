@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 60286738,
+          "ns": 0,
+          "title": "Marketing (magazine)",
+          "extract": "In the context of magazines, Marketing may refer to:\n\nMarketing (British magazine), established 1931, defunct 2016\nMarketing (Canadian magazine), which merged into Strategy in 2016\n\n\n== See also ==\nMarketing",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-04T17:50:17Z",
+          "lastrevid": 1339104104,
+          "length": 318,
+          "fullurl": "https://en.wikipedia.org/wiki/Marketing_(magazine)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Marketing_(magazine)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Marketing_(magazine)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Marketing+%28magazine%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:57:09.724714+00:00"
+}

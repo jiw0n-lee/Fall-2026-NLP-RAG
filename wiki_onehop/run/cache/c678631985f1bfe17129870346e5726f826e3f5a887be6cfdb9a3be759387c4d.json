@@ -1,0 +1,2021 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "6880483|0|Science_of_reading",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 6880483,
+          "ns": 0,
+          "title": "Philosophy of mind",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Hermeneutics"
+            },
+            {
+              "ns": 0,
+              "title": "Herodotus"
+            },
+            {
+              "ns": 0,
+              "title": "Heterophenomenology"
+            },
+            {
+              "ns": 0,
+              "title": "Higher-order theories of consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Higher consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Hilary Putnam"
+            },
+            {
+              "ns": 0,
+              "title": "Hindu philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Historicism"
+            },
+            {
+              "ns": 0,
+              "title": "History and philosophy of science"
+            },
+            {
+              "ns": 0,
+              "title": "History of evolutionary psychology"
+            },
+            {
+              "ns": 0,
+              "title": "History of evolutionary thought"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Finland"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy in Poland"
+            },
+            {
+              "ns": 0,
+              "title": "Holism"
+            },
+            {
+              "ns": 0,
+              "title": "Hologenome theory of evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Holonomic brain theory"
+            },
+            {
+              "ns": 0,
+              "title": "How the Self Controls Its Brain"
+            },
+            {
+              "ns": 0,
+              "title": "Huayan"
+            },
+            {
+              "ns": 0,
+              "title": "Human body"
+            },
+            {
+              "ns": 0,
+              "title": "Human bonding"
+            },
+            {
+              "ns": 0,
+              "title": "Human evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Human female sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Human intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Human male sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Human mating strategies"
+            },
+            {
+              "ns": 0,
+              "title": "Human multitasking"
+            },
+            {
+              "ns": 0,
+              "title": "Human sexual activity"
+            },
+            {
+              "ns": 0,
+              "title": "Human sexuality"
+            },
+            {
+              "ns": 0,
+              "title": "Humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Human–animal communication"
+            },
+            {
+              "ns": 0,
+              "title": "Human–computer interaction"
+            },
+            {
+              "ns": 0,
+              "title": "Hypostatic abstraction"
+            },
+            {
+              "ns": 0,
+              "title": "Hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Hypothetico-deductive model"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Ian Hacking"
+            },
+            {
+              "ns": 0,
+              "title": "Idea"
+            },
+            {
+              "ns": 0,
+              "title": "Idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Identity (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Ignoramus et ignorabimus"
+            },
+            {
+              "ns": 0,
+              "title": "Illuminationism"
+            },
+            {
+              "ns": 0,
+              "title": "Illusion"
+            },
+            {
+              "ns": 0,
+              "title": "Illusionism (philosophy of mind)"
+            },
+            {
+              "ns": 0,
+              "title": "Immanuel Kant"
+            },
+            {
+              "ns": 0,
+              "title": "Imprinted brain hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Imre Lakatos"
+            },
+            {
+              "ns": 0,
+              "title": "Inbreeding avoidance"
+            },
+            {
+              "ns": 0,
+              "title": "Incest taboo"
+            },
+            {
+              "ns": 0,
+              "title": "Inclusive fitness in humans"
+            },
+            {
+              "ns": 0,
+              "title": "Incompatibilism"
+            },
+            {
+              "ns": 0,
+              "title": "Indeterminism"
+            },
+            {
+              "ns": 0,
+              "title": "Index of sociopolitical thinkers"
+            },
+            {
+              "ns": 0,
+              "title": "Indian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Indiana Philosophy Ontology Project"
+            },
+            {
+              "ns": 0,
+              "title": "Indigenous American philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Indonesian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Indriya"
+            },
+            {
+              "ns": 0,
+              "title": "Inductionism"
+            },
+            {
+              "ns": 0,
+              "title": "Inductive reasoning"
+            },
+            {
+              "ns": 0,
+              "title": "Information"
+            },
+            {
+              "ns": 0,
+              "title": "Inquiry"
+            },
+            {
+              "ns": 0,
+              "title": "Institutional theory of art"
+            },
+            {
+              "ns": 0,
+              "title": "Instrumentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Integrated information theory"
+            },
+            {
+              "ns": 0,
+              "title": "Intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Intension"
+            },
+            {
+              "ns": 0,
+              "title": "Intention"
+            },
+            {
+              "ns": 0,
+              "title": "Intentionality"
+            },
+            {
+              "ns": 0,
+              "title": "Interactionism (philosophy of mind)"
+            },
+            {
+              "ns": 0,
+              "title": "Internalism and externalism"
+            },
+            {
+              "ns": 0,
+              "title": "Internet Encyclopedia of Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Intertheoretic reduction"
+            },
+            {
+              "ns": 0,
+              "title": "Introspection"
+            },
+            {
+              "ns": 0,
+              "title": "Introspection illusion"
+            },
+            {
+              "ns": 0,
+              "title": "Intuition"
+            },
+            {
+              "ns": 0,
+              "title": "Inverted spectrum"
+            },
+            {
+              "ns": 0,
+              "title": "Ionian School (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Iranian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Irish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Isaac Newton"
+            },
+            {
+              "ns": 0,
+              "title": "Islamic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Italian idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Italian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "J. J. C. Smart"
+            },
+            {
+              "ns": 0,
+              "title": "J. L. Austin"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Jacques Maritain"
+            },
+            {
+              "ns": 0,
+              "title": "Jacy Reese Anthis"
+            },
+            {
+              "ns": 0,
+              "title": "Jaegwon Kim"
+            },
+            {
+              "ns": 0,
+              "title": "Jain philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Japanese philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Jean-Paul Sartre"
+            },
+            {
+              "ns": 0,
+              "title": "Jerry Fodor"
+            },
+            {
+              "ns": 0,
+              "title": "Jewish philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "John Carew Eccles"
+            },
+            {
+              "ns": 0,
+              "title": "John Cottingham"
+            },
+            {
+              "ns": 0,
+              "title": "John Eccles (neurophysiologist)"
+            },
+            {
+              "ns": 0,
+              "title": "John Locke"
+            },
+            {
+              "ns": 0,
+              "title": "John Polkinghorne"
+            },
+            {
+              "ns": 0,
+              "title": "John Rawls"
+            },
+            {
+              "ns": 0,
+              "title": "John Searle"
+            },
+            {
+              "ns": 0,
+              "title": "John Worrall (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph Agassi"
+            },
+            {
+              "ns": 0,
+              "title": "Joseph Levine (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Journal of Consciousness Studies"
+            },
+            {
+              "ns": 0,
+              "title": "Joy"
+            },
+            {
+              "ns": 0,
+              "title": "Judeo-Islamic philosophies (800–1400)"
+            },
+            {
+              "ns": 0,
+              "title": "Julian Jaynes"
+            },
+            {
+              "ns": 0,
+              "title": "Jurisprudence"
+            },
+            {
+              "ns": 0,
+              "title": "Kalam"
+            },
+            {
+              "ns": 0,
+              "title": "Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Karl H. Pribram"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Pearson"
+            },
+            {
+              "ns": 0,
+              "title": "Karl Popper"
+            },
+            {
+              "ns": 0,
+              "title": "Keith Frankish"
+            },
+            {
+              "ns": 0,
+              "title": "Kenneth M. Sayre"
+            },
+            {
+              "ns": 0,
+              "title": "Kin recognition"
+            },
+            {
+              "ns": 0,
+              "title": "Kin selection"
+            },
+            {
+              "ns": 0,
+              "title": "Knowledge argument"
+            },
+            {
+              "ns": 0,
+              "title": "Kokugaku"
+            },
+            {
+              "ns": 0,
+              "title": "Korean Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Korean philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Krausism"
+            },
+            {
+              "ns": 0,
+              "title": "Kurt Koffka"
+            },
+            {
+              "ns": 0,
+              "title": "Kyoto School"
+            },
+            {
+              "ns": 0,
+              "title": "Lamarckism"
+            },
+            {
+              "ns": 0,
+              "title": "Land art"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape architecture"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape assessment"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape painting"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape photography"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape planning"
+            },
+            {
+              "ns": 0,
+              "title": "Language acquisition"
+            },
+            {
+              "ns": 0,
+              "title": "Language of thought hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Larry Laudan"
+            },
+            {
+              "ns": 0,
+              "title": "Lawrence Weiskrantz"
+            },
+            {
+              "ns": 0,
+              "title": "Lead–crime hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Legal positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Legalism (Chinese philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Libertarianism (metaphysics)"
+            },
+            {
+              "ns": 0,
+              "title": "Linguistics"
+            },
+            {
+              "ns": 0,
+              "title": "List of Slovene philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental degrees"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental journals"
+            },
+            {
+              "ns": 0,
+              "title": "List of epistemologists"
+            },
+            {
+              "ns": 0,
+              "title": "List of ethicists"
+            },
+            {
+              "ns": 0,
+              "title": "List of evolutionary psychologists"
+            },
+            {
+              "ns": 0,
+              "title": "List of logicians"
+            },
+            {
+              "ns": 0,
+              "title": "List of metaphysicians"
+            },
+            {
+              "ns": 0,
+              "title": "List of natural history museums"
+            },
+            {
+              "ns": 0,
+              "title": "List of philosophers of art"
+            },
+            {
+              "ns": 0,
+              "title": "List of philosophers of mind"
+            },
+            {
+              "ns": 0,
+              "title": "List of philosophers of religion"
+            },
+            {
+              "ns": 0,
+              "title": "List of philosophers of science"
+            },
+            {
+              "ns": 0,
+              "title": "Lists of philosophers"
+            },
+            {
+              "ns": 0,
+              "title": "Literature"
+            },
+            {
+              "ns": 0,
+              "title": "Locked-in syndrome"
+            },
+            {
+              "ns": 0,
+              "title": "Logic"
+            },
+            {
+              "ns": 0,
+              "title": "Logical consequence"
+            },
+            {
+              "ns": 0,
+              "title": "Logical positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Logical positivists"
+            },
+            {
+              "ns": 0,
+              "title": "Logical truth"
+            },
+            {
+              "ns": 0,
+              "title": "Ludwig Wittgenstein"
+            },
+            {
+              "ns": 0,
+              "title": "Madhyamaka"
+            },
+            {
+              "ns": 0,
+              "title": "Male intrasexual competition"
+            },
+            {
+              "ns": 0,
+              "title": "Mario Bunge"
+            },
+            {
+              "ns": 0,
+              "title": "Mark Rowlands"
+            },
+            {
+              "ns": 0,
+              "title": "Martin Heidegger"
+            },
+            {
+              "ns": 0,
+              "title": "Marvin Minsky"
+            },
+            {
+              "ns": 0,
+              "title": "Marxist philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Mate choice"
+            },
+            {
+              "ns": 0,
+              "title": "Mate guarding in humans"
+            },
+            {
+              "ns": 0,
+              "title": "Materialism"
+            },
+            {
+              "ns": 0,
+              "title": "Maternal bond"
+            },
+            {
+              "ns": 0,
+              "title": "Maternal deprivation"
+            },
+            {
+              "ns": 0,
+              "title": "Mating preferences"
+            },
+            {
+              "ns": 0,
+              "title": "Matter"
+            },
+            {
+              "ns": 0,
+              "title": "Matter and Memory"
+            },
+            {
+              "ns": 0,
+              "title": "Maurice Merleau-Ponty"
+            },
+            {
+              "ns": 0,
+              "title": "Max Planck"
+            },
+            {
+              "ns": 0,
+              "title": "Max Velmans"
+            },
+            {
+              "ns": 0,
+              "title": "Max Wertheimer"
+            },
+            {
+              "ns": 0,
+              "title": "Mazdakism"
+            },
+            {
+              "ns": 0,
+              "title": "Measurement"
+            },
+            {
+              "ns": 0,
+              "title": "Media naturalness theory"
+            },
+            {
+              "ns": 0,
+              "title": "Medicine"
+            },
+            {
+              "ns": 0,
+              "title": "Medieval philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Megarian school"
+            },
+            {
+              "ns": 0,
+              "title": "Memetics"
+            },
+            {
+              "ns": 0,
+              "title": "Memory"
+            },
+            {
+              "ns": 0,
+              "title": "Mental content"
+            },
+            {
+              "ns": 0,
+              "title": "Mental disorders and gender"
+            },
+            {
+              "ns": 0,
+              "title": "Mental event"
+            },
+            {
+              "ns": 0,
+              "title": "Mental function"
+            },
+            {
+              "ns": 0,
+              "title": "Mental image"
+            },
+            {
+              "ns": 0,
+              "title": "Mental processes"
+            },
+            {
+              "ns": 0,
+              "title": "Mental properties"
+            },
+            {
+              "ns": 0,
+              "title": "Mental property"
+            },
+            {
+              "ns": 0,
+              "title": "Mental representation"
+            },
+            {
+              "ns": 0,
+              "title": "Mental state"
+            },
+            {
+              "ns": 0,
+              "title": "Mental substance"
+            },
+            {
+              "ns": 0,
+              "title": "Meta-ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphilosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysical naturalism"
+            },
+            {
+              "ns": 0,
+              "title": "Metaphysics"
+            },
+            {
+              "ns": 0,
+              "title": "Metapsychology"
+            },
+            {
+              "ns": 0,
+              "title": "Methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Friedman (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Gazzaniga"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Graziano"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Polanyi"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Tye (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Eastern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Middle Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Mill's methods"
+            },
+            {
+              "ns": 0,
+              "title": "Mind"
+            },
+            {
+              "ns": 0,
+              "title": "Mind-blindness"
+            },
+            {
+              "ns": 0,
+              "title": "Mind-body dualism"
+            },
+            {
+              "ns": 0,
+              "title": "Mind (journal)"
+            },
+            {
+              "ns": 0,
+              "title": "Mind in Eastern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Mind–body dualism"
+            },
+            {
+              "ns": 0,
+              "title": "Mind–body problem"
+            },
+            {
+              "ns": 0,
+              "title": "Minimally conscious state"
+            },
+            {
+              "ns": 0,
+              "title": "Missing heritability problem"
+            },
+            {
+              "ns": 0,
+              "title": "Mithraism"
+            },
+            {
+              "ns": 0,
+              "title": "Mobile phones and driving safety"
+            },
+            {
+              "ns": 0,
+              "title": "Model-dependent realism"
+            },
+            {
+              "ns": 0,
+              "title": "Modern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Modern synthesis (20th century)"
+            },
+            {
+              "ns": 0,
+              "title": "Modernism"
+            },
+            {
+              "ns": 0,
+              "title": "Modularity of mind"
+            },
+            {
+              "ns": 0,
+              "title": "Mohism"
+            },
+            {
+              "ns": 0,
+              "title": "Monad (Greek philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Monism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral absolutism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral foundations theory"
+            },
+            {
+              "ns": 0,
+              "title": "Moral nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral particularism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral realism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Moral universalism"
+            },
+            {
+              "ns": 0,
+              "title": "Morality"
+            },
+            {
+              "ns": 0,
+              "title": "Motor control"
+            },
+            {
+              "ns": 0,
+              "title": "Motor skill"
+            },
+            {
+              "ns": 0,
+              "title": "Multilineal evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Multiple drafts model"
+            },
+            {
+              "ns": 0,
+              "title": "Mīmāṃsā"
+            },
+            {
+              "ns": 0,
+              "title": "Naive realism"
+            },
+            {
+              "ns": 0,
+              "title": "Natural history"
+            },
+            {
+              "ns": 0,
+              "title": "Natural law"
+            },
+            {
+              "ns": 0,
+              "title": "Natural science"
+            },
+            {
+              "ns": 0,
+              "title": "Natural selection"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Naturalized epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Nature"
+            },
+            {
+              "ns": 0,
+              "title": "Nature (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Nature center"
+            },
+            {
+              "ns": 0,
+              "title": "Nature photography"
+            },
+            {
+              "ns": 0,
+              "title": "Nature trail"
+            },
+            {
+              "ns": 0,
+              "title": "Nature versus nurture"
+            },
+            {
+              "ns": 0,
+              "title": "Nature writing"
+            },
+            {
+              "ns": 0,
+              "title": "Navya-Nyāya"
+            },
+            {
+              "ns": 0,
+              "title": "Naïve physics"
+            },
+            {
+              "ns": 0,
+              "title": "Naïve realism"
+            },
+            {
+              "ns": 0,
+              "title": "Near-death studies"
+            },
+            {
+              "ns": 0,
+              "title": "Ned Block"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Darwinism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Kantianism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-Marxism"
+            },
+            {
+              "ns": 0,
+              "title": "Neo-scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoevolutionism"
+            },
+            {
+              "ns": 0,
+              "title": "Neoplatonism"
+            },
+            {
+              "ns": 0,
+              "title": "Neopythagoreanism"
+            },
+            {
+              "ns": 0,
+              "title": "Neural correlate"
+            },
+            {
+              "ns": 0,
+              "title": "Neural correlates of consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Neuroergonomics"
+            },
+            {
+              "ns": 0,
+              "title": "Neuroimaging"
+            },
+            {
+              "ns": 0,
+              "title": "Neuron"
+            },
+            {
+              "ns": 0,
+              "title": "Neuronal recycling hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Neurophenomenology"
+            },
+            {
+              "ns": 0,
+              "title": "Neurophilosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Neurophysiology"
+            },
+            {
+              "ns": 0,
+              "title": "Neuropsychology"
+            },
+            {
+              "ns": 0,
+              "title": "Neuroscience"
+            },
+            {
+              "ns": 0,
+              "title": "Neuroscience of sex differences"
+            },
+            {
+              "ns": 0,
+              "title": "Neuroscience of sleep"
+            },
+            {
+              "ns": 0,
+              "title": "Neutral monism"
+            },
+            {
+              "ns": 0,
+              "title": "New Confucianism"
+            },
+            {
+              "ns": 0,
+              "title": "New Urbanism"
+            },
+            {
+              "ns": 0,
+              "title": "New historicism"
+            },
+            {
+              "ns": 0,
+              "title": "New mysterianism"
+            },
+            {
+              "ns": 0,
+              "title": "Newtonianism"
+            },
+            {
+              "ns": 0,
+              "title": "Nicholas Malebranche"
+            },
+            {
+              "ns": 0,
+              "title": "Nicolas Malebranche"
+            },
+            {
+              "ns": 0,
+              "title": "Nihilism"
+            },
+            {
+              "ns": 0,
+              "title": "Nimbarka Sampradaya"
+            },
+            {
+              "ns": 0,
+              "title": "Noema"
+            },
+            {
+              "ns": 0,
+              "title": "Nominalism"
+            },
+            {
+              "ns": 0,
+              "title": "Non-reductive physicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Non-science"
+            },
+            {
+              "ns": 0,
+              "title": "Nondualism"
+            },
+            {
+              "ns": 0,
+              "title": "Normative ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Normative science"
+            },
+            {
+              "ns": 0,
+              "title": "Null hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Number sense"
+            },
+            {
+              "ns": 0,
+              "title": "Number sense in animals"
+            },
+            {
+              "ns": 0,
+              "title": "Numerical cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Nyaya"
+            },
+            {
+              "ns": 0,
+              "title": "OCLC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Objective idealism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivism"
+            },
+            {
+              "ns": 0,
+              "title": "Objectivity (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Observation"
+            },
+            {
+              "ns": 0,
+              "title": "Obsessive–compulsive disorder"
+            },
+            {
+              "ns": 0,
+              "title": "Occamism"
+            },
+            {
+              "ns": 0,
+              "title": "Occasionalism"
+            },
+            {
+              "ns": 0,
+              "title": "Online Consciousness Conference"
+            },
+            {
+              "ns": 0,
+              "title": "Ontogenesis"
+            },
+            {
+              "ns": 0,
+              "title": "Ontology"
+            },
+            {
+              "ns": 0,
+              "title": "Open individualism"
+            },
+            {
+              "ns": 0,
+              "title": "Ophidiophobia"
+            },
+            {
+              "ns": 0,
+              "title": "Orchestrated objective reduction"
+            },
+            {
+              "ns": 0,
+              "title": "Ordinary language philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Origin of language"
+            },
+            {
+              "ns": 0,
+              "title": "Origin of speech"
+            },
+            {
+              "ns": 0,
+              "title": "Otto Neurath"
+            },
+            {
+              "ns": 0,
+              "title": "Outdoor education"
+            },
+            {
+              "ns": 0,
+              "title": "Outdoor literature"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of human intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of thought"
+            },
+            {
+              "ns": 0,
+              "title": "Ovulatory shift hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "P-zombie"
+            },
+            {
+              "ns": 0,
+              "title": "PMC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "PMID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Pain (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Pair bond"
+            },
+            {
+              "ns": 0,
+              "title": "Pakistani philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Panpsychism"
+            },
+            {
+              "ns": 0,
+              "title": "Paradigm"
+            },
+            {
+              "ns": 0,
+              "title": "Paradigm shift"
+            },
+            {
+              "ns": 0,
+              "title": "Parallel individuation system"
+            },
+            {
+              "ns": 0,
+              "title": "Parental investment"
+            },
+            {
+              "ns": 0,
+              "title": "Parent–offspring conflict"
+            },
+            {
+              "ns": 0,
+              "title": "Paternal bond"
+            },
+            {
+              "ns": 0,
+              "title": "Patricia Churchland"
+            },
+            {
+              "ns": 0,
+              "title": "Patrick Wilken"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Churchland"
+            },
+            {
+              "ns": 0,
+              "title": "Paul Feyerabend"
+            },
+            {
+              "ns": 0,
+              "title": "Perception"
+            },
+            {
+              "ns": 0,
+              "title": "Perceptual"
+            },
+            {
+              "ns": 0,
+              "title": "Peripatetic school"
+            },
+            {
+              "ns": 0,
+              "title": "Person"
+            },
+            {
+              "ns": 0,
+              "title": "Personal identity"
+            },
+            {
+              "ns": 0,
+              "title": "Personality development"
+            },
+            {
+              "ns": 0,
+              "title": "Perspectival realism"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Hacker"
+            },
+            {
+              "ns": 0,
+              "title": "Peter Lipton"
+            },
+            {
+              "ns": 0,
+              "title": "Pharmacology"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenalism"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenology (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenology of Perception"
+            },
+            {
+              "ns": 0,
+              "title": "Phenomenon"
+            },
+            {
+              "ns": 0,
+              "title": "PhilPapers"
+            },
+            {
+              "ns": 0,
+              "title": "Philip Goff (philosopher)"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical pessimism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical realism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical skepticism"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophical zombie"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy and the Mirror of Nature"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Canada"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Malta"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy in Taiwan"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Friedrich Nietzsche"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of Søren Kierkegaard"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of archaeology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of artificial intelligence"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of biology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of chemistry"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of education"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of geography"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of history"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of information"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of language"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of linguistics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of mathematics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of perception"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of physics"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of science"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of self"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of social science"
+            },
+            {
+              "ns": 0,
+              "title": "Philosophy of space and time"
+            },
+            {
+              "ns": 0,
+              "title": "Photography"
+            },
+            {
+              "ns": 0,
+              "title": "Phrenology"
+            },
+            {
+              "ns": 0,
+              "title": "Phylogenesis"
+            },
+            {
+              "ns": 0,
+              "title": "Physical attractiveness"
+            },
+            {
+              "ns": 0,
+              "title": "Physical properties"
+            },
+            {
+              "ns": 0,
+              "title": "Physicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Physics"
+            },
+            {
+              "ns": 0,
+              "title": "Pierre Duhem"
+            },
+            {
+              "ns": 0,
+              "title": "Pineal gland"
+            },
+            {
+              "ns": 0,
+              "title": "Plato"
+            },
+            {
+              "ns": 0,
+              "title": "Platonic Academy"
+            },
+            {
+              "ns": 0,
+              "title": "Platonism"
+            },
+            {
+              "ns": 0,
+              "title": "Political philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Political representation of nature"
+            },
+            {
+              "ns": 0,
+              "title": "Popular science"
+            },
+            {
+              "ns": 0,
+              "title": "Population (human biology)"
+            },
+            {
+              "ns": 0,
+              "title": "Population genetics"
+            },
+            {
+              "ns": 0,
+              "title": "Positivism"
+            },
+            {
+              "ns": 0,
+              "title": "Post-structuralism"
+            },
+            {
+              "ns": 0,
+              "title": "Postanalytic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Postcritique"
+            },
+            {
+              "ns": 0,
+              "title": "Posthumanism"
+            },
+            {
+              "ns": 0,
+              "title": "Postmodern philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Practical philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Pragmatism"
+            },
+            {
+              "ns": 0,
+              "title": "Prakriti"
+            },
+            {
+              "ns": 0,
+              "title": "Pre-Socratic philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Pre-established harmony"
+            },
+            {
+              "ns": 0,
+              "title": "Predation problem"
+            },
+            {
+              "ns": 0,
+              "title": "Prefrontal cortex"
+            },
+            {
+              "ns": 0,
+              "title": "Primary consciousness"
+            },
+            {
+              "ns": 0,
+              "title": "Primate cognition"
+            },
+            {
+              "ns": 0,
+              "title": "Primatology"
+            },
+            {
+              "ns": 0,
+              "title": "Problem of induction"
+            },
+            {
+              "ns": 0,
+              "title": "Problem of other minds"
+            },
+            {
+              "ns": 0,
+              "title": "Process philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Property"
+            },
+            {
+              "ns": 0,
+              "title": "Property dualism"
+            },
+            {
+              "ns": 0,
+              "title": "Propositional attitude"
+            },
+            {
+              "ns": 0,
+              "title": "Protoscience"
+            },
+            {
+              "ns": 0,
+              "title": "Pseudoscience"
+            },
+            {
+              "ns": 0,
+              "title": "Psyche (consciousness journal)"
+            },
+            {
+              "ns": 0,
+              "title": "Psychogeography"
+            },
+            {
+              "ns": 0,
+              "title": "Psychological adaptation"
+            },
+            {
+              "ns": 0,
+              "title": "Psychological effects of Internet use"
+            },
+            {
+              "ns": 0,
+              "title": "Psychological nativism"
+            },
+            {
+              "ns": 0,
+              "title": "Psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Psychophysical parallelism"
+            },
+            {
+              "ns": 0,
+              "title": "Pudgalavada"
+            },
+            {
+              "ns": 0,
+              "title": "Punctuated equilibrium"
+            },
+            {
+              "ns": 0,
+              "title": "Purusha"
+            },
+            {
+              "ns": 0,
+              "title": "Pyrrhonism"
+            },
+            {
+              "ns": 0,
+              "title": "Pythagoreanism"
+            },
+            {
+              "ns": 0,
+              "title": "Qualia"
+            },
+            {
+              "ns": 0,
+              "title": "Quantum mind"
+            },
+            {
+              "ns": 0,
+              "title": "Questionable cause"
+            },
+            {
+              "ns": 0,
+              "title": "Quietism (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "Rank theory of depression"
+            },
+            {
+              "ns": 0,
+              "title": "Rationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Reality"
+            },
+            {
+              "ns": 0,
+              "title": "Reasons and Persons"
+            },
+            {
+              "ns": 0,
+              "title": "Received view of theories"
+            },
+            {
+              "ns": 0,
+              "title": "Recent human evolution"
+            },
+            {
+              "ns": 0,
+              "title": "Reciprocal altruism in humans"
+            },
+            {
+              "ns": 0,
+              "title": "Reductionism"
+            },
+            {
+              "ns": 0,
+              "title": "Reentry (neural circuitry)"
+            },
+            {
+              "ns": 0,
+              "title": "Reflexive monism"
+            },
+            {
+              "ns": 0,
+              "title": "Reformed epistemology"
+            },
+            {
+              "ns": 0,
+              "title": "Relationship between religion and science"
+            },
+            {
+              "ns": 0,
+              "title": "Relativism"
+            },
+            {
+              "ns": 0,
+              "title": "Religion and environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Religious philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Renaissance humanism"
+            },
+            {
+              "ns": 0,
+              "title": "Renaissance philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "René Descartes"
+            },
+            {
+              "ns": 0,
+              "title": "Representationalism"
+            },
+            {
+              "ns": 0,
+              "title": "Research"
+            },
+            {
+              "ns": 0,
+              "title": "Rhetoric of science"
+            },
+            {
+              "ns": 0,
+              "title": "Richard Boyd"
+            },
+            {
+              "ns": 0,
+              "title": "Richard Rorty"
+            },
+            {
+              "ns": 0,
+              "title": "Roger Bacon"
+            },
+            {
+              "ns": 0,
+              "title": "Roger Penrose"
+            },
+            {
+              "ns": 0,
+              "title": "Roger Wolcott Sperry"
+            },
+            {
+              "ns": 0,
+              "title": "Romanian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "Rudolf Carnap"
+            },
+            {
+              "ns": 0,
+              "title": "Russian cosmism"
+            },
+            {
+              "ns": 0,
+              "title": "Russian philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "S2CID (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Sakshi (witness)"
+            },
+            {
+              "ns": 0,
+              "title": "Samkhya"
+            },
+            {
+              "ns": 0,
+              "title": "Sarvastivada"
+            },
+            {
+              "ns": 0,
+              "title": "Sautrāntika"
+            },
+            {
+              "ns": 0,
+              "title": "Scholasticism"
+            },
+            {
+              "ns": 0,
+              "title": "School of Names"
+            },
+            {
+              "ns": 0,
+              "title": "School of Naturalists"
+            },
+            {
+              "ns": 0,
+              "title": "School of the Sextii"
+            },
+            {
+              "ns": 0,
+              "title": "School of thought"
+            },
+            {
+              "ns": 0,
+              "title": "Science and technology studies"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=6880483&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=6880483%7C0%7CHermeneutics&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:37.261568+00:00"
+}

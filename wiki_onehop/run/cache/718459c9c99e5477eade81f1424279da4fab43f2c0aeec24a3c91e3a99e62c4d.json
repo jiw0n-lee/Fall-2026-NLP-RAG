@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 2383572,
+          "ns": 0,
+          "title": "Jurisdiction (area)",
+          "extract": "A jurisdiction is the legal authority of a court, government, or other entity to make and enforce laws within a defined area.\nEach state in a federation—such as Australia, Germany, and the United States—forms a separate jurisdiction. Certain laws, however, may be uniform across the constituent states and enforced by federal courts, resulting in a single jurisdiction for those purposes.\nA jurisdiction may also prosecute individuals for crimes committed outside its territory if the perpetrator returns. Citizens from other jurisdictions can sometimes be extradited to a jurisdiction where the act is illegal, even if it occurred elsewhere.\nUnitary states usually constitute a single jurisdiction. Notable exceptions include the United Kingdom, which has three separate legal systems: England and Wales, Scotland, and Northern Ireland. China also has separate jurisdictions for Hong Kong and Macao.\n\n\n== See also ==\nChange of venue\nEcclesiastical jurisdiction\nFederated state\nPolitical division\nSovereign state\nState law\nState (polity)\n\n\n== Notes ==\n\n\n== References ==\n\n\n== Further reading ==\nBeale, Joseph H. (1935) A Treatise on the Conflict of Laws. ISBN 1-58477-425-8\nDicey & Morris. (1993) The Conflict of Laws 12th edition. London: Sweet & Maxwell Ltd. (pp26/30) ISBN 0-420-48280-6\nMcClean, David. (2000). Morris: The Conflict of Laws. London: Sweet & Maxwell Ltd. ISBN 0-421-66160-7",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T07:14:32Z",
+          "lastrevid": 1331591687,
+          "length": 3743,
+          "fullurl": "https://en.wikipedia.org/wiki/Jurisdiction_(area)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Jurisdiction_(area)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Jurisdiction_(area)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Jurisdiction+%28area%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:55:52.050189+00:00"
+}

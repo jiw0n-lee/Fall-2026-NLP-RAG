@@ -1,0 +1,66 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 14914,
+          "ns": 0,
+          "title": "Industrial Revolution",
+          "links": [
+            {
+              "ns": 0,
+              "title": "World Population Foundation"
+            },
+            {
+              "ns": 0,
+              "title": "World War I"
+            },
+            {
+              "ns": 0,
+              "title": "World War II"
+            },
+            {
+              "ns": 0,
+              "title": "World population"
+            },
+            {
+              "ns": 0,
+              "title": "World population milestones"
+            },
+            {
+              "ns": 0,
+              "title": "Worsley"
+            },
+            {
+              "ns": 0,
+              "title": "Wrought iron"
+            },
+            {
+              "ns": 0,
+              "title": "Wuppertal"
+            },
+            {
+              "ns": 0,
+              "title": "Yarn"
+            },
+            {
+              "ns": 0,
+              "title": "Yellow River"
+            },
+            {
+              "ns": 0,
+              "title": "Yield curve"
+            },
+            {
+              "ns": 0,
+              "title": "Zero population growth"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=14914&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=14914%7C0%7CWorld_Population_Foundation&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:59.205447+00:00"
+}

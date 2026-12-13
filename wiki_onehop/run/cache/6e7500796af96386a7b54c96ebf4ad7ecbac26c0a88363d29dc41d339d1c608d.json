@@ -1,0 +1,2028 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "47763|0|Reclaimed_lumber",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 47763,
+          "ns": 0,
+          "title": "Environmental economics",
+          "links": [
+            {
+              "ns": 0,
+              "title": "2000-watt society"
+            },
+            {
+              "ns": 0,
+              "title": "7 Billion Actions"
+            },
+            {
+              "ns": 0,
+              "title": "Adam Smith"
+            },
+            {
+              "ns": 0,
+              "title": "Agenda 21"
+            },
+            {
+              "ns": 0,
+              "title": "Agent-based model"
+            },
+            {
+              "ns": 0,
+              "title": "Agricultural economics"
+            },
+            {
+              "ns": 0,
+              "title": "Agricultural productivity"
+            },
+            {
+              "ns": 0,
+              "title": "Agroecology"
+            },
+            {
+              "ns": 0,
+              "title": "Air pollution"
+            },
+            {
+              "ns": 0,
+              "title": "Air well (condenser)"
+            },
+            {
+              "ns": 0,
+              "title": "Allen V. Kneese"
+            },
+            {
+              "ns": 0,
+              "title": "Alternative fuel"
+            },
+            {
+              "ns": 0,
+              "title": "Annual Review of Energy and the Environment"
+            },
+            {
+              "ns": 0,
+              "title": "Anthropization"
+            },
+            {
+              "ns": 0,
+              "title": "Anthropocene"
+            },
+            {
+              "ns": 0,
+              "title": "Anthrozoology"
+            },
+            {
+              "ns": 0,
+              "title": "Anti-consumerism"
+            },
+            {
+              "ns": 0,
+              "title": "Anti-globalization movement"
+            },
+            {
+              "ns": 0,
+              "title": "Antinatalism"
+            },
+            {
+              "ns": 0,
+              "title": "Appliance recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Applied economics"
+            },
+            {
+              "ns": 0,
+              "title": "Appropriate technology"
+            },
+            {
+              "ns": 0,
+              "title": "Arbitrage"
+            },
+            {
+              "ns": 0,
+              "title": "Arthur Cecil Pigou"
+            },
+            {
+              "ns": 0,
+              "title": "Association of Environmental and Resource Economists"
+            },
+            {
+              "ns": 0,
+              "title": "Atmospheric science"
+            },
+            {
+              "ns": 0,
+              "title": "Automotive oil recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral economics"
+            },
+            {
+              "ns": 0,
+              "title": "Behavioral geography"
+            },
+            {
+              "ns": 0,
+              "title": "Bennett's law"
+            },
+            {
+              "ns": 0,
+              "title": "Bibcode (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Biocapacity"
+            },
+            {
+              "ns": 0,
+              "title": "Biodiversity"
+            },
+            {
+              "ns": 0,
+              "title": "Biogeochemistry"
+            },
+            {
+              "ns": 0,
+              "title": "Biology"
+            },
+            {
+              "ns": 0,
+              "title": "Bioregional democracy"
+            },
+            {
+              "ns": 0,
+              "title": "Bioretention"
+            },
+            {
+              "ns": 0,
+              "title": "Biosecurity"
+            },
+            {
+              "ns": 0,
+              "title": "Biosphere"
+            },
+            {
+              "ns": 0,
+              "title": "Bioswale"
+            },
+            {
+              "ns": 0,
+              "title": "Blue roof"
+            },
+            {
+              "ns": 0,
+              "title": "Bottle recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Bright green environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Brundtland Commission"
+            },
+            {
+              "ns": 0,
+              "title": "Building-integrated photovoltaics"
+            },
+            {
+              "ns": 0,
+              "title": "Business economics"
+            },
+            {
+              "ns": 0,
+              "title": "Capital (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon-neutral fuel"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon emission trading"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon fee and dividend"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon finance"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon footprint"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon leakage"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon negative fuel"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon neutrality"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon offset"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon offsets and credits"
+            },
+            {
+              "ns": 0,
+              "title": "Carbon tax"
+            },
+            {
+              "ns": 0,
+              "title": "Carrying capacity"
+            },
+            {
+              "ns": 0,
+              "title": "Catchwater"
+            },
+            {
+              "ns": 0,
+              "title": "Causal inference"
+            },
+            {
+              "ns": 0,
+              "title": "Chemistry"
+            },
+            {
+              "ns": 0,
+              "title": "Choice modelling"
+            },
+            {
+              "ns": 0,
+              "title": "Church of Euthanasia"
+            },
+            {
+              "ns": 0,
+              "title": "Circular economy"
+            },
+            {
+              "ns": 0,
+              "title": "Civic agriculture"
+            },
+            {
+              "ns": 0,
+              "title": "Classical economics"
+            },
+            {
+              "ns": 0,
+              "title": "Cleaner production"
+            },
+            {
+              "ns": 0,
+              "title": "Climate-smart agriculture"
+            },
+            {
+              "ns": 0,
+              "title": "Climate change"
+            },
+            {
+              "ns": 0,
+              "title": "Climate change adaptation"
+            },
+            {
+              "ns": 0,
+              "title": "Climate change mitigation"
+            },
+            {
+              "ns": 0,
+              "title": "Climate communication"
+            },
+            {
+              "ns": 0,
+              "title": "Climate finance"
+            },
+            {
+              "ns": 0,
+              "title": "Climate governance"
+            },
+            {
+              "ns": 0,
+              "title": "Climate justice"
+            },
+            {
+              "ns": 0,
+              "title": "Climate risk"
+            },
+            {
+              "ns": 0,
+              "title": "Coase Theorem"
+            },
+            {
+              "ns": 0,
+              "title": "Coase theorem"
+            },
+            {
+              "ns": 0,
+              "title": "Cognitive science"
+            },
+            {
+              "ns": 0,
+              "title": "Common-pool resource"
+            },
+            {
+              "ns": 0,
+              "title": "Communism"
+            },
+            {
+              "ns": 0,
+              "title": "Community-supported agriculture"
+            },
+            {
+              "ns": 0,
+              "title": "Community studies"
+            },
+            {
+              "ns": 0,
+              "title": "Compulsory sterilization"
+            },
+            {
+              "ns": 0,
+              "title": "Conservation biology"
+            },
+            {
+              "ns": 0,
+              "title": "Constructed wetland"
+            },
+            {
+              "ns": 0,
+              "title": "Contingent valuation"
+            },
+            {
+              "ns": 0,
+              "title": "Convention on Biological Diversity"
+            },
+            {
+              "ns": 0,
+              "title": "Corporate environmental responsibility"
+            },
+            {
+              "ns": 0,
+              "title": "Corporate social responsibility"
+            },
+            {
+              "ns": 0,
+              "title": "Corporate sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Cost–benefit analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Cradle-to-cradle design"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural economics"
+            },
+            {
+              "ns": 0,
+              "title": "Cultural sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Cultured meat"
+            },
+            {
+              "ns": 0,
+              "title": "DPSIR"
+            },
+            {
+              "ns": 0,
+              "title": "David Ricardo"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Eight Billion"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Seven Billion"
+            },
+            {
+              "ns": 0,
+              "title": "Day of Six Billion"
+            },
+            {
+              "ns": 0,
+              "title": "Debt Sustainability Analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Decision theory"
+            },
+            {
+              "ns": 0,
+              "title": "Degrowth"
+            },
+            {
+              "ns": 0,
+              "title": "Dematerialization (products)"
+            },
+            {
+              "ns": 0,
+              "title": "Demographic economics"
+            },
+            {
+              "ns": 0,
+              "title": "Demographic transition"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics of the world"
+            },
+            {
+              "ns": 0,
+              "title": "Demography"
+            },
+            {
+              "ns": 0,
+              "title": "Dependency ratio"
+            },
+            {
+              "ns": 0,
+              "title": "Desertification"
+            },
+            {
+              "ns": 0,
+              "title": "Design for the Environment"
+            },
+            {
+              "ns": 0,
+              "title": "Detention basin"
+            },
+            {
+              "ns": 0,
+              "title": "Development economics"
+            },
+            {
+              "ns": 0,
+              "title": "Dew pond"
+            },
+            {
+              "ns": 0,
+              "title": "Disinvestment"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Drug recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Durable good"
+            },
+            {
+              "ns": 0,
+              "title": "Dysgenics"
+            },
+            {
+              "ns": 0,
+              "title": "EIO-LCA"
+            },
+            {
+              "ns": 0,
+              "title": "Earth Charter"
+            },
+            {
+              "ns": 0,
+              "title": "Earth Economics"
+            },
+            {
+              "ns": 0,
+              "title": "Earth Overshoot Day"
+            },
+            {
+              "ns": 0,
+              "title": "Earth Summit"
+            },
+            {
+              "ns": 0,
+              "title": "Earth Summit 2002"
+            },
+            {
+              "ns": 0,
+              "title": "Earth science"
+            },
+            {
+              "ns": 0,
+              "title": "Earth system governance"
+            },
+            {
+              "ns": 0,
+              "title": "Earth systems engineering and management"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-Money"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-cities"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-efficiency"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-industrial development"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-industrial park"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-innovation"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-investing"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-social market economy"
+            },
+            {
+              "ns": 0,
+              "title": "Eco-socialism"
+            },
+            {
+              "ns": 0,
+              "title": "Eco commerce"
+            },
+            {
+              "ns": 0,
+              "title": "Ecolabel"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological design"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological economics"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological engineering"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological footprint"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological humanities"
+            },
+            {
+              "ns": 0,
+              "title": "Ecological modernization"
+            },
+            {
+              "ns": 0,
+              "title": "Ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Ecometrics"
+            },
+            {
+              "ns": 0,
+              "title": "Econometrics"
+            },
+            {
+              "ns": 0,
+              "title": "Economic equilibrium"
+            },
+            {
+              "ns": 0,
+              "title": "Economic geography"
+            },
+            {
+              "ns": 0,
+              "title": "Economic history"
+            },
+            {
+              "ns": 0,
+              "title": "Economic methodology"
+            },
+            {
+              "ns": 0,
+              "title": "Economic planning"
+            },
+            {
+              "ns": 0,
+              "title": "Economic policy"
+            },
+            {
+              "ns": 0,
+              "title": "Economics"
+            },
+            {
+              "ns": 0,
+              "title": "Economics of global warming"
+            },
+            {
+              "ns": 0,
+              "title": "Economics of participation"
+            },
+            {
+              "ns": 0,
+              "title": "Econophysics"
+            },
+            {
+              "ns": 0,
+              "title": "Ecopsychology"
+            },
+            {
+              "ns": 0,
+              "title": "Ecosystem Marketplace"
+            },
+            {
+              "ns": 0,
+              "title": "Ecosystem services"
+            },
+            {
+              "ns": 0,
+              "title": "Ecotax"
+            },
+            {
+              "ns": 0,
+              "title": "Ecotechnology"
+            },
+            {
+              "ns": 0,
+              "title": "Ecovillage"
+            },
+            {
+              "ns": 0,
+              "title": "Education economics"
+            },
+            {
+              "ns": 0,
+              "title": "Efficient energy use"
+            },
+            {
+              "ns": 0,
+              "title": "Electronic waste recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Elinor Ostrom"
+            },
+            {
+              "ns": 0,
+              "title": "Emissions trading"
+            },
+            {
+              "ns": 0,
+              "title": "Empirical research"
+            },
+            {
+              "ns": 0,
+              "title": "Endangered species"
+            },
+            {
+              "ns": 0,
+              "title": "Energy"
+            },
+            {
+              "ns": 0,
+              "title": "Energy conservation"
+            },
+            {
+              "ns": 0,
+              "title": "Energy economics"
+            },
+            {
+              "ns": 0,
+              "title": "Energy policy"
+            },
+            {
+              "ns": 0,
+              "title": "Energy recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Energy transition"
+            },
+            {
+              "ns": 0,
+              "title": "Engineering economics"
+            },
+            {
+              "ns": 0,
+              "title": "Environment (biophysical)"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental Investment Organisation"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental anthropology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental chemistry"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental communication"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental crime"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental degradation"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental design"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental education"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental engineering"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental enterprise"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental epidemiology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental finance"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental friendly"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental full-cost accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental health"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental history"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental humanities"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental impact assessment"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental impact design"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental issues"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental justice"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental law"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental management system"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental peacebuilding"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental planning"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental policy"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental politics"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental pricing reform"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental psychology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental racism"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental remediation"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental resources management"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental science"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental security"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental social science"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental sociology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental soil science"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental statistics"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental studies"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental tariff"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental tax"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental technology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmental toxicology"
+            },
+            {
+              "ns": 0,
+              "title": "Environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Environmentally friendly"
+            },
+            {
+              "ns": 0,
+              "title": "Equity (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Estimates of historical world population"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical banking"
+            },
+            {
+              "ns": 0,
+              "title": "Ethical consumerism"
+            },
+            {
+              "ns": 0,
+              "title": "Ethnobiology"
+            },
+            {
+              "ns": 0,
+              "title": "Ethnobotany"
+            },
+            {
+              "ns": 0,
+              "title": "Ethnoecology"
+            },
+            {
+              "ns": 0,
+              "title": "Ethnozoology"
+            },
+            {
+              "ns": 0,
+              "title": "Eugenics"
+            },
+            {
+              "ns": 0,
+              "title": "Evolutionary economics"
+            },
+            {
+              "ns": 0,
+              "title": "Exergy"
+            },
+            {
+              "ns": 0,
+              "title": "Experimental economics"
+            },
+            {
+              "ns": 0,
+              "title": "Extended producer responsibility"
+            },
+            {
+              "ns": 0,
+              "title": "Externality"
+            },
+            {
+              "ns": 0,
+              "title": "Fair trade"
+            },
+            {
+              "ns": 0,
+              "title": "Family planning"
+            },
+            {
+              "ns": 0,
+              "title": "Feed-in tariff"
+            },
+            {
+              "ns": 0,
+              "title": "Financial economics"
+            },
+            {
+              "ns": 0,
+              "title": "Fiscal environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Fiscal sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Fisheries management"
+            },
+            {
+              "ns": 0,
+              "title": "Food miles"
+            },
+            {
+              "ns": 0,
+              "title": "Forestry"
+            },
+            {
+              "ns": 0,
+              "title": "Fossil fuel divestment"
+            },
+            {
+              "ns": 0,
+              "title": "Fossil fuel phase-out"
+            },
+            {
+              "ns": 0,
+              "title": "Free-market environmentalism"
+            },
+            {
+              "ns": 0,
+              "title": "Free public transport"
+            },
+            {
+              "ns": 0,
+              "title": "Free rider problem"
+            },
+            {
+              "ns": 0,
+              "title": "Game theory"
+            },
+            {
+              "ns": 0,
+              "title": "Garrett Hardin"
+            },
+            {
+              "ns": 0,
+              "title": "Generational accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Geodesy"
+            },
+            {
+              "ns": 0,
+              "title": "Geopark"
+            },
+            {
+              "ns": 0,
+              "title": "Global governance"
+            },
+            {
+              "ns": 0,
+              "title": "Global trade of secondhand clothing"
+            },
+            {
+              "ns": 0,
+              "title": "Globalization"
+            },
+            {
+              "ns": 0,
+              "title": "Glossary of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Glossary of environmental science"
+            },
+            {
+              "ns": 0,
+              "title": "Green New Deal"
+            },
+            {
+              "ns": 0,
+              "title": "Green Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Green accounting"
+            },
+            {
+              "ns": 0,
+              "title": "Green anarchism"
+            },
+            {
+              "ns": 0,
+              "title": "Green banking"
+            },
+            {
+              "ns": 0,
+              "title": "Green building"
+            },
+            {
+              "ns": 0,
+              "title": "Green chemistry"
+            },
+            {
+              "ns": 0,
+              "title": "Green computing"
+            },
+            {
+              "ns": 0,
+              "title": "Green consumption"
+            },
+            {
+              "ns": 0,
+              "title": "Green criminology"
+            },
+            {
+              "ns": 0,
+              "title": "Green data center"
+            },
+            {
+              "ns": 0,
+              "title": "Green development"
+            },
+            {
+              "ns": 0,
+              "title": "Green economists"
+            },
+            {
+              "ns": 0,
+              "title": "Green economy"
+            },
+            {
+              "ns": 0,
+              "title": "Green growth"
+            },
+            {
+              "ns": 0,
+              "title": "Green industrial policy"
+            },
+            {
+              "ns": 0,
+              "title": "Green infrastructure"
+            },
+            {
+              "ns": 0,
+              "title": "Green job"
+            },
+            {
+              "ns": 0,
+              "title": "Green libertarianism"
+            },
+            {
+              "ns": 0,
+              "title": "Green marketing"
+            },
+            {
+              "ns": 0,
+              "title": "Green paradox"
+            },
+            {
+              "ns": 0,
+              "title": "Green politics"
+            },
+            {
+              "ns": 0,
+              "title": "Green recovery"
+            },
+            {
+              "ns": 0,
+              "title": "Green roof"
+            },
+            {
+              "ns": 0,
+              "title": "Green syndicalism"
+            },
+            {
+              "ns": 0,
+              "title": "Green tax shift"
+            },
+            {
+              "ns": 0,
+              "title": "Green trading"
+            },
+            {
+              "ns": 0,
+              "title": "Green vehicle"
+            },
+            {
+              "ns": 0,
+              "title": "Greening"
+            },
+            {
+              "ns": 0,
+              "title": "Gross domestic product"
+            },
+            {
+              "ns": 0,
+              "title": "H. Scott Gordon"
+            },
+            {
+              "ns": 0,
+              "title": "Happiness economics"
+            },
+            {
+              "ns": 0,
+              "title": "Hdl (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Health economics"
+            },
+            {
+              "ns": 0,
+              "title": "Heat recovery steam generator"
+            },
+            {
+              "ns": 0,
+              "title": "Heat recovery ventilation"
+            },
+            {
+              "ns": 0,
+              "title": "Hedonic model"
+            },
+            {
+              "ns": 0,
+              "title": "Hedonic pricing"
+            },
+            {
+              "ns": 0,
+              "title": "Heterodox economics"
+            },
+            {
+              "ns": 0,
+              "title": "High-performance buildings"
+            },
+            {
+              "ns": 0,
+              "title": "Holocene extinction"
+            },
+            {
+              "ns": 0,
+              "title": "Human ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Human geography"
+            },
+            {
+              "ns": 0,
+              "title": "Human impact on the environment"
+            },
+            {
+              "ns": 0,
+              "title": "Human migration"
+            },
+            {
+              "ns": 0,
+              "title": "Human overpopulation"
+            },
+            {
+              "ns": 0,
+              "title": "Human population control"
+            },
+            {
+              "ns": 0,
+              "title": "Human population planning"
+            },
+            {
+              "ns": 0,
+              "title": "Human population projections"
+            },
+            {
+              "ns": 0,
+              "title": "Humanistic capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Hydroelectricity"
+            },
+            {
+              "ns": 0,
+              "title": "Hydrology"
+            },
+            {
+              "ns": 0,
+              "title": "Hydropower"
+            },
+            {
+              "ns": 0,
+              "title": "ISBN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "ISO 14000"
+            },
+            {
+              "ns": 0,
+              "title": "ISSN (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "I = PAT"
+            },
+            {
+              "ns": 0,
+              "title": "Impact investing"
+            },
+            {
+              "ns": 0,
+              "title": "Index of economics articles"
+            },
+            {
+              "ns": 0,
+              "title": "Index of sustainability articles"
+            },
+            {
+              "ns": 0,
+              "title": "Industrial ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Industrial metabolism"
+            },
+            {
+              "ns": 0,
+              "title": "Industrial organization"
+            },
+            {
+              "ns": 0,
+              "title": "Industrial symbiosis"
+            },
+            {
+              "ns": 0,
+              "title": "Infiltration basin"
+            },
+            {
+              "ns": 0,
+              "title": "Information economics"
+            },
+            {
+              "ns": 0,
+              "title": "Infrastructure and economics"
+            },
+            {
+              "ns": 0,
+              "title": "Input–output model"
+            },
+            {
+              "ns": 0,
+              "title": "Institutional economics"
+            },
+            {
+              "ns": 0,
+              "title": "Integrated chain management"
+            },
+            {
+              "ns": 0,
+              "title": "Integrated geography"
+            },
+            {
+              "ns": 0,
+              "title": "Integrated landscape management"
+            },
+            {
+              "ns": 0,
+              "title": "Intergenerational equity"
+            },
+            {
+              "ns": 0,
+              "title": "International Conference on Population and Development"
+            },
+            {
+              "ns": 0,
+              "title": "International Society for Ecological Economics"
+            },
+            {
+              "ns": 0,
+              "title": "International economics"
+            },
+            {
+              "ns": 0,
+              "title": "Invasive species"
+            },
+            {
+              "ns": 0,
+              "title": "Invisible hand"
+            },
+            {
+              "ns": 0,
+              "title": "Irrigation tank"
+            },
+            {
+              "ns": 0,
+              "title": "JEL classification codes"
+            },
+            {
+              "ns": 0,
+              "title": "JSTOR (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "James Meade"
+            },
+            {
+              "ns": 0,
+              "title": "Jevons paradox"
+            },
+            {
+              "ns": 0,
+              "title": "John Stuart Mill"
+            },
+            {
+              "ns": 0,
+              "title": "Just transition"
+            },
+            {
+              "ns": 0,
+              "title": "Kaya identity"
+            },
+            {
+              "ns": 0,
+              "title": "Kenneth Arrow"
+            },
+            {
+              "ns": 0,
+              "title": "Kenneth E. Boulding"
+            },
+            {
+              "ns": 0,
+              "title": "Knut Wicksell"
+            },
+            {
+              "ns": 0,
+              "title": "Labour economics"
+            },
+            {
+              "ns": 0,
+              "title": "Land-use planning"
+            },
+            {
+              "ns": 0,
+              "title": "Landscape architecture"
+            },
+            {
+              "ns": 0,
+              "title": "Law and economics"
+            },
+            {
+              "ns": 0,
+              "title": "Life-cycle assessment"
+            },
+            {
+              "ns": 0,
+              "title": "Life-cycle cost analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Limnology"
+            },
+            {
+              "ns": 0,
+              "title": "Lisbon Principles"
+            },
+            {
+              "ns": 0,
+              "title": "List of countries by dependency ratio"
+            },
+            {
+              "ns": 0,
+              "title": "List of countries by number of births"
+            },
+            {
+              "ns": 0,
+              "title": "List of economists"
+            },
+            {
+              "ns": 0,
+              "title": "List of environment research institutes"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental degrees"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental journals"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental research institutes"
+            },
+            {
+              "ns": 0,
+              "title": "List of environmental social science journals"
+            },
+            {
+              "ns": 0,
+              "title": "List of largest cities"
+            },
+            {
+              "ns": 0,
+              "title": "List of population concern organizations"
+            },
+            {
+              "ns": 0,
+              "title": "List of scholarly journals in environmental economics"
+            },
+            {
+              "ns": 0,
+              "title": "List of years in the environment"
+            },
+            {
+              "ns": 0,
+              "title": "Low-carbon economy"
+            },
+            {
+              "ns": 0,
+              "title": "MET Matrix"
+            },
+            {
+              "ns": 0,
+              "title": "Macroeconomics"
+            },
+            {
+              "ns": 0,
+              "title": "Mainstream economics"
+            },
+            {
+              "ns": 0,
+              "title": "Malthusian growth model"
+            },
+            {
+              "ns": 0,
+              "title": "Malthusianism"
+            },
+            {
+              "ns": 0,
+              "title": "Managerial economics"
+            },
+            {
+              "ns": 0,
+              "title": "Marginal abatement cost"
+            },
+            {
+              "ns": 0,
+              "title": "Marine energy"
+            },
+            {
+              "ns": 0,
+              "title": "Market design"
+            },
+            {
+              "ns": 0,
+              "title": "Market failure"
+            },
+            {
+              "ns": 0,
+              "title": "Marquis de Condorcet"
+            },
+            {
+              "ns": 0,
+              "title": "Material flow analysis"
+            },
+            {
+              "ns": 0,
+              "title": "Mathematical economics"
+            },
+            {
+              "ns": 0,
+              "title": "Mathematical model"
+            },
+            {
+              "ns": 0,
+              "title": "Mechanism design"
+            },
+            {
+              "ns": 0,
+              "title": "Mere addition paradox"
+            },
+            {
+              "ns": 0,
+              "title": "Michael Greenstone"
+            },
+            {
+              "ns": 0,
+              "title": "Micro-sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Micro hydro"
+            },
+            {
+              "ns": 0,
+              "title": "Microeconomics"
+            },
+            {
+              "ns": 0,
+              "title": "Mitigation of climate change"
+            },
+            {
+              "ns": 0,
+              "title": "Mobile phone recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Mobility transition"
+            },
+            {
+              "ns": 0,
+              "title": "Money supply"
+            },
+            {
+              "ns": 0,
+              "title": "Municipal solid waste"
+            },
+            {
+              "ns": 0,
+              "title": "Natalism"
+            },
+            {
+              "ns": 0,
+              "title": "Natural building"
+            },
+            {
+              "ns": 0,
+              "title": "Natural capital"
+            },
+            {
+              "ns": 0,
+              "title": "Natural capitalism"
+            },
+            {
+              "ns": 0,
+              "title": "Natural environment"
+            },
+            {
+              "ns": 0,
+              "title": "Natural resource"
+            },
+            {
+              "ns": 0,
+              "title": "Natural resource economics"
+            },
+            {
+              "ns": 0,
+              "title": "Natural resource management"
+            },
+            {
+              "ns": 0,
+              "title": "Net metering"
+            },
+            {
+              "ns": 0,
+              "title": "Net migration rate"
+            },
+            {
+              "ns": 0,
+              "title": "Nitrogen cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Non-monetary economy"
+            },
+            {
+              "ns": 0,
+              "title": "Nonidentity problem"
+            },
+            {
+              "ns": 0,
+              "title": "Normative economics"
+            },
+            {
+              "ns": 0,
+              "title": "OCLC (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Occupational safety and health"
+            },
+            {
+              "ns": 0,
+              "title": "Ocean thermal energy conversion"
+            },
+            {
+              "ns": 0,
+              "title": "Oceanography"
+            },
+            {
+              "ns": 0,
+              "title": "One-child policy"
+            },
+            {
+              "ns": 0,
+              "title": "Organic movement"
+            },
+            {
+              "ns": 0,
+              "title": "Organizational economics"
+            },
+            {
+              "ns": 0,
+              "title": "Our Common Future"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of economics"
+            },
+            {
+              "ns": 0,
+              "title": "Outline of sustainability"
+            },
+            {
+              "ns": 0,
+              "title": "Over-consumption"
+            },
+            {
+              "ns": 0,
+              "title": "Over harvesting"
+            },
+            {
+              "ns": 0,
+              "title": "Overconsumption"
+            },
+            {
+              "ns": 0,
+              "title": "Overshoot (population)"
+            },
+            {
+              "ns": 0,
+              "title": "Oxygen cycle"
+            },
+            {
+              "ns": 0,
+              "title": "Paint recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Palgrave Macmillan"
+            },
+            {
+              "ns": 0,
+              "title": "Pallet crafts"
+            },
+            {
+              "ns": 0,
+              "title": "Pareto efficiency"
+            },
+            {
+              "ns": 0,
+              "title": "Permaculture"
+            },
+            {
+              "ns": 0,
+              "title": "Personal carbon trading"
+            },
+            {
+              "ns": 0,
+              "title": "Personnel economics"
+            },
+            {
+              "ns": 0,
+              "title": "Physics"
+            },
+            {
+              "ns": 0,
+              "title": "Physiological density"
+            },
+            {
+              "ns": 0,
+              "title": "Pico hydro"
+            },
+            {
+              "ns": 0,
+              "title": "Pigouvian tax"
+            },
+            {
+              "ns": 0,
+              "title": "Pigovian tax"
+            },
+            {
+              "ns": 0,
+              "title": "Planetary boundaries"
+            },
+            {
+              "ns": 0,
+              "title": "Planetary management"
+            },
+            {
+              "ns": 0,
+              "title": "Plastic recycling"
+            },
+            {
+              "ns": 0,
+              "title": "Political demography"
+            },
+            {
+              "ns": 0,
+              "title": "Political ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Political economy"
+            },
+            {
+              "ns": 0,
+              "title": "Political representation of nature"
+            },
+            {
+              "ns": 0,
+              "title": "Politics of climate change"
+            },
+            {
+              "ns": 0,
+              "title": "Polluter pays principle"
+            },
+            {
+              "ns": 0,
+              "title": "Pollution"
+            },
+            {
+              "ns": 0,
+              "title": "Pollution control"
+            },
+            {
+              "ns": 0,
+              "title": "Pollution haven hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Population (human biology)"
+            },
+            {
+              "ns": 0,
+              "title": "Population Action International"
+            },
+            {
+              "ns": 0,
+              "title": "Population Connection"
+            },
+            {
+              "ns": 0,
+              "title": "Population Matters"
+            },
+            {
+              "ns": 0,
+              "title": "Population ageing"
+            },
+            {
+              "ns": 0,
+              "title": "Population and Development Review"
+            },
+            {
+              "ns": 0,
+              "title": "Population and Environment"
+            },
+            {
+              "ns": 0,
+              "title": "Population and housing censuses by country"
+            },
+            {
+              "ns": 0,
+              "title": "Population biology"
+            },
+            {
+              "ns": 0,
+              "title": "Population decline"
+            },
+            {
+              "ns": 0,
+              "title": "Population density"
+            },
+            {
+              "ns": 0,
+              "title": "Population dynamics"
+            },
+            {
+              "ns": 0,
+              "title": "Population ecology"
+            },
+            {
+              "ns": 0,
+              "title": "Population ethics"
+            },
+            {
+              "ns": 0,
+              "title": "Population growth"
+            },
+            {
+              "ns": 0,
+              "title": "Population model"
+            },
+            {
+              "ns": 0,
+              "title": "Population momentum"
+            },
+            {
+              "ns": 0,
+              "title": "Population pyramid"
+            },
+            {
+              "ns": 0,
+              "title": "Porter hypothesis"
+            },
+            {
+              "ns": 0,
+              "title": "Precautionary principle"
+            },
+            {
+              "ns": 0,
+              "title": "Price system"
+            },
+            {
+              "ns": 0,
+              "title": "Principles of Political Economy"
+            },
+            {
+              "ns": 0,
+              "title": "Principles of ecopreneurship"
+            },
+            {
+              "ns": 0,
+              "title": "Product stewardship"
+            },
+            {
+              "ns": 0,
+              "title": "Property rights"
+            },
+            {
+              "ns": 0,
+              "title": "Property rights (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Public choice"
+            },
+            {
+              "ns": 0,
+              "title": "Public economics"
+            },
+            {
+              "ns": 0,
+              "title": "Public good (economics)"
+            },
+            {
+              "ns": 0,
+              "title": "Public health"
+            },
+            {
+              "ns": 0,
+              "title": "Public transport"
+            },
+            {
+              "ns": 0,
+              "title": "Quasi-experiment"
+            },
+            {
+              "ns": 0,
+              "title": "Quota on pollution"
+            },
+            {
+              "ns": 0,
+              "title": "Race to the bottom"
+            },
+            {
+              "ns": 0,
+              "title": "Radioecology"
+            },
+            {
+              "ns": 0,
+              "title": "Rail subsidies"
+            },
+            {
+              "ns": 0,
+              "title": "Rain garden"
+            },
+            {
+              "ns": 0,
+              "title": "Rainwater harvesting"
+            },
+            {
+              "ns": 0,
+              "title": "Rainwater tank"
+            },
+            {
+              "ns": 0,
+              "title": "Rational agent model"
+            },
+            {
+              "ns": 0,
+              "title": "Rebound effect (conservation)"
+            }
+          ],
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-12-10T07:13:17Z",
+          "lastrevid": 1383765421,
+          "length": 44606
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=47763&prop=links%7Cinfo&plnamespace=0&pllimit=500",
+  "at": "2026-12-12T23:59:19.245145+00:00"
+}

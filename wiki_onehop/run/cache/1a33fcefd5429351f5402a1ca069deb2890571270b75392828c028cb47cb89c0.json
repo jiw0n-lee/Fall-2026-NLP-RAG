@@ -1,0 +1,27 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 19417927,
+          "ns": 0,
+          "title": "Profit (accounting)",
+          "extract": "Profit, in accounting, is an income distributed to the owner in a profitable market production process (business). Profit is a measure of profitability which is the owner's major interest in the income-formation process of market production. There are several profit measures in common use.\nIncome formation in market production is always a balance between income generation and income distribution. The income generated is always distributed to the stakeholders of production as economic value within the review period. The profit is the share of income formation the owner is able to keep to themselves in the income distribution process. Profit is one of the major sources of economic well-being because it means incomes and opportunities to develop production. The words \"income\", \"profit\" and \"earnings\" are synonyms in this context.\n\n\n== Other terms ==\nNet sales = gross sales – (customer discounts, returns, and allowances)\nGross profit = net sales – cost of goods sold\nOperating profit = gross profit – total operating expenses\nNet profit = operating profit – taxes – interest\nNet profit = net sales – cost of goods sold – operating expense – taxes – interest\n\n\n== See also ==\nGross income\nNet profit\nProfitability index\nRate of return\nReturn on assets\nReturn on equity\nRate of profit\nProfit model\nIncome statement\n\n\n== Footnotes ==\n\n\n== References ==\n\n\n== Further reading ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-21T20:29:11Z",
+          "lastrevid": 1386977850,
+          "length": 7382,
+          "fullurl": "https://en.wikipedia.org/wiki/Profit_(accounting)",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Profit_(accounting)&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Profit_(accounting)"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Profit+%28accounting%29&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:55:05.014798+00:00"
+}

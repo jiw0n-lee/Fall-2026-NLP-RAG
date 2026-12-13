@@ -1,0 +1,2021 @@
+{
+  "data": {
+    "continue": {
+      "plcontinue": "13212|0|House_of_Bourbon",
+      "continue": "||info"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 13212,
+          "ns": 0,
+          "title": "History of Europe",
+          "links": [
+            {
+              "ns": 0,
+              "title": "Deluge (history)"
+            },
+            {
+              "ns": 0,
+              "title": "Demographics of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Denmark"
+            },
+            {
+              "ns": 0,
+              "title": "Diadochi"
+            },
+            {
+              "ns": 0,
+              "title": "Digest (Roman law)"
+            },
+            {
+              "ns": 0,
+              "title": "Digital Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Diocese of Africa"
+            },
+            {
+              "ns": 0,
+              "title": "Diocese of Nantes"
+            },
+            {
+              "ns": 0,
+              "title": "Diocletian"
+            },
+            {
+              "ns": 0,
+              "title": "Diplomatic Revolution of 1756"
+            },
+            {
+              "ns": 0,
+              "title": "Diplomatic history of World War II"
+            },
+            {
+              "ns": 0,
+              "title": "Dirham"
+            },
+            {
+              "ns": 0,
+              "title": "Disability in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Discovery (observation)"
+            },
+            {
+              "ns": 0,
+              "title": "Dissolution of the Holy Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Dissolution of the Soviet Union"
+            },
+            {
+              "ns": 0,
+              "title": "Doi (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Dolmen of Menga"
+            },
+            {
+              "ns": 0,
+              "title": "Domesday Book"
+            },
+            {
+              "ns": 0,
+              "title": "Don (river)"
+            },
+            {
+              "ns": 0,
+              "title": "Donation of Pepin"
+            },
+            {
+              "ns": 0,
+              "title": "Dorian invasion"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Amalfi"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Burgundy"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Croatia"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Milan"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Normandy"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Rome"
+            },
+            {
+              "ns": 0,
+              "title": "Duchy of Savoy"
+            },
+            {
+              "ns": 0,
+              "title": "Dudo of Saint-Quentin"
+            },
+            {
+              "ns": 0,
+              "title": "Duke University Press"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch and Flemish Renaissance painting"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch colonization of the Americas"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch people"
+            },
+            {
+              "ns": 0,
+              "title": "Dutch–Indonesian Round Table Conference"
+            },
+            {
+              "ns": 0,
+              "title": "Eamon Duffy"
+            },
+            {
+              "ns": 0,
+              "title": "Early Christianity"
+            },
+            {
+              "ns": 0,
+              "title": "Early Cyrillic alphabet"
+            },
+            {
+              "ns": 0,
+              "title": "Early European Farmers"
+            },
+            {
+              "ns": 0,
+              "title": "Early European modern humans"
+            },
+            {
+              "ns": 0,
+              "title": "Early Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Early Muslim conquests"
+            },
+            {
+              "ns": 0,
+              "title": "Early Netherlandish painting"
+            },
+            {
+              "ns": 0,
+              "title": "Early medieval domes"
+            },
+            {
+              "ns": 0,
+              "title": "Early modern Britain"
+            },
+            {
+              "ns": 0,
+              "title": "Early modern Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Early modern France"
+            },
+            {
+              "ns": 0,
+              "title": "Early modern warfare"
+            },
+            {
+              "ns": 0,
+              "title": "Earth ellipsoid"
+            },
+            {
+              "ns": 0,
+              "title": "East-West Schism"
+            },
+            {
+              "ns": 0,
+              "title": "East Asia"
+            },
+            {
+              "ns": 0,
+              "title": "East Francia"
+            },
+            {
+              "ns": 0,
+              "title": "East Prussian offensive"
+            },
+            {
+              "ns": 0,
+              "title": "East Slavs"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern Bloc"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern Front (World War I)"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern Orthodox Church"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern Partnership"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Eastern bloc"
+            },
+            {
+              "ns": 0,
+              "title": "East–West Schism"
+            },
+            {
+              "ns": 0,
+              "title": "Economic history of Europe (1000 AD–present)"
+            },
+            {
+              "ns": 0,
+              "title": "Economic history of Venice"
+            },
+            {
+              "ns": 0,
+              "title": "Economic history of the Netherlands (1500–1815)"
+            },
+            {
+              "ns": 0,
+              "title": "Economy of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Economy of Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Economy of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Edict of Milan"
+            },
+            {
+              "ns": 0,
+              "title": "Edict of Nantes"
+            },
+            {
+              "ns": 0,
+              "title": "Educational policies and initiatives of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Edward Grant"
+            },
+            {
+              "ns": 0,
+              "title": "Edward Tufte"
+            },
+            {
+              "ns": 0,
+              "title": "Egyptian hieroglyphs"
+            },
+            {
+              "ns": 0,
+              "title": "Eiffel Tower"
+            },
+            {
+              "ns": 0,
+              "title": "Eighty Years' War"
+            },
+            {
+              "ns": 0,
+              "title": "Einhard"
+            },
+            {
+              "ns": 0,
+              "title": "Elbe Day"
+            },
+            {
+              "ns": 0,
+              "title": "Elbe River"
+            },
+            {
+              "ns": 0,
+              "title": "Electorate of Mainz"
+            },
+            {
+              "ns": 0,
+              "title": "Electric power transmission"
+            },
+            {
+              "ns": 0,
+              "title": "Electrical grid"
+            },
+            {
+              "ns": 0,
+              "title": "Elizabethan era"
+            },
+            {
+              "ns": 0,
+              "title": "Elsevier B.V."
+            },
+            {
+              "ns": 0,
+              "title": "Emancipation reform of 1861"
+            },
+            {
+              "ns": 0,
+              "title": "Emilia (region)"
+            },
+            {
+              "ns": 0,
+              "title": "Emirate of Crete"
+            },
+            {
+              "ns": 0,
+              "title": "Emirate of Córdoba"
+            },
+            {
+              "ns": 0,
+              "title": "Empire of Japan"
+            },
+            {
+              "ns": 0,
+              "title": "Empirical evidence"
+            },
+            {
+              "ns": 0,
+              "title": "Empiricism"
+            },
+            {
+              "ns": 0,
+              "title": "Enabling Act of 1933"
+            },
+            {
+              "ns": 0,
+              "title": "Energy in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "English Civil War"
+            },
+            {
+              "ns": 0,
+              "title": "English Reformation"
+            },
+            {
+              "ns": 0,
+              "title": "English Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "Enlargement of NATO"
+            },
+            {
+              "ns": 0,
+              "title": "Enlargement of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Entrepreneurship"
+            },
+            {
+              "ns": 0,
+              "title": "Enzo of Sardinia"
+            },
+            {
+              "ns": 0,
+              "title": "Epigraphy"
+            },
+            {
+              "ns": 0,
+              "title": "Epiphany (holiday)"
+            },
+            {
+              "ns": 0,
+              "title": "Epirus"
+            },
+            {
+              "ns": 0,
+              "title": "Epistulae ad Atticum"
+            },
+            {
+              "ns": 0,
+              "title": "Equality before the law"
+            },
+            {
+              "ns": 0,
+              "title": "Equant"
+            },
+            {
+              "ns": 0,
+              "title": "Erasmus Programme"
+            },
+            {
+              "ns": 0,
+              "title": "Erasmus Reinhold"
+            },
+            {
+              "ns": 0,
+              "title": "Ertebølle"
+            },
+            {
+              "ns": 0,
+              "title": "Eruption of Vesuvius"
+            },
+            {
+              "ns": 0,
+              "title": "Estado Novo (Portugal)"
+            },
+            {
+              "ns": 0,
+              "title": "Estates General (France)"
+            },
+            {
+              "ns": 0,
+              "title": "Estates General of 1789"
+            },
+            {
+              "ns": 0,
+              "title": "Estates of the realm"
+            },
+            {
+              "ns": 0,
+              "title": "Estonia"
+            },
+            {
+              "ns": 0,
+              "title": "Ethnic groups in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Etiquette in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Etruscan civilization"
+            },
+            {
+              "ns": 0,
+              "title": "Etymologiae"
+            },
+            {
+              "ns": 0,
+              "title": "Euclid"
+            },
+            {
+              "ns": 0,
+              "title": "Euclid's Elements"
+            },
+            {
+              "ns": 0,
+              "title": "Eugen Weber"
+            },
+            {
+              "ns": 0,
+              "title": "Eurasian Economic Community"
+            },
+            {
+              "ns": 0,
+              "title": "Eurasian Economic Union"
+            },
+            {
+              "ns": 0,
+              "title": "Euro"
+            },
+            {
+              "ns": 0,
+              "title": "Euro area crisis"
+            },
+            {
+              "ns": 0,
+              "title": "Euronest Parliamentary Assembly"
+            },
+            {
+              "ns": 0,
+              "title": "Europa (web portal)"
+            },
+            {
+              "ns": 0,
+              "title": "Europe"
+            },
+            {
+              "ns": 0,
+              "title": "European Capital of Culture"
+            },
+            {
+              "ns": 0,
+              "title": "European Coal and Steel Community"
+            },
+            {
+              "ns": 0,
+              "title": "European Economic Area"
+            },
+            {
+              "ns": 0,
+              "title": "European Economic Community"
+            },
+            {
+              "ns": 0,
+              "title": "European Financial Stability Facility"
+            },
+            {
+              "ns": 0,
+              "title": "European Free Trade Association"
+            },
+            {
+              "ns": 0,
+              "title": "European Journal of Archaeology"
+            },
+            {
+              "ns": 0,
+              "title": "European Neighbourhood Policy"
+            },
+            {
+              "ns": 0,
+              "title": "European Organization for Nuclear Research"
+            },
+            {
+              "ns": 0,
+              "title": "European Political Community"
+            },
+            {
+              "ns": 0,
+              "title": "European Union"
+            },
+            {
+              "ns": 0,
+              "title": "European Union Customs Union"
+            },
+            {
+              "ns": 0,
+              "title": "European Union statistics"
+            },
+            {
+              "ns": 0,
+              "title": "European Union–United Kingdom relations"
+            },
+            {
+              "ns": 0,
+              "title": "European colonisation of the Americas"
+            },
+            {
+              "ns": 0,
+              "title": "European colonization of the Americas"
+            },
+            {
+              "ns": 0,
+              "title": "European countries by electricity consumption per person"
+            },
+            {
+              "ns": 0,
+              "title": "European countries by health expense per person"
+            },
+            {
+              "ns": 0,
+              "title": "European countries by military expenditure as a percentage of government expenditure"
+            },
+            {
+              "ns": 0,
+              "title": "European countries by percent of population aged 0-14"
+            },
+            {
+              "ns": 0,
+              "title": "European countries by percentage of urban population"
+            },
+            {
+              "ns": 0,
+              "title": "European cuisine"
+            },
+            {
+              "ns": 0,
+              "title": "European dances"
+            },
+            {
+              "ns": 0,
+              "title": "European emigration"
+            },
+            {
+              "ns": 0,
+              "title": "European folklore"
+            },
+            {
+              "ns": 0,
+              "title": "European integration"
+            },
+            {
+              "ns": 0,
+              "title": "European microstates"
+            },
+            {
+              "ns": 0,
+              "title": "European migrant crisis"
+            },
+            {
+              "ns": 0,
+              "title": "European potato failure"
+            },
+            {
+              "ns": 0,
+              "title": "European science in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "European wars of religion"
+            },
+            {
+              "ns": 0,
+              "title": "Europeans in China during the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Eurosphere"
+            },
+            {
+              "ns": 0,
+              "title": "Eurozone"
+            },
+            {
+              "ns": 0,
+              "title": "Evgeniy Maloletka"
+            },
+            {
+              "ns": 0,
+              "title": "Exarchate of Ravenna"
+            },
+            {
+              "ns": 0,
+              "title": "Excess mortality"
+            },
+            {
+              "ns": 0,
+              "title": "Execution of Louis XVI"
+            },
+            {
+              "ns": 0,
+              "title": "Expansion of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Exposition Universelle (1889)"
+            },
+            {
+              "ns": 0,
+              "title": "Extreme points of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Fact"
+            },
+            {
+              "ns": 0,
+              "title": "Fall of Constantinople"
+            },
+            {
+              "ns": 0,
+              "title": "Fall of Rome"
+            },
+            {
+              "ns": 0,
+              "title": "Fall of the Berlin Wall"
+            },
+            {
+              "ns": 0,
+              "title": "Fall of the Western Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Fall of the Western Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Fascist Italy"
+            },
+            {
+              "ns": 0,
+              "title": "Fatimid sack of Genoa"
+            },
+            {
+              "ns": 0,
+              "title": "February Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Federal State of Austria"
+            },
+            {
+              "ns": 0,
+              "title": "Ferdinand Magellan"
+            },
+            {
+              "ns": 0,
+              "title": "Ferrara"
+            },
+            {
+              "ns": 0,
+              "title": "Feudalism"
+            },
+            {
+              "ns": 0,
+              "title": "Fibonacci"
+            },
+            {
+              "ns": 0,
+              "title": "Fides quaerens intellectum"
+            },
+            {
+              "ns": 0,
+              "title": "Fields Medal"
+            },
+            {
+              "ns": 0,
+              "title": "Fiesole"
+            },
+            {
+              "ns": 0,
+              "title": "Financial Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Financial and social rankings of sovereign states in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Finland"
+            },
+            {
+              "ns": 0,
+              "title": "Finnic peoples"
+            },
+            {
+              "ns": 0,
+              "title": "Fire of Moscow (1812)"
+            },
+            {
+              "ns": 0,
+              "title": "First Agricultural Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "First Battle of Lechfeld"
+            },
+            {
+              "ns": 0,
+              "title": "First Bulgarian Empire"
+            },
+            {
+              "ns": 0,
+              "title": "First Council of Nicaea"
+            },
+            {
+              "ns": 0,
+              "title": "First Crusade"
+            },
+            {
+              "ns": 0,
+              "title": "First Franco-Visigothic war (496–498)"
+            },
+            {
+              "ns": 0,
+              "title": "First French Empire"
+            },
+            {
+              "ns": 0,
+              "title": "First French Republic"
+            },
+            {
+              "ns": 0,
+              "title": "First Persian invasion of Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Flags of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Florence"
+            },
+            {
+              "ns": 0,
+              "title": "Florentine painting"
+            },
+            {
+              "ns": 0,
+              "title": "Florin"
+            },
+            {
+              "ns": 0,
+              "title": "Fluyt"
+            },
+            {
+              "ns": 0,
+              "title": "Foreign relations of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Forest glass"
+            },
+            {
+              "ns": 0,
+              "title": "Forty-eighters"
+            },
+            {
+              "ns": 0,
+              "title": "France in the American Revolutionary War"
+            },
+            {
+              "ns": 0,
+              "title": "France in the early modern period"
+            },
+            {
+              "ns": 0,
+              "title": "France in the long nineteenth century"
+            },
+            {
+              "ns": 0,
+              "title": "Francia"
+            },
+            {
+              "ns": 0,
+              "title": "Francis Bacon"
+            },
+            {
+              "ns": 0,
+              "title": "Francis II, Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Francisco Pizarro"
+            },
+            {
+              "ns": 0,
+              "title": "Franco-Ottoman alliance"
+            },
+            {
+              "ns": 0,
+              "title": "Franco-Prussian War"
+            },
+            {
+              "ns": 0,
+              "title": "Franco-Roman War of 486"
+            },
+            {
+              "ns": 0,
+              "title": "Franco–Gothic War (507–511)"
+            },
+            {
+              "ns": 0,
+              "title": "Frankfurt Book Fair"
+            },
+            {
+              "ns": 0,
+              "title": "Frankfurt National Assembly"
+            },
+            {
+              "ns": 0,
+              "title": "Frankish-Thuringian campaign (491)"
+            },
+            {
+              "ns": 0,
+              "title": "Frankish Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Frankish Papacy"
+            },
+            {
+              "ns": 0,
+              "title": "Franks"
+            },
+            {
+              "ns": 0,
+              "title": "François Furet"
+            },
+            {
+              "ns": 0,
+              "title": "François Victor Alphonse Aulard"
+            },
+            {
+              "ns": 0,
+              "title": "Fraxinetum"
+            },
+            {
+              "ns": 0,
+              "title": "Frederick Barbarossa"
+            },
+            {
+              "ns": 0,
+              "title": "Frederick II, Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Frederick III, Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Frederick William III"
+            },
+            {
+              "ns": 0,
+              "title": "Frederick the Great"
+            },
+            {
+              "ns": 0,
+              "title": "Free City of Frankfurt"
+            },
+            {
+              "ns": 0,
+              "title": "Free City of Mainz"
+            },
+            {
+              "ns": 0,
+              "title": "Free imperial city"
+            },
+            {
+              "ns": 0,
+              "title": "Free market"
+            },
+            {
+              "ns": 0,
+              "title": "Free trade"
+            },
+            {
+              "ns": 0,
+              "title": "Free trade agreements of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "Free trade areas in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "French Constitution of 1791"
+            },
+            {
+              "ns": 0,
+              "title": "French Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolution of 1848"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolutionary Army"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolutionary Wars"
+            },
+            {
+              "ns": 0,
+              "title": "French Revolutionary and Napoleonic Wars"
+            },
+            {
+              "ns": 0,
+              "title": "French Second Republic"
+            },
+            {
+              "ns": 0,
+              "title": "French Third Republic"
+            },
+            {
+              "ns": 0,
+              "title": "French Wars of Religion"
+            },
+            {
+              "ns": 0,
+              "title": "French colonial empire"
+            },
+            {
+              "ns": 0,
+              "title": "French colonisation of the Americas"
+            },
+            {
+              "ns": 0,
+              "title": "French invasion of Russia"
+            },
+            {
+              "ns": 0,
+              "title": "French invasion of Russia order of battle"
+            },
+            {
+              "ns": 0,
+              "title": "French invasion of Switzerland"
+            },
+            {
+              "ns": 0,
+              "title": "French–German enmity"
+            },
+            {
+              "ns": 0,
+              "title": "French–Habsburg rivalry"
+            },
+            {
+              "ns": 0,
+              "title": "From the Varangians to the Greeks"
+            },
+            {
+              "ns": 0,
+              "title": "Full-rigged ship"
+            },
+            {
+              "ns": 0,
+              "title": "Führer"
+            },
+            {
+              "ns": 0,
+              "title": "G. M. Trevelyan"
+            },
+            {
+              "ns": 0,
+              "title": "GUAM Organization for Democracy and Economic Development"
+            },
+            {
+              "ns": 0,
+              "title": "Galen"
+            },
+            {
+              "ns": 0,
+              "title": "Galileo Galilei"
+            },
+            {
+              "ns": 0,
+              "title": "Galileo affair"
+            },
+            {
+              "ns": 0,
+              "title": "Galleon"
+            },
+            {
+              "ns": 0,
+              "title": "Gallo-Roman culture"
+            },
+            {
+              "ns": 0,
+              "title": "Gasparo Contarini"
+            },
+            {
+              "ns": 0,
+              "title": "Gaul"
+            },
+            {
+              "ns": 0,
+              "title": "Generalplan Ost"
+            },
+            {
+              "ns": 0,
+              "title": "Genetic history of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Geocentrism"
+            },
+            {
+              "ns": 0,
+              "title": "Geography (Ptolemy)"
+            },
+            {
+              "ns": 0,
+              "title": "Geography of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Geology of Europe"
+            },
+            {
+              "ns": 0,
+              "title": "Geometry"
+            },
+            {
+              "ns": 0,
+              "title": "George II of Great Britain"
+            },
+            {
+              "ns": 0,
+              "title": "George Ostrogorsky"
+            },
+            {
+              "ns": 0,
+              "title": "George Stephenson"
+            },
+            {
+              "ns": 0,
+              "title": "Georges Garen"
+            },
+            {
+              "ns": 0,
+              "title": "Germ theory of disease"
+            },
+            {
+              "ns": 0,
+              "title": "German Confederation"
+            },
+            {
+              "ns": 0,
+              "title": "German Empire"
+            },
+            {
+              "ns": 0,
+              "title": "German Instrument of Surrender"
+            },
+            {
+              "ns": 0,
+              "title": "German Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "German balanced budget amendment"
+            },
+            {
+              "ns": 0,
+              "title": "German colonial empire"
+            },
+            {
+              "ns": 0,
+              "title": "German invasion of Denmark (1940)"
+            },
+            {
+              "ns": 0,
+              "title": "German invasion of the Netherlands"
+            },
+            {
+              "ns": 0,
+              "title": "German nationalism"
+            },
+            {
+              "ns": 0,
+              "title": "German reunification"
+            },
+            {
+              "ns": 0,
+              "title": "German revolutions of 1848–1849"
+            },
+            {
+              "ns": 0,
+              "title": "Germanic peoples"
+            },
+            {
+              "ns": 0,
+              "title": "Germany in the early modern period"
+            },
+            {
+              "ns": 0,
+              "title": "Gibraltar"
+            },
+            {
+              "ns": 0,
+              "title": "Giorgio Vasari"
+            },
+            {
+              "ns": 0,
+              "title": "Giovanni Pico della Mirandola"
+            },
+            {
+              "ns": 0,
+              "title": "Giuseppe Garibaldi"
+            },
+            {
+              "ns": 0,
+              "title": "Glasses"
+            },
+            {
+              "ns": 0,
+              "title": "Global spread of the printing press"
+            },
+            {
+              "ns": 0,
+              "title": "Glorious Revolution"
+            },
+            {
+              "ns": 0,
+              "title": "Golden Bull of 1356"
+            },
+            {
+              "ns": 0,
+              "title": "Golden Horde"
+            },
+            {
+              "ns": 0,
+              "title": "Gothic War (535–554)"
+            },
+            {
+              "ns": 0,
+              "title": "Gothic architecture"
+            },
+            {
+              "ns": 0,
+              "title": "Goths"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Duchy of Lithuania"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Duchy of Moscow"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Duchy of Tuscany"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Masters of the Knights Templar"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Principality of Serbia"
+            },
+            {
+              "ns": 0,
+              "title": "Grand Siècle"
+            },
+            {
+              "ns": 0,
+              "title": "Great Comet of 1577"
+            },
+            {
+              "ns": 0,
+              "title": "Great Depression"
+            },
+            {
+              "ns": 0,
+              "title": "Great Divergence"
+            },
+            {
+              "ns": 0,
+              "title": "Great Famine (Ireland)"
+            },
+            {
+              "ns": 0,
+              "title": "Great Famine of 1315–1317"
+            },
+            {
+              "ns": 0,
+              "title": "Great Game"
+            },
+            {
+              "ns": 0,
+              "title": "Great Heathen Army"
+            },
+            {
+              "ns": 0,
+              "title": "Great Moravia"
+            },
+            {
+              "ns": 0,
+              "title": "Great Northern War"
+            },
+            {
+              "ns": 0,
+              "title": "Great Recession"
+            },
+            {
+              "ns": 0,
+              "title": "Great Turkish War"
+            },
+            {
+              "ns": 0,
+              "title": "Greco-Persian Wars"
+            },
+            {
+              "ns": 0,
+              "title": "Greco-Roman"
+            },
+            {
+              "ns": 0,
+              "title": "Greco-Roman world"
+            },
+            {
+              "ns": 0,
+              "title": "Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Greek Crimea"
+            },
+            {
+              "ns": 0,
+              "title": "Greek Dark Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Greek East and Latin West"
+            },
+            {
+              "ns": 0,
+              "title": "Greek War of Independence"
+            },
+            {
+              "ns": 0,
+              "title": "Greek junta"
+            },
+            {
+              "ns": 0,
+              "title": "Greek scholars in the Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "Gregorian Reform"
+            },
+            {
+              "ns": 0,
+              "title": "Gregorian calendar"
+            },
+            {
+              "ns": 0,
+              "title": "Gregorian mission"
+            },
+            {
+              "ns": 0,
+              "title": "Gregorian reform"
+            },
+            {
+              "ns": 0,
+              "title": "Grenoble"
+            },
+            {
+              "ns": 0,
+              "title": "Gross-Lichterfelde Tramway"
+            },
+            {
+              "ns": 0,
+              "title": "Gross domestic product"
+            },
+            {
+              "ns": 0,
+              "title": "Guelphs and Ghibellines"
+            },
+            {
+              "ns": 0,
+              "title": "Guglielmo Marconi"
+            },
+            {
+              "ns": 0,
+              "title": "Guilds of Florence"
+            },
+            {
+              "ns": 0,
+              "title": "Guilds of merchants"
+            },
+            {
+              "ns": 0,
+              "title": "Guillaume de Nogaret"
+            },
+            {
+              "ns": 0,
+              "title": "Gulag"
+            },
+            {
+              "ns": 0,
+              "title": "Gymnasium (school)"
+            },
+            {
+              "ns": 0,
+              "title": "Habsburg Netherlands"
+            },
+            {
+              "ns": 0,
+              "title": "Habsburg monarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Hans Küng"
+            },
+            {
+              "ns": 0,
+              "title": "Hanseatic League"
+            },
+            {
+              "ns": 0,
+              "title": "Hapsburg empire"
+            },
+            {
+              "ns": 0,
+              "title": "Harald Bluetooth"
+            },
+            {
+              "ns": 0,
+              "title": "Haskalah"
+            },
+            {
+              "ns": 0,
+              "title": "Hastilude"
+            },
+            {
+              "ns": 0,
+              "title": "Haussmann's renovation of Paris"
+            },
+            {
+              "ns": 0,
+              "title": "Hdl (identifier)"
+            },
+            {
+              "ns": 0,
+              "title": "Hellenistic Greece"
+            },
+            {
+              "ns": 0,
+              "title": "Hellenistic period"
+            },
+            {
+              "ns": 0,
+              "title": "Hellenization in the Byzantine Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Helvetic Republic"
+            },
+            {
+              "ns": 0,
+              "title": "Henri Pirenne"
+            },
+            {
+              "ns": 0,
+              "title": "Henry Chadwick (theologian)"
+            },
+            {
+              "ns": 0,
+              "title": "Henry III, Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Henry IV, Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Henry I of France"
+            },
+            {
+              "ns": 0,
+              "title": "Henry the Fowler"
+            },
+            {
+              "ns": 0,
+              "title": "Heptarchy"
+            },
+            {
+              "ns": 0,
+              "title": "Herculaneum"
+            },
+            {
+              "ns": 0,
+              "title": "Herman of Metz"
+            },
+            {
+              "ns": 0,
+              "title": "Hernán Cortés"
+            },
+            {
+              "ns": 0,
+              "title": "Herodotus"
+            },
+            {
+              "ns": 0,
+              "title": "Hierocracy (medieval)"
+            },
+            {
+              "ns": 0,
+              "title": "Hieronymus Wolf"
+            },
+            {
+              "ns": 0,
+              "title": "High Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "High Renaissance"
+            },
+            {
+              "ns": 0,
+              "title": "High medieval domes"
+            },
+            {
+              "ns": 0,
+              "title": "Highland Potato Famine"
+            },
+            {
+              "ns": 0,
+              "title": "Hindu–Arabic numeral system"
+            },
+            {
+              "ns": 0,
+              "title": "Hippocrates"
+            },
+            {
+              "ns": 0,
+              "title": "Hispania"
+            },
+            {
+              "ns": 0,
+              "title": "Hispania Baetica"
+            },
+            {
+              "ns": 0,
+              "title": "Hispanic Monarchy (political entity)"
+            },
+            {
+              "ns": 0,
+              "title": "Histories (Herodotus)"
+            },
+            {
+              "ns": 0,
+              "title": "Historiography in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "Historiography of the fall of the Western Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "History of Abkhazia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Africa"
+            },
+            {
+              "ns": 0,
+              "title": "History of Albania"
+            },
+            {
+              "ns": 0,
+              "title": "History of Alexandria"
+            },
+            {
+              "ns": 0,
+              "title": "History of Andorra"
+            },
+            {
+              "ns": 0,
+              "title": "History of Anglo-Saxon England"
+            },
+            {
+              "ns": 0,
+              "title": "History of Antarctica"
+            },
+            {
+              "ns": 0,
+              "title": "History of Armenia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Asia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Australia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Australia (1788–1850)"
+            },
+            {
+              "ns": 0,
+              "title": "History of Austria"
+            },
+            {
+              "ns": 0,
+              "title": "History of Avignon"
+            },
+            {
+              "ns": 0,
+              "title": "History of Azerbaijan"
+            },
+            {
+              "ns": 0,
+              "title": "History of Belarus"
+            },
+            {
+              "ns": 0,
+              "title": "History of Belgium"
+            },
+            {
+              "ns": 0,
+              "title": "History of Bosnia and Herzegovina"
+            },
+            {
+              "ns": 0,
+              "title": "History of Bulgaria"
+            },
+            {
+              "ns": 0,
+              "title": "History of Christianity"
+            },
+            {
+              "ns": 0,
+              "title": "History of Christianity in Hungary"
+            },
+            {
+              "ns": 0,
+              "title": "History of Croatia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Cyprus"
+            },
+            {
+              "ns": 0,
+              "title": "History of Denmark"
+            },
+            {
+              "ns": 0,
+              "title": "History of Estonia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Eurasia"
+            },
+            {
+              "ns": 0,
+              "title": "History of European Jews in the Middle Ages"
+            },
+            {
+              "ns": 0,
+              "title": "History of European integration (1948–1957)"
+            },
+            {
+              "ns": 0,
+              "title": "History of European universities"
+            },
+            {
+              "ns": 0,
+              "title": "History of Finland"
+            },
+            {
+              "ns": 0,
+              "title": "History of France"
+            },
+            {
+              "ns": 0,
+              "title": "History of Georgia (country)"
+            },
+            {
+              "ns": 0,
+              "title": "History of Germany"
+            },
+            {
+              "ns": 0,
+              "title": "History of Gibraltar"
+            },
+            {
+              "ns": 0,
+              "title": "History of Greece"
+            },
+            {
+              "ns": 0,
+              "title": "History of Greek Sicily"
+            },
+            {
+              "ns": 0,
+              "title": "History of Guernsey"
+            },
+            {
+              "ns": 0,
+              "title": "History of Haiti"
+            },
+            {
+              "ns": 0,
+              "title": "History of Hungary"
+            },
+            {
+              "ns": 0,
+              "title": "History of Iceland"
+            },
+            {
+              "ns": 0,
+              "title": "History of Islam in southern Italy"
+            },
+            {
+              "ns": 0,
+              "title": "History of Italy"
+            },
+            {
+              "ns": 0,
+              "title": "History of Jersey"
+            },
+            {
+              "ns": 0,
+              "title": "History of Kazakhstan"
+            },
+            {
+              "ns": 0,
+              "title": "History of Kosovo"
+            },
+            {
+              "ns": 0,
+              "title": "History of Latvia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Liberalism"
+            },
+            {
+              "ns": 0,
+              "title": "History of Liechtenstein"
+            },
+            {
+              "ns": 0,
+              "title": "History of Lithuania"
+            },
+            {
+              "ns": 0,
+              "title": "History of Lodi"
+            },
+            {
+              "ns": 0,
+              "title": "History of Luxembourg"
+            },
+            {
+              "ns": 0,
+              "title": "History of Malta"
+            },
+            {
+              "ns": 0,
+              "title": "History of Milan"
+            },
+            {
+              "ns": 0,
+              "title": "History of Moldova"
+            },
+            {
+              "ns": 0,
+              "title": "History of Monaco"
+            },
+            {
+              "ns": 0,
+              "title": "History of Montenegro"
+            },
+            {
+              "ns": 0,
+              "title": "History of North America"
+            },
+            {
+              "ns": 0,
+              "title": "History of North Macedonia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Northern Cyprus"
+            },
+            {
+              "ns": 0,
+              "title": "History of Norway"
+            },
+            {
+              "ns": 0,
+              "title": "History of Oceania"
+            },
+            {
+              "ns": 0,
+              "title": "History of Poland"
+            },
+            {
+              "ns": 0,
+              "title": "History of Poland in the early modern period (1569–1795)"
+            },
+            {
+              "ns": 0,
+              "title": "History of Portugal"
+            },
+            {
+              "ns": 0,
+              "title": "History of Portugal (1640–1777)"
+            },
+            {
+              "ns": 0,
+              "title": "History of Romania"
+            },
+            {
+              "ns": 0,
+              "title": "History of Russia"
+            },
+            {
+              "ns": 0,
+              "title": "History of San Marino"
+            },
+            {
+              "ns": 0,
+              "title": "History of Serbia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Slovakia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Slovenia"
+            },
+            {
+              "ns": 0,
+              "title": "History of South America"
+            },
+            {
+              "ns": 0,
+              "title": "History of South Ossetia"
+            },
+            {
+              "ns": 0,
+              "title": "History of Spain"
+            },
+            {
+              "ns": 0,
+              "title": "History of Sparta"
+            },
+            {
+              "ns": 0,
+              "title": "History of Svalbard"
+            },
+            {
+              "ns": 0,
+              "title": "History of Sweden"
+            },
+            {
+              "ns": 0,
+              "title": "History of Switzerland"
+            },
+            {
+              "ns": 0,
+              "title": "History of Transnistria"
+            },
+            {
+              "ns": 0,
+              "title": "History of Turkey"
+            },
+            {
+              "ns": 0,
+              "title": "History of Ukraine"
+            },
+            {
+              "ns": 0,
+              "title": "History of Vatican City"
+            },
+            {
+              "ns": 0,
+              "title": "History of Western civilization"
+            },
+            {
+              "ns": 0,
+              "title": "History of architecture"
+            },
+            {
+              "ns": 0,
+              "title": "History of philosophy"
+            },
+            {
+              "ns": 0,
+              "title": "History of smallpox"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Americas"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Balkans"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Czech Republic"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Eastern Orthodox Church"
+            },
+            {
+              "ns": 0,
+              "title": "History of the European Union"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Faroe Islands"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Greek alphabet"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Isle of Man"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Jews in Europe"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Mediterranean region"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Netherlands"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Philippines (1565–1898)"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Republic of Ireland"
+            },
+            {
+              "ns": 0,
+              "title": "History of the Romani people"
+            },
+            {
+              "ns": 0,
+              "title": "History of the United Kingdom"
+            },
+            {
+              "ns": 0,
+              "title": "History of the papacy"
+            },
+            {
+              "ns": 0,
+              "title": "History of the papacy (1048–1257)"
+            },
+            {
+              "ns": 0,
+              "title": "History of water supply and sanitation"
+            },
+            {
+              "ns": 0,
+              "title": "History of Åland"
+            },
+            {
+              "ns": 0,
+              "title": "Hittites"
+            },
+            {
+              "ns": 0,
+              "title": "Holodomor"
+            },
+            {
+              "ns": 0,
+              "title": "Holy Roman Emperor"
+            },
+            {
+              "ns": 0,
+              "title": "Holy Roman Empire"
+            },
+            {
+              "ns": 0,
+              "title": "Home front during World War II"
+            },
+            {
+              "ns": 0,
+              "title": "Homer"
+            },
+            {
+              "ns": 0,
+              "title": "Horror vacui (philosophy)"
+            },
+            {
+              "ns": 0,
+              "title": "House arrest"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&pageids=13212&prop=links%7Cinfo&plnamespace=0&pllimit=500&plcontinue=13212%7C0%7CDeluge_%28history%29&continue=%7C%7Cinfo",
+  "at": "2026-12-12T23:59:51.263650+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "redirects": [
+        {
+          "from": "Partnership agreement",
+          "to": "Articles of partnership"
+        }
+      ],
+      "pages": [
+        {
+          "pageid": 8008076,
+          "ns": 0,
+          "title": "Articles of partnership",
+          "extract": "Articles of partnership is a voluntary contract between/among two or more persons to place their capital, labor, and skills into a business, with the understanding that there will be a sharing of the profits and losses between/among partners.  Outside of North America, it is normally referred to simply as a partnership agreement.\nA partnership agreement is a written and legal agreement between/among business partners. It is always recommended but not essential for partners to have such an agreement.\n\n\n== Articles of partnership ==\nMultiple sections are often included in articles of partnership, based on the circumstances:\n\nthe granting of the partner the rights to manage and administer the business or a specific department.\nthe authorization of a majority of partners to manage the affairs of the entire partnership. This is particularly common where there are numerous partners.\nprovisions to account for, annually, the property and debts of the business.\nthe forbidding of any partner to carry out business unrelated to the partnership. This is usually implied in articles of partnership.\nthe allowance of expelling partners who commit gross misconduct or become insolvent, bankrupt, etc. This is particularly common where there are numerous partners.\nthe submission of arguments to arbitration.\nthe allocation of business income and losses among partners.\n\n\n== See also ==\nGeneral partnership\n\n\n== References ==",
+          "contentmodel": "wikitext",
+          "pagelanguage": "en",
+          "pagelanguagehtmlcode": "en",
+          "pagelanguagedir": "ltr",
+          "touched": "2026-11-17T19:33:19Z",
+          "lastrevid": 1314340076,
+          "length": 2205,
+          "fullurl": "https://en.wikipedia.org/wiki/Articles_of_partnership",
+          "editurl": "https://en.wikipedia.org/w/index.php?title=Articles_of_partnership&action=edit",
+          "canonicalurl": "https://en.wikipedia.org/wiki/Articles_of_partnership"
+        }
+      ]
+    }
+  },
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&titles=Partnership+agreement&prop=extracts%7Cinfo%7Cpageprops&ppprop=disambiguation&exlimit=1&explaintext=1&inprop=url&redirects=1",
+  "at": "2026-12-13T00:58:46.500956+00:00"
+}
