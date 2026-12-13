@@ -1,4 +1,4 @@
-# Retrieval-Augmented Question Answering for Ewha University Regulations and MMLU-Pro
+# RAG for Ewha University Regulations and MMLU-Pro
 
 **Fall 2026 Natural Language Processing Course Project | Ewha Womans University**
 
