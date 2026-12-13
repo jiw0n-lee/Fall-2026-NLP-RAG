@@ -94,10 +94,10 @@ def render(passages):
     )
 
 
-def call(budget, role, system, content, max_tokens):
+def call(budget, role, system, content, max_tokens, effort="none"):
     return budget.chat(
         [{"role": "system", "content": system}, {"role": "user", "content": content}],
-        max_tokens=max_tokens, reasoning_effort="none", role=role,
+        max_tokens=max_tokens, reasoning_effort=effort, role=role,
     )
 
 
@@ -352,7 +352,10 @@ def solve(prompt, qid, args, log):
         if budget.n >= MAX_CALLS_PER_Q:
             break
         retry = "\n\nFinal line: use [ANSWER]: (X), where X is a listed option letter." if attempt else ""
-        response = call(budget, "answer", system, content + retry, 4096)
+        # MMLU path: Solar's own reasoning on the first answer call; the retry (e.g. reasoning used
+        # up the 4096-token budget and left no answer) goes back to reasoning "none".
+        effort = args.answer_effort if source == "wiki" and attempt == 0 else "none"
+        response = call(budget, "answer", system, content + retry, 4096, effort)
         answer, status = ewha.pick_answer(response, letters)
         if answer:
             explanation = ANSWER_TAG.sub("", response).replace("[ANSWER]", "").strip()
@@ -386,6 +389,8 @@ def add_arguments(parser):
     parser.add_argument("--route-recheck", action="store_true")
     parser.add_argument("--route-grounded", action=argparse.BooleanOptionalAction, default=True)
     parser.add_argument("--answer-reread", action=argparse.BooleanOptionalAction, default=True)
+    parser.add_argument("--answer-effort", choices=("none", "low", "medium", "high"), default="high",
+                        help="reasoning_effort for the first MMLU answer call")
     parser.add_argument("--source", choices=("ewha", "wiki"), default="ewha")
     parser.add_argument("--wiki-max-per-title", type=int, choices=(1, 2, 3),
                         help="Prefer at most this many passages per Wikipedia article")
