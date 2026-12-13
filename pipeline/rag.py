@@ -345,6 +345,12 @@ def solve(prompt, qid, args, log):
         system += "\n" + MMLU_ANSWER_INSTRUCTION
     if args.answer_reread:
         system += ANSWER_REREAD
+    if source == "wiki":
+        system = system.rstrip("\n") + (
+            "\nEvaluate each option independently, eliminate incorrect choices, and select the "
+            "option that most precisely answers the question. Avoid choosing an option "
+            "based solely on keyword similarity."
+        )
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     status = "invalid_tag"
