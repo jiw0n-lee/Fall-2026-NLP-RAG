@@ -224,6 +224,12 @@ Output only one JSON object in one of these formats:
 {"decision":"PASSAGE","quote":"a decisive sentence or clause copied from the stem"}
 Do not select an option or explain the answer.
 """
+MMLU_OPTION_ELIMINATION = (
+    "Evaluate each option independently, eliminate incorrect choices, and select the "
+    "option that most precisely answers the question. Avoid choosing an option "
+    "based solely on keyword similarity."
+)
+
 MMLU_ANSWER_INSTRUCTION = 'Base the answer on the supplied passage or explicit rules in the question. Use the specific wording or condition that distinguishes the options.'
 
 
@@ -345,6 +351,8 @@ def solve(prompt, qid, args, log):
         system += "\n" + MMLU_ANSWER_INSTRUCTION
     if args.answer_reread:
         system += ANSWER_REREAD
+    if source == "wiki":
+        system = system.rstrip("\n") + "\n" + MMLU_OPTION_ELIMINATION
     content = f"Excerpts:\n{render(passages)}\n\nQuestion:\n{question}"
     letters = option_letters(question)
     status = "invalid_tag"
