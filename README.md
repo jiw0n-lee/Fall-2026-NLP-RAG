@@ -9,6 +9,7 @@ Across five evaluation runs on 25 questions (12 Ewha and 13 MMLU-Pro), the syste
 ## System Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false, "padding": 18}}}%%
 flowchart TD
     I(["Input CSV<br/>Question + choices"]) --> P["Routing retrieval<br/>Top 3 passages"]
     P --> R{"Grounded Router<br/>Regulation-based?"}
